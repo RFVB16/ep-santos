@@ -136,15 +136,15 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 .badge.esp { background: #e8f4e8; color: #2d6a2d; }
 </style>
 </head>
-<body><div style="background:#5b2a86;color:#fff;font:600 14px system-ui,sans-serif;padding:8px 12px;text-align:center">PAINEL MARCO ZERO — E2D começando em 12/11/2026 às 07:30, a partir da seta da E12. Simulação paralela; o painel oficial continua o mesmo.<br>Relatório e médias contam a partir de 13/11/2026 às 07:30 (1º serviço completo pela E2D). O dia anterior foi de transição (fila herdada da E12) e fica fora das contas.</div>
+<body><div style="background:#5b2a86;color:#fff;font:600 14px system-ui,sans-serif;padding:8px 12px;text-align:center">PAINEL MARCO ZERO — E2D começando em 01/12/2026 às 07:30, a partir da seta da E12. Simulação paralela; o painel oficial continua o mesmo.<br>Relatório e médias contam desde o marco (o marco é o início de um serviço, D1).</div>
 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>08:47</b> (01/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 08:42</span><br>
+    <span style="font-size:15px">Atualizado às <b>08:57</b> (01/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 08:53</span><br>
     Ontem: <b>41</b> manobras | Hoje: <b>4</b> manobras | Média do ano: <b>38.4</b>/dia<br>
-    Navios 2 práticos (hoje): <b>0</b> | Descanso médio efetivo (Δt, 7 dias): <b>11h34</b> | Posições médias após B: <b>19.1</b>
+    Navios 2 práticos (hoje): <b>0</b> | Descanso médio efetivo (Δt, 7 dias): <b>—</b> | Posições médias após B: <b>—</b>
   </div>
 </div>
 
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-01T08:47:19-03:00');
+  const gen = new Date('2026-12-01T08:57:01-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -197,11 +197,11 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
     </div>
     <div class="panel side disp">
       <div class="panel-title" title="Ordem da escalação após a última manobra confirmada (01/12 10:00), considerando quem estará livre na hora prevista da próxima manobra não confirmada (10:30)">Disponíveis · 10:30 (S/M)</div>
-      <div class="side-scroll"><table><tbody><tr class=""><td class="pos">1</td><td class="prat">EV</td><td class="st"></td></tr><tr class=""><td class="pos">2</td><td class="prat">CM</td><td class="st"></td></tr><tr class=""><td class="pos">3</td><td class="prat">GO</td><td class="st"></td></tr><tr class=""><td class="pos">4</td><td class="prat">CF</td><td class="st"></td></tr><tr class=""><td class="pos">5</td><td class="prat">GE</td><td class="st"></td></tr><tr class=""><td class="pos">6</td><td class="prat">AY</td><td class="st"></td></tr><tr class=""><td class="pos">7</td><td class="prat">NI</td><td class="st"></td></tr><tr class=""><td class="pos">8</td><td class="prat">SN</td><td class="st"></td></tr><tr class=""><td class="pos">9</td><td class="prat">RG</td><td class="st"></td></tr><tr class=""><td class="pos">10</td><td class="prat">HL</td><td class="st"></td></tr></tbody></table></div>
+      <div class="side-scroll"><table><tbody><tr class=""><td class="pos">1</td><td class="prat">CF</td><td class="st"></td></tr><tr class=""><td class="pos">2</td><td class="prat">SN</td><td class="st"></td></tr><tr class=""><td class="pos">3</td><td class="prat">NI</td><td class="st"></td></tr><tr class=""><td class="pos">4</td><td class="prat">LE</td><td class="st"></td></tr><tr class=""><td class="pos">5</td><td class="prat">GE</td><td class="st"></td></tr><tr class=""><td class="pos">6</td><td class="prat">AY</td><td class="st"></td></tr><tr class=""><td class="pos">7</td><td class="prat">CM</td><td class="st"></td></tr><tr class=""><td class="pos">8</td><td class="prat">RG</td><td class="st"></td></tr><tr class=""><td class="pos">9</td><td class="prat">HL</td><td class="st"></td></tr><tr class=""><td class="pos">10</td><td class="prat">GO</td><td class="st"></td></tr><tr class=""><td class="pos">11</td><td class="prat">LB</td><td class="st"></td></tr></tbody></table></div>
     </div>
     <div class="panel side indisp">
       <div class="panel-title" title="Hora em que cada um fica livre para uma entrada (E, margem 45 min, lancha até FB) e para uma saída/mudança (S, margem 25 min, lancha até o berço da próxima saída)">Indisponíveis · livre p/ E / S</div>
-      <div class="side-scroll"><table><tbody><tr><td class="prat">LB</td><td class="st"><span class="tE">E 11:30</span><br><span class="tS">S 11:30</span></td></tr><tr><td class="prat">LE</td><td class="st"><span class="tE">E 12:15</span><br><span class="tS">S 12:15</span></td></tr></tbody></table></div>
+      <div class="side-scroll"><table><tbody><tr><td class="prat">EV</td><td class="st"><span class="tE">E 11:30</span><br><span class="tS">S 11:30</span></td></tr></tbody></table></div>
     </div>
   </div>
   <div class="panel proj">
@@ -212,726 +212,86 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <th>Navio</th><th>Local</th><th>Horário</th>
           <th title="⚠ = risco de atraso (pouco tempo entre o fim previsto da A e a B). Só manobras confirmadas. Toque no ⚠ para ver o motivo.">PRT</th><th>Calado</th><th>Bordo</th><th>A/B</th><th title="Na A (amarelo): descanso, do fim da manobra anterior (início + T + lancha até a Atalaia) até o início da A — o mesmo do relatório. Na B: tempo livre na Atalaia, da chegada depois da A (início + T + lancha) até a saída para a B (início da B − lancha até o embarque)">Δt</th><th class="esc-col">Escalação</th>
         </tr></thead>
-        <tbody><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">ORANGE SKY</td>
-          <td class="berco">E CTRLE</td>
-          <td class="dt">29/11 07:30</td>
-          <td class="ep relx" data-p="LC" data-d="2026-11-29">LC</td>
-          <td class="calado">6,45</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="LC" data-d="2026-11-29">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">LC(n/a) &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MAERSK CHACHAI</td>
-          <td class="berco">E BTP-2</td>
-          <td class="dt">29/11 07:30</td>
-          <td class="ep relx" data-p="EV" data-d="2026-11-29">EV</td>
-          <td class="calado">10,40</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="EV" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">11h57</b></td>
-          <td class="esc esc-col">LC(09:30) &gt; EV(n/a) &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">YM MODERATION</td>
-          <td class="berco">S EMB-1</td>
-          <td class="dt">29/11 08:30</td>
-          <td class="ep relx" data-p="GO" data-d="2026-11-29">GO</td>
-          <td class="calado">11,80</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="GO" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">12h57</b></td>
-          <td class="esc esc-col">LC(09:00) &gt; EV(09:45) &gt; GO(n/a) &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">SEBASTIAO CABOTO</td>
-          <td class="berco">E EMB-1</td>
-          <td class="dt">29/11 08:45</td>
-          <td class="ep relx" data-p="PR" data-d="2026-11-29">PR</td>
-          <td class="calado">9,60</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="PR" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">11h00</b></td>
-          <td class="esc esc-col">LC(09:30) &gt; EV(10:30) &gt; GO(10:45) &gt; PR(n/a) &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">YU AN</td>
-          <td class="berco">S CS 4</td>
-          <td class="dt">29/11 10:00</td>
-          <td class="ep relx" data-p="LC" data-d="2026-11-29">LC</td>
-          <td class="calado">7,90</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="LC" data-d="2026-11-29">B</td>
-          <td class="cal">1h09</td>
-          <td class="esc esc-col">EV &gt; GO(10:45) &gt; PR(10:45) &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">SANTA INES</td>
-          <td class="berco">S TC 1.2</td>
-          <td class="dt">29/11 11:00</td>
-          <td class="ep relx" data-p="EV" data-d="2026-11-29">EV</td>
-          <td class="calado">9,50</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="EV" data-d="2026-11-29">B</td>
-          <td class="cal">1h18</td>
-          <td class="esc esc-col">GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">CMA CGM YUKON <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">S BTP-3</td>
-          <td class="dt">29/11 11:30</td>
-          <td class="ep relx" data-p="GO" data-d="2026-11-29">GO/PR</td>
-          <td class="calado">14,10</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="GO" data-d="2026-11-29">B/B</td>
-          <td class="cal">GO 1h03 / PR 42min</td>
-          <td class="esc esc-col">PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">BOW FLORA</td>
-          <td class="berco">M IB BC → DOW</td>
-          <td class="dt">29/11 12:30</td>
-          <td class="ep relx" data-p="LZ" data-d="2026-11-29">LZ</td>
-          <td class="calado">7,55</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="LZ" data-d="2026-11-29">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">LZ(n/a) &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">NATHEA-M</td>
-          <td class="berco">E IB BC</td>
-          <td class="dt">29/11 14:00</td>
-          <td class="ep relx" data-p="GL" data-d="2026-11-29">GL</td>
-          <td class="calado">5,00</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="GL" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">14h22</b></td>
-          <td class="esc esc-col">LZ(14:45) &gt; GL(n/a) &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MAERSK LINS</td>
-          <td class="berco">E BTP-3</td>
-          <td class="dt">29/11 14:00</td>
-          <td class="ep relx" data-p="AY" data-d="2026-11-29">AY</td>
-          <td class="calado">11,80</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="AY" data-d="2026-11-29">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">LZ(14:45) &gt; GL(16:30) &gt; AY(n/a) &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">YM MODERATION</td>
-          <td class="berco">E TC 1.2</td>
-          <td class="dt">29/11 14:30</td>
-          <td class="ep relx" data-p="LG" data-d="2026-11-29">LG</td>
-          <td class="calado">11,80</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="LG" data-d="2026-11-29">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">LZ(14:45) &gt; GL(16:30) &gt; AY(17:00) &gt; LG(n/a) &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">GUARDIAN LEADER</td>
-          <td class="berco">E TEV</td>
-          <td class="dt">29/11 16:30</td>
-          <td class="ep relx" data-p="LZ" data-d="2026-11-29">LZ</td>
-          <td class="calado">8,30</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="LZ" data-d="2026-11-29">B</td>
-          <td class="cal">2h30</td>
-          <td class="esc esc-col">GL &gt; AY(17:00) &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">HORIZON RAY</td>
-          <td class="berco">S TEV</td>
-          <td class="dt">29/11 16:30</td>
-          <td class="ep relx" data-p="GL" data-d="2026-11-29">GL</td>
-          <td class="calado">9,30</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="GL" data-d="2026-11-29">B</td>
-          <td class="cal">51min</td>
-          <td class="esc esc-col">AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">COSTA DIADEMA</td>
-          <td class="berco">S 32/33</td>
-          <td class="dt">29/11 17:00</td>
-          <td class="ep relx" data-p="AY" data-d="2026-11-29">AY</td>
-          <td class="calado">8,50</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="AY" data-d="2026-11-29">B</td>
-          <td class="cal">55min</td>
-          <td class="esc esc-col">LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MSC SEAVIEW</td>
-          <td class="berco">S OUT 2/3</td>
-          <td class="dt">29/11 17:30</td>
-          <td class="ep relx" data-p="LG" data-d="2026-11-29">LG</td>
-          <td class="calado">8,70</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="LG" data-d="2026-11-29">B</td>
-          <td class="cal">1h44</td>
-          <td class="esc esc-col">MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MSC DIVINA</td>
-          <td class="berco">S 30</td>
-          <td class="dt">29/11 18:00</td>
-          <td class="ep relx" data-p="MC" data-d="2026-11-29">MC</td>
-          <td class="calado">8,60</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="MC" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">15h49</b></td>
-          <td class="esc esc-col">MC(n/a) &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">NORD HELSINKI</td>
-          <td class="berco">M 34 → 32</td>
-          <td class="dt">29/11 18:30</td>
-          <td class="ep relx" data-p="PA" data-d="2026-11-29">PA</td>
-          <td class="calado">8,20</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="PA" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">15h52</b></td>
-          <td class="esc esc-col">MC(19:45) &gt; PA(n/a) &gt; AN &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">GREEK SEAS</td>
-          <td class="berco">E OUT-3</td>
-          <td class="dt">29/11 19:30</td>
-          <td class="ep relx" data-p="AN" data-d="2026-11-29">AN</td>
-          <td class="calado">6,72</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="AN" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">12h53</b></td>
-          <td class="esc esc-col">MC(19:45) &gt; PA(20:15) &gt; AN(n/a) &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">ML SWALLOW</td>
-          <td class="berco">E 30</td>
-          <td class="dt">29/11 20:00</td>
-          <td class="ep relx" data-p="MC" data-d="2026-11-29">MC</td>
-          <td class="calado">11,70</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="MC" data-d="2026-11-29">B</td>
-          <td class="cal">40min</td>
-          <td class="esc esc-col">PA(20:15) &gt; AN(21:45) &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MSC UNIFIC VI</td>
-          <td class="berco">S EMB-2</td>
-          <td class="dt">29/11 20:30</td>
-          <td class="ep relx" data-p="PA" data-d="2026-11-29">PA</td>
-          <td class="calado">9,85</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="PA" data-d="2026-11-29">B</td>
-          <td class="cal">55min</td>
-          <td class="esc esc-col">AN(21:15) &gt; ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">LE HAVRE EXPRESS</td>
-          <td class="berco">E EMB-2</td>
-          <td class="dt">29/11 20:45</td>
-          <td class="ep relx" data-p="ON" data-d="2026-11-29">ON</td>
-          <td class="calado">11,50</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="ON" data-d="2026-11-29">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">AN(21:45) &gt; ON(n/a) &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">OCEAN RELAY</td>
-          <td class="berco">S 12-P</td>
-          <td class="dt">29/11 23:30</td>
-          <td class="ep relx" data-p="AN" data-d="2026-11-29">AN</td>
-          <td class="calado">6,00</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="AN" data-d="2026-11-29">B</td>
-          <td class="cal">2h28</td>
-          <td class="esc esc-col">ON &gt; LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">PRINCE JOY</td>
-          <td class="berco">E 31</td>
-          <td class="dt">30/11 01:30</td>
-          <td class="ep relx" data-p="ON" data-d="2026-11-29">ON</td>
-          <td class="calado">6,80</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="ON" data-d="2026-11-29">B</td>
-          <td class="cal">2h54</td>
-          <td class="esc esc-col">LC &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">COSCO SHIPPING MEXICO <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">S TC 2</td>
-          <td class="dt">30/11 03:00</td>
-          <td class="ep relx" data-p="LC" data-d="2026-11-29">LC/EV</td>
-          <td class="calado">13,90</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="LC" data-d="2026-11-29">A/A</td>
-          <td class="cal"><b class="dl-a">LC 15h37</b> / <b class="dl-a">EV 14h52</b></td>
-          <td class="esc esc-col">LC(n/a) &gt; EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">LOG-IN POLARIS</td>
-          <td class="berco">E TC 2</td>
-          <td class="dt">30/11 05:00</td>
-          <td class="ep relx" data-p="LC" data-d="2026-11-29">LC</td>
-          <td class="calado">8,90</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="LC" data-d="2026-11-29">B</td>
-          <td class="cal">35min</td>
-          <td class="esc esc-col">EV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">SOTKA</td>
-          <td class="berco">E COS 4</td>
-          <td class="dt">30/11 05:00</td>
-          <td class="ep relx" data-p="EV" data-d="2026-11-29">EV</td>
-          <td class="calado">8,10</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="EV" data-d="2026-11-29">B</td>
-          <td class="cal">35min</td>
-          <td class="esc esc-col">GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MSC MUSICA</td>
-          <td class="berco">E 25</td>
-          <td class="dt">30/11 06:30</td>
-          <td class="ep relx" data-p="GO" data-d="2026-11-29">GO</td>
-          <td class="calado">7,85</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="GO" data-d="2026-11-29">A</td>
-          <td class="cal"><b class="dl-a">17h12</b></td>
-          <td class="esc esc-col">GO(n/a) &gt; PR &gt; LZ &gt; GL &gt; AY &gt; LG &gt; MC &gt; PA &gt; AN &gt; ON &gt; LC &gt; EV</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">CASTILLO DE MACEDA</td>
-          <td class="berco">S AGEO</td>
-          <td class="dt">30/11 07:30</td>
-          <td class="ep relx" data-p="CV" data-d="2026-11-30">CV</td>
-          <td class="calado">6,10</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="CV" data-d="2026-11-30">B</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">GO(08:15) &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MAERSK CHACHAI</td>
-          <td class="berco">S BTP-2</td>
-          <td class="dt">30/11 07:30</td>
-          <td class="ep relx" data-p="PR" data-d="2026-11-30">PR</td>
-          <td class="calado">10,20</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="PR" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">18h12</b></td>
-          <td class="esc esc-col">GO(08:15) &gt; PR(n/a) &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MSC NATASHA XIII <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">S BTP-1</td>
-          <td class="dt">30/11 08:00</td>
-          <td class="ep relx" data-p="LZ" data-d="2026-11-30">LZ/GL</td>
-          <td class="calado">13,70</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="LZ" data-d="2026-11-30">A/A</td>
-          <td class="cal"><b class="dl-a">LZ 14h22</b> / <b class="dl-a">GL 14h22</b></td>
-          <td class="esc esc-col">GO(08:15) &gt; PR(10:15) &gt; LZ(n/a) &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">KARPATY</td>
-          <td class="berco">S TGG</td>
-          <td class="dt">30/11 08:30</td>
-          <td class="ep relx" data-p="GO" data-d="2026-11-30">GO</td>
-          <td class="calado">13,70</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="GO" data-d="2026-11-30">B</td>
-          <td class="cal">30min</td>
-          <td class="esc esc-col">PR(10:00) &gt; LZ(10:30) &gt; GL(10:30) &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">ARENDAL</td>
-          <td class="berco">S AL 4</td>
-          <td class="dt">30/11 09:00</td>
-          <td class="ep relx" data-p="AY" data-d="2026-11-30">AY</td>
-          <td class="calado">8,70</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="AY" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">15h07</b></td>
-          <td class="esc esc-col">PR(10:15) &gt; LZ(10:45) &gt; GL(10:45) &gt; AY(n/a) &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">FEDERAL CLYDE</td>
-          <td class="berco">S ULT</td>
-          <td class="dt">30/11 09:00</td>
-          <td class="ep relx" data-p="AG" data-d="2026-11-30">AG</td>
-          <td class="calado">7,27</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="AG" data-d="2026-11-30">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">PR(10:15) &gt; LZ(10:45) &gt; GL(10:45) &gt; AY(11:45) &gt; AG(n/a) &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">BETTYS LOVE</td>
-          <td class="berco">S TIP-3</td>
-          <td class="dt">30/11 09:30</td>
-          <td class="ep relx" data-p="SN" data-d="2026-11-30">SN</td>
-          <td class="calado">7,97</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="SN" data-d="2026-11-30">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">PR(10:15) &gt; LZ(10:45) &gt; GL(10:45) &gt; AY(11:45) &gt; AG(12:15) &gt; SN(n/a) &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">ALESSANDRO VOLTA</td>
-          <td class="berco">E AL 1</td>
-          <td class="dt">30/11 10:30</td>
-          <td class="ep relx" data-p="PR" data-d="2026-11-30">PR</td>
-          <td class="calado">7,60</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="PR" data-d="2026-11-30">B</td>
-          <td class="cal">55min</td>
-          <td class="esc esc-col">LZ &gt; GL &gt; AY(11:30) &gt; AG(11:45) &gt; SN(12:15) &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MANTA BEYOGLU</td>
-          <td class="berco">S AL 1</td>
-          <td class="dt">30/11 10:30</td>
-          <td class="ep relx" data-p="AN" data-d="2026-11-30">AN</td>
-          <td class="calado">7,50</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="AN" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">9h29</b></td>
-          <td class="esc esc-col">LZ(10:45) &gt; GL(10:45) &gt; AY(11:30) &gt; AG(12:00) &gt; SN(12:30) &gt; AN(n/a) &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">ECO COLONEL</td>
-          <td class="berco">E TIP-3</td>
-          <td class="dt">30/11 10:30</td>
-          <td class="ep relx" data-p="LZ" data-d="2026-11-30">LZ</td>
-          <td class="calado">8,88</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="LZ" data-d="2026-11-30">B</td>
-          <td class="cal">25min</td>
-          <td class="esc esc-col">GL &gt; AY(11:30) &gt; AG(11:45) &gt; SN(12:15) &gt; AN(13:00) &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">IRINA</td>
-          <td class="berco">E TGG</td>
-          <td class="dt">30/11 11:00</td>
-          <td class="ep relx" data-p="GL" data-d="2026-11-30">GL</td>
-          <td class="calado">7,05</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="GL" data-d="2026-11-30">B</td>
-          <td class="cal">55min</td>
-          <td class="esc esc-col">AY(11:30) &gt; AG(11:45) &gt; SN(12:15) &gt; AN(13:00) &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">LILA IZMIT</td>
-          <td class="berco">E AL 4</td>
-          <td class="dt">30/11 11:00</td>
-          <td class="ep relx" data-p="RG" data-d="2026-11-30">RG</td>
-          <td class="calado">7,10</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="RG" data-d="2026-11-30">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">AY(11:30) &gt; AG(11:45) &gt; SN(12:15) &gt; AN(13:00) &gt; RG(n/a) &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">YM MODERATION</td>
-          <td class="berco">S TC 1.2</td>
-          <td class="dt">30/11 12:00</td>
-          <td class="ep relx" data-p="AY" data-d="2026-11-30">AY</td>
-          <td class="calado">11,40</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="AY" data-d="2026-11-30">B</td>
-          <td class="cal">1h05</td>
-          <td class="esc esc-col">AG &gt; SN(12:15) &gt; AN(13:00) &gt; RG(13:15) &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">CMA CGM GEORGE SAND</td>
-          <td class="berco">S TC 3</td>
-          <td class="dt">30/11 12:30</td>
-          <td class="ep relx" data-p="AG" data-d="2026-11-30">AG</td>
-          <td class="calado">10,80</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="AG" data-d="2026-11-30">B</td>
-          <td class="cal">1h11</td>
-          <td class="esc esc-col">SN &gt; AN(13:00) &gt; RG(13:15) &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">NYK RUMINA</td>
-          <td class="berco">E TC 1.2</td>
-          <td class="dt">30/11 14:00</td>
-          <td class="ep relx" data-p="SN" data-d="2026-11-30">SN</td>
-          <td class="calado">10,40</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="SN" data-d="2026-11-30">B</td>
-          <td class="cal">2h10</td>
-          <td class="esc esc-col">AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MSC DAMLA</td>
-          <td class="berco">E BTP-2</td>
-          <td class="dt">30/11 14:00</td>
-          <td class="ep relx" data-p="AN" data-d="2026-11-30">AN</td>
-          <td class="calado">10,50</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="AN" data-d="2026-11-30">B</td>
-          <td class="cal">1h21</td>
-          <td class="esc esc-col">RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">GSL NINGBO <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">E TC 3</td>
-          <td class="dt">30/11 15:00</td>
-          <td class="ep relx" data-p="RG" data-d="2026-11-30">RG/ON</td>
-          <td class="calado">12,75</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="RG" data-d="2026-11-30">B/A</td>
-          <td class="cal">RG 1h47 / <b class="dl-a">ON 12h23</b></td>
-          <td class="esc esc-col">ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">SAO PAULO EXPRESS <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">E BTP-1</td>
-          <td class="dt">30/11 17:00</td>
-          <td class="ep relx" data-p="JL" data-d="2026-11-30">JL/CV</td>
-          <td class="calado">14,50</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="JL" data-d="2026-11-30">A/A</td>
-          <td class="cal"><b class="dl-a">CV 7h52</b></td>
-          <td class="esc esc-col">ON(17:15) &gt; JL(n/a) &gt; CV &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">SVEND</td>
-          <td class="berco">E CS 4</td>
-          <td class="dt">30/11 17:30</td>
-          <td class="ep relx" data-p="ON" data-d="2026-11-30">ON</td>
-          <td class="calado">8,10</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="ON" data-d="2026-11-30">B</td>
-          <td class="cal">1h07</td>
-          <td class="esc esc-col">JL(20:00) &gt; CV(20:00) &gt; GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">LOG-IN RESILIENTE</td>
-          <td class="berco">E TC 1.1</td>
-          <td class="dt">30/11 18:00</td>
-          <td class="ep relx" data-p="GO" data-d="2026-11-30">GO</td>
-          <td class="calado">11,50</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="GO" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">8h22</b></td>
-          <td class="esc esc-col">JL(20:00) &gt; CV(20:00) &gt; GO(n/a) &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">FLAMINIA</td>
-          <td class="berco">S 20/21</td>
-          <td class="dt">30/11 18:00</td>
-          <td class="ep relx" data-p="PR" data-d="2026-11-30">PR</td>
-          <td class="calado">14,35</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="PR" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">5h19</b></td>
-          <td class="esc esc-col">JL(19:15) &gt; CV(19:15) &gt; GO(19:30) &gt; PR(n/a) &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">SEBASTIAO CABOTO</td>
-          <td class="berco">S EMB-1</td>
-          <td class="dt">30/11 18:15</td>
-          <td class="ep relx" data-p="LZ" data-d="2026-11-30">LZ</td>
-          <td class="calado">9,50</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="LZ" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">5h15</b></td>
-          <td class="esc esc-col">JL(19:15) &gt; CV(19:15) &gt; GO(19:30) &gt; PR(20:00) &gt; LZ(n/a) &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">JAKARTA</td>
-          <td class="berco">S AL 2</td>
-          <td class="dt">30/11 18:30</td>
-          <td class="ep relx" data-p="GL" data-d="2026-11-30">GL</td>
-          <td class="calado">12,20</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="GL" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">6h24</b></td>
-          <td class="esc esc-col">JL(19:15) &gt; CV(19:15) &gt; GO(19:45) &gt; PR(20:15) &gt; LZ(20:45) &gt; GL(n/a) &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">BOW FLORA</td>
-          <td class="berco">S DOW</td>
-          <td class="dt">30/11 19:00</td>
-          <td class="ep relx" data-p="AY" data-d="2026-11-30">AY</td>
-          <td class="calado">8,00</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="AY" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">5h52</b></td>
-          <td class="esc esc-col">JL(19:30) &gt; CV(19:30) &gt; GO(19:30) &gt; PR(19:45) &gt; LZ(20:15) &gt; GL(20:45) &gt; AY(n/a) &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MSC MUSICA</td>
-          <td class="berco">S 25</td>
-          <td class="dt">30/11 19:00</td>
-          <td class="ep relx" data-p="AG" data-d="2026-11-30">AG</td>
-          <td class="calado">7,60</td>
-          <td class="brd"></td>
-          <td class="ab-a relx" data-p="AG" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">5h17</b></td>
-          <td class="esc esc-col">JL(19:15) &gt; CV(19:15) &gt; GO(19:30) &gt; PR(20:00) &gt; LZ(20:30) &gt; GL(21:00) &gt; AY(20:45) &gt; AG(n/a) &gt; SN &gt; AN &gt; RG &gt; ON</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">STENA CONTENDER</td>
-          <td class="berco">S AL 3</td>
-          <td class="dt">30/11 19:15</td>
-          <td class="ep relx" data-p="JL" data-d="2026-11-30">JL</td>
-          <td class="calado">8,50</td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="JL" data-d="2026-11-30">B</td>
-          <td class="cal">0min</td>
-          <td class="esc esc-col">CV &gt; GO(19:45) &gt; PR(20:15) &gt; LZ(20:45) &gt; GL(21:15) &gt; AY(21:00) &gt; AG(21:00) &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MAERSK FRANKFURT</td>
-          <td class="berco">E EMB-1</td>
-          <td class="dt">30/11 21:30</td>
-          <td class="ep relx" data-p="CV" data-d="2026-11-30">CV</td>
-          <td class="calado">10,80</td>
-          <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="CV" data-d="2026-11-30">B</td>
-          <td class="cal">2h13</td>
-          <td class="esc esc-col">GO &gt; PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">ARENDAL</td>
-          <td class="berco">E AL 2</td>
-          <td class="dt">30/11 21:30</td>
-          <td class="ep relx" data-p="GO" data-d="2026-11-30">GO</td>
-          <td class="calado">8,50</td>
-          <td class="brd">BB</td>
-          <td class="ab-b relx" data-p="GO" data-d="2026-11-30">B</td>
-          <td class="cal">2h11</td>
-          <td class="esc esc-col">PR &gt; LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">LE HAVRE EXPRESS</td>
-          <td class="berco">S EMB-2</td>
-          <td class="dt">30/11 23:00</td>
-          <td class="ep relx" data-p="PR" data-d="2026-11-30">PR</td>
-          <td class="calado">14,10</td>
-          <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="PR" data-d="2026-11-30">B</td>
-          <td class="cal">3h23</td>
-          <td class="esc esc-col">LZ &gt; GL &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">AGRI BRIGHT <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">S TIP-2</td>
-          <td class="dt">30/11 23:00</td>
-          <td class="ep relx" data-p="GL" data-d="2026-11-30">GL/AY</td>
-          <td class="calado">13,20</td>
-          <td class="brd">BB</td>
-          <td class="ab-b relx" data-p="GL" data-d="2026-11-30">B/B</td>
-          <td class="cal">GL 2h07 / AY 2h22</td>
-          <td class="esc esc-col">LZ &gt; AY &gt; AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; GL</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">GUARDIAN LEADER</td>
-          <td class="berco">S TEV</td>
-          <td class="dt">01/12 00:00</td>
-          <td class="ep relx" data-p="LZ" data-d="2026-11-30">LZ</td>
-          <td class="calado">9,20</td>
-          <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="LZ" data-d="2026-11-30">B</td>
-          <td class="cal">3h59</td>
-          <td class="esc esc-col">AG &gt; SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; GL &gt; AY &gt; LZ</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">LOG-IN POLARIS</td>
-          <td class="berco">S TC 2</td>
-          <td class="dt">01/12 01:00</td>
-          <td class="ep relx" data-p="AG" data-d="2026-11-30">AG</td>
-          <td class="calado">9,20</td>
-          <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="AG" data-d="2026-11-30">B</td>
-          <td class="cal">4h46</td>
-          <td class="esc esc-col">SN &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; GL &gt; AY &gt; LZ &gt; AG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">NYK RUMINA</td>
-          <td class="berco">S TC 1.2</td>
-          <td class="dt">01/12 01:30</td>
-          <td class="ep relx" data-p="SN" data-d="2026-11-30">SN</td>
-          <td class="calado">9,20</td>
-          <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="SN" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">10h23</b></td>
-          <td class="esc esc-col">SN(n/a) &gt; AN &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; GL &gt; AY &gt; LZ &gt; AG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">MORNING CONDUCTOR</td>
-          <td class="berco">E TEV</td>
-          <td class="dt">01/12 03:00</td>
-          <td class="ep relx" data-p="AN" data-d="2026-11-30">AN</td>
-          <td class="calado">8,20</td>
-          <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="AN" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">10h55</b></td>
-          <td class="esc esc-col">SN(03:15) &gt; AN(n/a) &gt; RG &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; GL &gt; AY &gt; LZ &gt; AG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">JI XIAN FENG</td>
-          <td class="berco">E TIP-2</td>
-          <td class="dt">01/12 03:00</td>
-          <td class="ep relx" data-p="RG" data-d="2026-11-30">RG</td>
-          <td class="calado">7,20</td>
-          <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="RG" data-d="2026-11-30">A</td>
-          <td class="cal"><b class="dl-a">10h49</b></td>
-          <td class="esc esc-col">SN(03:15) &gt; AN(05:00) &gt; RG(n/a) &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; GL &gt; AY &gt; LZ &gt; AG</td>
-        </tr><tr style="background:#ff4a4a;color:#fff">
-          <td class="vessel">EVER FAITH <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">E TC 2</td>
-          <td class="dt">01/12 04:00</td>
-          <td class="ep relx" data-p="SN" data-d="2026-11-30">SN/ON</td>
-          <td class="calado">10,80</td>
-          <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="SN" data-d="2026-11-30">B/A</td>
-          <td class="cal">SN 1h10 / <b class="dl-a">ON 8h58</b></td>
-          <td class="esc esc-col">AN(05:00) &gt; RG(06:30) &gt; ON &gt; JL &gt; CV &gt; GO &gt; PR &gt; GL &gt; AY &gt; LZ &gt; AG &gt; SN</td>
-        </tr><tr style="background:#66cc66;color:#000">
-          <td class="vessel">BEAST</td>
-          <td class="berco">S IB-OE</td>
-          <td class="dt">01/12 05:00</td>
-          <td class="ep relx" data-p="AN" data-d="2026-11-30">AN</td>
-          <td class="calado"></td>
-          <td class="brd"></td>
-          <td class="ab-b relx" data-p="AN" data-d="2026-11-30">B</td>
-          <td class="cal">44min</td>
-          <td class="esc esc-col"></td>
-        </tr><tr style="background:#33ccff;color:#000">
+        <tbody><tr style="background:#33ccff;color:#000">
           <td class="vessel">STENA PROSPEROUS</td>
           <td class="berco">E IB-OE</td>
           <td class="dt">01/12 07:30</td>
-          <td class="ep relx" data-p="RG" data-d="2026-12-01">RG</td>
+          <td class="ep relx" data-p="LB" data-d="2026-12-01">LB</td>
           <td class="calado">10,90</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="RG" data-d="2026-12-01">B</td>
-          <td class="cal">1h41</td>
-          <td class="esc esc-col">HL &gt; BZ &gt; LE &gt; MM &gt; EV &gt; CM &gt; GO &gt; CF &gt; GE &gt; NI &gt; SN &gt; RG</td>
+          <td class="ab-a relx" data-p="LB" data-d="2026-12-01">A</td>
+          <td class="cal"></td>
+          <td class="esc esc-col">LB(n/a) &gt; CF &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO</td>
         </tr><tr style="background:#33ccff;color:#000">
           <td class="vessel">BEAST</td>
           <td class="berco">S IB-OE</td>
           <td class="dt">01/12 07:30</td>
-          <td class="ep relx" data-p="HL" data-d="2026-12-01">HL</td>
+          <td class="ep relx" data-p="CF" data-d="2026-12-01">CF</td>
           <td class="calado">7,00</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="HL" data-d="2026-12-01">B</td>
+          <td class="ab-a relx" data-p="CF" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">BZ &gt; LE &gt; MM &gt; EV &gt; CM &gt; GO &gt; CF &gt; GE &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">LB(09:15) &gt; CF(n/a) &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO</td>
         </tr><tr style="background:#b7b7ff;color:#000">
           <td class="vessel">MAERSK LINS</td>
           <td class="berco">S BTP-3</td>
           <td class="dt">01/12 09:00</td>
-          <td class="ep relx" data-p="LB" data-d="2026-12-01">LB</td>
+          <td class="ep relx" data-p="EV" data-d="2026-12-01">EV</td>
           <td class="calado">14,40</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="LB" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="EV" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB(n/a) &gt; LE &gt; EV &gt; CM &gt; GO &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">LB(09:15) &gt; CF(09:45) &gt; EV(n/a) &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO</td>
         </tr><tr style="background:#b7b7ff;color:#000">
           <td class="vessel">LMZ FRANCISCO</td>
           <td class="berco">S 16/17</td>
           <td class="dt">01/12 10:00</td>
-          <td class="ep relx" data-p="LE" data-d="2026-12-01">LE</td>
+          <td class="ep relx" data-p="LB" data-d="2026-12-01">LB</td>
           <td class="calado">14,20</td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="LE" data-d="2026-12-01">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">LB(11:30) &gt; LE(n/a) &gt; EV &gt; CM &gt; GO &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="ab-b relx" data-p="LB" data-d="2026-12-01">B</td>
+          <td class="cal">37min</td>
+          <td class="esc esc-col">CF &gt; EV(11:30) &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MSC DAMLA</td>
           <td class="berco">S BTP-2</td>
           <td class="dt">01/12 10:30</td>
-          <td class="ep relx" data-p="EV" data-d="2026-12-01">EV</td>
+          <td class="ep relx" data-p="CF" data-d="2026-12-01">CF</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="EV" data-d="2026-12-01">A</td>
+          <td class="ab-b relx" data-p="CF" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB(11:30) &gt; LE(12:15) &gt; EV(n/a) &gt; CM &gt; GO &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">EV(11:30) &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">ASTRAEA SB</td>
           <td class="berco">S TEG</td>
           <td class="dt">01/12 11:00</td>
-          <td class="ep relx" data-p="CM" data-d="2026-12-01">CM</td>
-          <td class="calado">13,30</td>
+          <td class="ep relx" data-p="SN" data-d="2026-12-01">SN</td>
+          <td class="calado">13,37</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="CM" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="SN" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB(11:15) &gt; LE(12:00) &gt; EV(12:45) &gt; CM(n/a) &gt; GO &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">EV(11:15) &gt; SN(n/a) &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">LOG-IN RESILIENTE</td>
           <td class="berco">S TC 1.1</td>
           <td class="dt">01/12 11:00</td>
-          <td class="ep relx" data-p="GO" data-d="2026-12-01">GO</td>
+          <td class="ep relx" data-p="NI" data-d="2026-12-01">NI</td>
           <td class="calado">11,60</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="GO" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="NI" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB(11:15) &gt; LE(12:00) &gt; EV(13:00) &gt; CM(12:45) &gt; GO(n/a) &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">EV(11:15) &gt; SN(12:45) &gt; NI(n/a) &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">UNITY SPIRIT</td>
           <td class="berco">S 39</td>
           <td class="dt">01/12 12:00</td>
-          <td class="ep relx" data-p="LB" data-d="2026-12-01">LB</td>
+          <td class="ep relx" data-p="EV" data-d="2026-12-01">EV</td>
           <td class="calado">12,50</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="LB" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="EV" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LE &gt; EV(12:45) &gt; CM(12:30) &gt; GO(12:30) &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB</td>
+          <td class="esc esc-col">SN(12:30) &gt; NI(12:30) &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GREEN PORTOCEL</td>
           <td class="berco">S 35.2</td>
@@ -939,99 +299,99 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ep relx" data-p="LE" data-d="2026-12-01">LE</td>
           <td class="calado">13,47</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="LE" data-d="2026-12-01">B</td>
+          <td class="ab-a relx" data-p="LE" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; CM(12:45) &gt; GO(12:45) &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE</td>
+          <td class="esc esc-col">SN(12:45) &gt; NI(12:45) &gt; LE(n/a) &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">LOG-IN JATOBA</td>
           <td class="berco">E TC 1.2</td>
           <td class="dt">01/12 12:00</td>
-          <td class="ep relx" data-p="CF" data-d="2026-12-01">CF</td>
+          <td class="ep relx" data-p="GE" data-d="2026-12-01">GE</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="CF" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="GE" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; CM(12:45) &gt; GO(12:45) &gt; CF(n/a) &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE</td>
+          <td class="esc esc-col">SN(12:45) &gt; NI(12:45) &gt; LE(13:45) &gt; GE(n/a) &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK EVERGLADES</td>
           <td class="berco">E EMB-2</td>
           <td class="dt">01/12 12:00</td>
-          <td class="ep relx" data-p="GE" data-d="2026-12-01">GE</td>
+          <td class="ep relx" data-p="AY" data-d="2026-12-01">AY</td>
           <td class="calado">10,90</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="GE" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="AY" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; CM(12:45) &gt; GO(12:45) &gt; CF(14:00) &gt; GE(n/a) &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE</td>
+          <td class="esc esc-col">SN(12:45) &gt; NI(12:45) &gt; LE(13:45) &gt; GE(14:00) &gt; AY(n/a) &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GREEN RIO DE JANEIRO</td>
           <td class="berco">S EMB-4</td>
           <td class="dt">01/12 12:00</td>
-          <td class="ep relx" data-p="AY" data-d="2026-12-01">AY</td>
+          <td class="ep relx" data-p="CM" data-d="2026-12-01">CM</td>
           <td class="calado">13,10</td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="AY" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="CM" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; CM(12:45) &gt; GO(12:45) &gt; CF(13:30) &gt; GE(13:45) &gt; AY(n/a) &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE</td>
+          <td class="esc esc-col">SN(12:45) &gt; NI(12:45) &gt; LE(13:45) &gt; GE(13:30) &gt; AY(13:45) &gt; CM(n/a) &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MSC MELINE <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E BTP-3</td>
           <td class="dt">01/12 12:00</td>
-          <td class="ep relx" data-p="NI" data-d="2026-12-01">NI/SN</td>
-          <td class="calado">11,80</td>
-          <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="NI" data-d="2026-12-01">A/A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; CM(12:45) &gt; GO(12:45) &gt; CF(14:00) &gt; GE(14:30) &gt; AY(14:15) &gt; NI(n/a) &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE</td>
-        </tr><tr style="background:#ffffff;color:#000">
-          <td class="vessel">MSC MIGSAN <span class="p2">(2 PRÁTICOS)</span></td>
-          <td class="berco">E BTP-2</td>
-          <td class="dt">01/12 12:00</td>
           <td class="ep relx" data-p="RG" data-d="2026-12-01">RG/HL</td>
-          <td class="calado">12,30</td>
+          <td class="calado">11,80</td>
           <td class="brd">BE</td>
           <td class="ab-a relx" data-p="RG" data-d="2026-12-01">A/A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; CM(12:45) &gt; GO(12:45) &gt; CF(14:00) &gt; GE(14:30) &gt; AY(14:15) &gt; NI(15:00) &gt; SN(15:00) &gt; RG(n/a) &gt; HL &gt; LB &gt; LE</td>
+          <td class="esc esc-col">SN(12:45) &gt; NI(12:45) &gt; LE(13:45) &gt; GE(14:00) &gt; AY(14:30) &gt; CM(14:15) &gt; RG(n/a) &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV</td>
+        </tr><tr style="background:#ffffff;color:#000">
+          <td class="vessel">MSC MIGSAN <span class="p2">(2 PRÁTICOS)</span></td>
+          <td class="berco">E BTP-2</td>
+          <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 12:15 (provavelmente o horário ainda não foi atualizado)">01/12 12:00<br><span class="invi">⚠ livre 12:15</span></td>
+          <td class="ep relx" data-p="GO" data-d="2026-12-01">GO/LB</td>
+          <td class="calado">12,30</td>
+          <td class="brd">BE</td>
+          <td class="ab-a relx" data-p="GO" data-d="2026-12-01">A/A</td>
+          <td class="cal"></td>
+          <td class="esc esc-col">SN(12:45) &gt; NI(12:45) &gt; LE(13:45) &gt; GE(14:00) &gt; AY(14:30) &gt; CM(14:15) &gt; RG(15:00) &gt; HL(15:00) &gt; GO(n/a) &gt; LB &gt; CF &gt; EV</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">EMELINA</td>
           <td class="berco">E 39</td>
           <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 12:45 (provavelmente o horário ainda não foi atualizado)">01/12 12:30<br><span class="invi">⚠ livre 12:45</span></td>
-          <td class="ep relx" data-p="CM" data-d="2026-12-01">CM</td>
+          <td class="ep relx" data-p="SN" data-d="2026-12-01">SN</td>
           <td class="calado">7,50</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="CM" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="SN" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; GO(12:45) &gt; CF(14:00) &gt; GE(14:30) &gt; AY(14:15) &gt; NI(15:00) &gt; SN(15:00) &gt; RG(15:00) &gt; HL(15:00) &gt; LB &gt; LE &gt; CM</td>
+          <td class="esc esc-col">NI(12:45) &gt; LE(13:45) &gt; GE(14:00) &gt; AY(14:30) &gt; CM(14:15) &gt; RG(15:00) &gt; HL(15:00) &gt; GO(15:00) &gt; LB(15:00) &gt; CF &gt; EV &gt; SN</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GREEN RIO GRANDE</td>
           <td class="berco">E 35.2</td>
           <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 12:45 (provavelmente o horário ainda não foi atualizado)">01/12 12:30<br><span class="invi">⚠ livre 12:45</span></td>
-          <td class="ep relx" data-p="GO" data-d="2026-12-01">GO</td>
+          <td class="ep relx" data-p="NI" data-d="2026-12-01">NI</td>
           <td class="calado">9,45</td>
           <td class="brd">BB</td>
-          <td class="ab-b relx" data-p="GO" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="NI" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">EV(13:00) &gt; CF(14:00) &gt; GE(14:30) &gt; AY(14:15) &gt; NI(15:00) &gt; SN(15:00) &gt; RG(15:00) &gt; HL(15:00) &gt; LB &gt; LE &gt; CM &gt; GO</td>
+          <td class="esc esc-col">LE(13:45) &gt; GE(14:00) &gt; AY(14:30) &gt; CM(14:15) &gt; RG(15:00) &gt; HL(15:00) &gt; GO(15:00) &gt; LB(15:00) &gt; CF &gt; EV &gt; SN &gt; NI</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SHUN FU FA</td>
           <td class="berco">S TIP-4</td>
           <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 13:15 (provavelmente o horário ainda não foi atualizado)">01/12 13:00<br><span class="invi">⚠ livre 13:15</span></td>
-          <td class="ep relx" data-p="EV" data-d="2026-12-01">EV</td>
+          <td class="ep relx" data-p="CF" data-d="2026-12-01">CF</td>
           <td class="calado">6,60</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="EV" data-d="2026-12-01">B</td>
+          <td class="ab-a relx" data-p="CF" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CF(13:45) &gt; GE(14:00) &gt; AY(14:30) &gt; NI(14:15) &gt; SN(14:15) &gt; RG(14:15) &gt; HL(14:15) &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV</td>
+          <td class="esc esc-col">LE(14:00) &gt; GE(13:45) &gt; AY(14:00) &gt; CM(14:30) &gt; RG(14:15) &gt; HL(14:15) &gt; GO(14:15) &gt; LB(14:15) &gt; CF(n/a) &gt; EV &gt; SN &gt; NI</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">FLAG LAMA</td>
           <td class="berco">S 13/14</td>
           <td class="dt">01/12 14:00</td>
-          <td class="ep relx" data-p="CF" data-d="2026-12-01">CF</td>
+          <td class="ep relx" data-p="LE" data-d="2026-12-01">LE</td>
           <td class="calado">14,20</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="CF" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="LE" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GE &gt; AY(14:15) &gt; NI(14:15) &gt; SN(14:15) &gt; RG(14:15) &gt; HL(14:15) &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF</td>
+          <td class="esc esc-col">GE &gt; AY &gt; CM(14:15) &gt; RG(14:15) &gt; HL(14:15) &gt; GO(14:15) &gt; LB(14:15) &gt; CF(15:45) &gt; EV &gt; SN &gt; NI &gt; LE</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">VITAOCEAN</td>
           <td class="berco">E 13/14</td>
@@ -1041,7 +401,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-b relx" data-p="GE" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">AY &gt; NI(15:00) &gt; SN(15:00) &gt; RG(15:00) &gt; HL(15:00) &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE</td>
+          <td class="esc esc-col">AY &gt; CM &gt; RG(15:00) &gt; HL(15:00) &gt; GO(15:00) &gt; LB(15:00) &gt; CF(15:45) &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">KATANA GALAXY</td>
           <td class="berco">E IB?</td>
@@ -1051,157 +411,157 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd"></td>
           <td class="ab-b relx" data-p="AY" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY</td>
+          <td class="esc esc-col">CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF(15:45) &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">XIN HAI TONG 806</td>
           <td class="berco">S 12-A</td>
           <td class="dt">01/12 15:00</td>
-          <td class="ep relx" data-p="NI" data-d="2026-12-01">NI</td>
+          <td class="ep relx" data-p="CM" data-d="2026-12-01">CM</td>
           <td class="calado">13,49</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="NI" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="CM" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">SN &gt; RG &gt; HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI</td>
+          <td class="esc esc-col">RG &gt; HL &gt; GO &gt; LB &gt; CF(15:45) &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">NATHEA-M</td>
           <td class="berco">S IB BC</td>
           <td class="dt">01/12 15:00</td>
-          <td class="ep relx" data-p="SN" data-d="2026-12-01">SN</td>
+          <td class="ep relx" data-p="RG" data-d="2026-12-01">RG</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="SN" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="RG" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">RG &gt; HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN</td>
+          <td class="esc esc-col">HL &gt; GO &gt; LB &gt; CF(16:00) &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">AGAMEMNON II</td>
           <td class="berco">E 12-A</td>
           <td class="dt">01/12 15:30</td>
-          <td class="ep relx" data-p="RG" data-d="2026-12-01">RG</td>
+          <td class="ep relx" data-p="HL" data-d="2026-12-01">HL</td>
           <td class="calado">6,51</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="RG" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="HL" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG</td>
+          <td class="esc esc-col">GO &gt; LB &gt; CF(15:45) &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GSL NINGBO <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">S TC 3</td>
           <td class="dt">01/12 16:00</td>
-          <td class="ep relx" data-p="HL" data-d="2026-12-01">HL/LB</td>
+          <td class="ep relx" data-p="GO" data-d="2026-12-01">GO/LB</td>
           <td class="calado">12,00</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="HL" data-d="2026-12-01">B/A</td>
+          <td class="ab-b relx" data-p="GO" data-d="2026-12-01">B/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">LB &gt; CF &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MSC DOMITILLE <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E TC 3</td>
           <td class="dt">01/12 16:30</td>
-          <td class="ep relx" data-p="LE" data-d="2026-12-01">LE/CM</td>
+          <td class="ep relx" data-p="CF" data-d="2026-12-01">CF/EV</td>
           <td class="calado">11,80</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="LE" data-d="2026-12-01">A/A</td>
+          <td class="ab-b relx" data-p="CF" data-d="2026-12-01">B/A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB(17:45) &gt; LE(n/a) &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">EV &gt; SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GREEN RAUMA</td>
           <td class="berco">E CS 4</td>
           <td class="dt">01/12 16:30</td>
-          <td class="ep relx" data-p="GO" data-d="2026-12-01">GO</td>
+          <td class="ep relx" data-p="SN" data-d="2026-12-01">SN</td>
           <td class="calado">7,25</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="GO" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="SN" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB(17:45) &gt; LE(18:45) &gt; CM(18:45) &gt; GO(n/a) &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">EV(18:45) &gt; SN(n/a) &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MOYRA</td>
           <td class="berco">E DOW</td>
           <td class="dt">01/12 17:00</td>
-          <td class="ep relx" data-p="EV" data-d="2026-12-01">EV</td>
+          <td class="ep relx" data-p="NI" data-d="2026-12-01">NI</td>
           <td class="calado">9,30</td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="EV" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="NI" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LB(17:45) &gt; LE(18:45) &gt; CM(18:45) &gt; GO(19:00) &gt; EV(n/a) &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL</td>
+          <td class="esc esc-col">EV(18:45) &gt; SN(19:00) &gt; NI(n/a) &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">FRATERNELLE</td>
           <td class="berco">S 19</td>
           <td class="dt">01/12 21:00</td>
-          <td class="ep relx" data-p="LB" data-d="2026-12-01">LB</td>
+          <td class="ep relx" data-p="EV" data-d="2026-12-01">EV</td>
           <td class="calado">13,63</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="LB" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="EV" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LE &gt; CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB</td>
+          <td class="esc esc-col">SN &gt; NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK FRANKFURT</td>
           <td class="berco">S EMB-1</td>
           <td class="dt">01/12 21:00</td>
-          <td class="ep relx" data-p="LE" data-d="2026-12-01">LE</td>
+          <td class="ep relx" data-p="SN" data-d="2026-12-01">SN</td>
           <td class="calado">13,10</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="LE" data-d="2026-12-01">B</td>
+          <td class="ab-b relx" data-p="SN" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CM &gt; GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE</td>
+          <td class="esc esc-col">NI &gt; LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV &gt; SN</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SAO PAULO EXPRESS <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">S BTP-1</td>
           <td class="dt">01/12 21:00</td>
-          <td class="ep relx" data-p="CM" data-d="2026-12-01">CM/GO</td>
+          <td class="ep relx" data-p="NI" data-d="2026-12-01">NI/LE</td>
           <td class="calado">13,10</td>
           <td class="brd">BB</td>
-          <td class="ab-b relx" data-p="CM" data-d="2026-12-01">B/B</td>
+          <td class="ab-b relx" data-p="NI" data-d="2026-12-01">B/A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GO &gt; EV &gt; CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE &gt; CM</td>
+          <td class="esc esc-col">LE &gt; GE &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV &gt; SN &gt; NI</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK FREEPORT</td>
           <td class="berco">E EMB-1</td>
           <td class="dt">01/12 22:00</td>
-          <td class="ep relx" data-p="EV" data-d="2026-12-01">EV</td>
+          <td class="ep relx" data-p="GE" data-d="2026-12-01">GE</td>
           <td class="calado">11,00</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="EV" data-d="2026-12-01">B</td>
+          <td class="ab-a relx" data-p="GE" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CF &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV</td>
+          <td class="esc esc-col">LE(23:30) &gt; GE(n/a) &gt; AY &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV &gt; SN &gt; NI</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GRANDE GUINEA</td>
           <td class="berco">S VAL</td>
           <td class="dt">01/12 23:00</td>
-          <td class="ep relx" data-p="CF" data-d="2026-12-01">CF</td>
+          <td class="ep relx" data-p="AY" data-d="2026-12-01">AY</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="CF" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="AY" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CF(n/a) &gt; GE &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV</td>
+          <td class="esc esc-col">LE(23:30) &gt; GE(00:00) &gt; AY(n/a) &gt; CM &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV &gt; SN &gt; NI</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">PELICAN ARROW</td>
           <td class="berco">E VAL</td>
           <td class="dt">01/12 23:15</td>
-          <td class="ep relx" data-p="GE" data-d="2026-12-01">GE</td>
+          <td class="ep relx" data-p="CM" data-d="2026-12-01">CM</td>
           <td class="calado">11,85</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="GE" data-d="2026-12-01">A</td>
+          <td class="ab-a relx" data-p="CM" data-d="2026-12-01">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CF(01:15) &gt; GE(n/a) &gt; AY &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV</td>
+          <td class="esc esc-col">LE(23:30) &gt; GE(00:45) &gt; AY(01:15) &gt; CM(n/a) &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV &gt; SN &gt; NI</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK VENEZIA</td>
           <td class="berco">E LARGO</td>
           <td class="dt">02/12 00:00</td>
-          <td class="ep relx" data-p="AY" data-d="2026-12-01">AY</td>
+          <td class="ep relx" data-p="LE" data-d="2026-12-01">LE</td>
           <td class="calado"></td>
           <td class="brd"></td>
-          <td class="ab-a relx" data-p="AY" data-d="2026-12-01">A</td>
+          <td class="ab-b relx" data-p="LE" data-d="2026-12-01">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CF(01:15) &gt; GE(02:00) &gt; AY(n/a) &gt; NI &gt; SN &gt; RG &gt; HL &gt; LB &gt; LE &gt; CM &gt; GO &gt; EV</td>
+          <td class="esc esc-col">GE(00:45) &gt; AY(01:15) &gt; CM(02:00) &gt; RG &gt; HL &gt; GO &gt; LB &gt; CF &gt; EV &gt; SN &gt; NI &gt; LE</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SVEND</td>
           <td class="berco">S CS 4</td>
           <td class="dt">02/12 16:00</td>
-          <td class="ep relx" data-p="CF" data-d="2026-12-02">CF</td>
+          <td class="ep relx" data-p="GE" data-d="2026-12-02">GE</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="CF" data-d="2026-12-02">B</td>
+          <td class="ab-b relx" data-p="GE" data-d="2026-12-02">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GE &gt; MM &gt; NI &gt; SN &gt; RG &gt; HL &gt; BZ &gt; LE &gt; CM &gt; GO &gt; EV &gt; CF</td>
+          <td class="esc esc-col">CM &gt; MM &gt; RG &gt; HL &gt; GO &gt; BZ &gt; CF &gt; EV &gt; SN &gt; NI &gt; LE &gt; GE</td>
         </tr></tbody>
       </table>
     </div>
@@ -1220,7 +580,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
 
 <div id="relbox" onclick="if(event.target===this)this.style.display='none'"><div class="in" id="relin"></div></div>
 <script>
-var REL = {"d": {"AG": {"p": "AG", "ini": "30/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "30/11 07:30 CASTILLO DE MACEDA (S AGEO)", "f": "09:08", "fut": false, "ab": ""}, {"t": "30/11 11:00 LILA IZMIT (E AL 4)", "f": "13:01", "fut": false, "ab": ""}, {"t": "30/11 18:15 SEBASTIAO CABOTO (S EMB-1)", "f": "19:53", "fut": false, "ab": ""}, {"t": "01/12 01:30 NYK RUMINA (S TC 1.2)", "f": "02:38", "fut": false, "ab": ""}], "m2": [{"t": "30/11 09:00 FEDERAL CLYDE (S ULT)", "f": "11:13", "fut": false, "ab": "A"}, {"t": "30/11 12:30 CMA CGM GEORGE SAN (S TC 3)", "f": "13:43", "fut": false, "ab": "B"}, {"t": "30/11 19:00 MSC MUSICA (S 25)", "f": "20:08", "fut": false, "ab": "A"}, {"t": "01/12 01:00 LOG-IN POLARIS (S TC 2)", "f": "02:13", "fut": false, "ab": "B"}], "s12": {"n": 4, "maior": 337.0, "total": 1055.0, "mad": 68.0, "fechado": true, "maior_longo": 337.0, "total_longo": 763.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 4, "maior": 317.0, "total": 1093.0, "mad": 73.0, "fechado": true, "maior_longo": 317.0, "total_longo": 317.0, "total_ciclo": 369.0, "n_ciclo": 2}, "c2": {"med": 317.0, "n": 1, "lt5": 0}, "c12": {"med": 314.0, "n": 3, "lt5": 1}, "b0": 1796023800000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1796023800000], "hj": null, "vi": 1796023800000, "vd": [1796110200000, 1796196600000], "b2": [[[1796029200000, 1796037180000, "A", "30/11 09:00 FEDERAL CLYDE (S ULT)"], [1796041800000, 1796046180000, "B", "30/11 12:30 CMA CGM GEORGE SAN (S TC 3)"], [1796065200000, 1796069280000, "A", "30/11 19:00 MSC MUSICA (S 25)"], [1796086800000, 1796091180000, "B", "01/12 01:00 LOG-IN POLARIS (S TC 2)"]], [[1796023800000, 1796029200000, 90, "inicio", "", null], [1796037180000, 1796041800000, 77, "ciclo", "", 71], [1796046180000, 1796065200000, 317, "longo", "", null], [1796069280000, 1796086800000, 292, "ciclo", "", 286], [1796091180000, 1796110200000, 317, "fimserv", "", null]]], "b12": [[[1796023800000, 1796029680000, "", "30/11 07:30 CASTILLO DE MACEDA (S AGEO)"], [1796036400000, 1796043660000, "", "30/11 11:00 LILA IZMIT (E AL 4)"], [1796062500000, 1796068380000, "", "30/11 18:15 SEBASTIAO CABOTO (S EMB-1)"], [1796088600000, 1796092680000, "", "01/12 01:30 NYK RUMINA (S TC 1.2)"]], [[1796029680000, 1796036400000, 112, "longo", "", null], [1796043660000, 1796062500000, 314, "longo", "", null], [1796068380000, 1796088600000, 337, "longo", "", null], [1796092680000, 1796110200000, 292, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "AN": {"p": "AN", "ini": "27/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 4, "corte": "01/12 09:00", "m12": [{"t": "27/11 08:30 MSC SOTIRIA III (E BTP-2)", "f": "10:35", "fut": false, "ab": ""}, {"t": "28/11 00:00 EVER FAIR (S TC 3)", "f": "01:13", "fut": false, "ab": ""}, {"t": "28/11 07:30 CMA CGM YUKON (E BTP-3)", "f": "09:29", "fut": false, "ab": ""}, {"t": "28/11 16:00 HORIZON RAY (E TEV)", "f": "17:08", "fut": false, "ab": ""}, {"t": "28/11 22:30 MSC SOTIRIA III (S BTP-2)", "f": "00:23", "fut": false, "ab": ""}, {"t": "29/11 07:30 MAERSK CHACHAI (E BTP-2)", "f": "09:35", "fut": false, "ab": ""}, {"t": "29/11 17:00 COSTA DIADEMA (S 32/33)", "f": "17:53", "fut": false, "ab": ""}, {"t": "30/11 05:00 LOG-IN POLARIS (E TC 2)", "f": "06:11", "fut": false, "ab": ""}, {"t": "30/11 08:00 MSC NATASHA XIII (S BTP-1)", "f": "09:53", "fut": false, "ab": ""}, {"t": "30/11 17:30 SVEND (E CS 4)", "f": "19:02", "fut": false, "ab": ""}, {"t": "30/11 23:00 AGRI BRIGHT (S TIP-2)", "f": "01:15", "fut": false, "ab": ""}], "m2": [{"t": "27/11 14:30 PEACE BAND (S CS 3)", "f": "16:08", "fut": false, "ab": "A"}, {"t": "27/11 17:00 BOW FLORA (M AL 3 → IB BC)", "f": "18:16", "fut": false, "ab": "B"}, {"t": "28/11 07:30 CMA CGM YUKON (E BTP-3)", "f": "09:29", "fut": false, "ab": "A"}, {"t": "28/11 11:30 GUO HAI LIAN 802 (S CTRLE)", "f": "12:38", "fut": false, "ab": "B"}, {"t": "29/11 03:00 DIONE (E 38)", "f": "04:03", "fut": false, "ab": "A"}, {"t": "29/11 05:30 MSC DIVINA (E 30)", "f": "06:37", "fut": false, "ab": "B"}, {"t": "29/11 19:30 GREEK SEAS (E OUT-3)", "f": "20:49", "fut": false, "ab": "A"}, {"t": "29/11 23:30 OCEAN RELAY (S 12-P)", "f": "01:01", "fut": false, "ab": "B"}, {"t": "30/11 10:30 MANTA BEYOGLU (S AL 1)", "f": "12:27", "fut": false, "ab": "A"}, {"t": "30/11 14:00 MSC DAMLA (E BTP-2)", "f": "16:05", "fut": false, "ab": "B"}, {"t": "01/12 03:00 MORNING CONDUCTOR (E TEV)", "f": "04:08", "fut": false, "ab": "A"}, {"t": "01/12 05:00 BEAST (cancelada)", "f": "", "fut": false, "ab": ""}], "s12": {"n": 11, "maior": 805.0, "total": 4673.0, "mad": 171.0, "fechado": true, "maior_longo": 805.0, "total_longo": 4238.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 11, "maior": 862.0, "total": 4789.0, "mad": 301.0, "fechado": true, "maior_longo": 862.0, "total_longo": 3653.0, "total_ciclo": 566.0, "n_ciclo": 6}, "c2": {"med": 773.0, "n": 5, "lt5": 0}, "c12": {"med": 409.0, "n": 10, "lt5": 2}, "b0": 1795764600000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1795764600000, 1795851000000, 1795937400000, 1796023800000], "hj": null, "vi": 1795764600000, "vd": [1795851000000, 1795937400000], "b2": [[[1795789800000, 1795795680000, "A", "27/11 14:30 PEACE BAND (S CS 3)"], [1795798800000, 1795803360000, "B", "27/11 17:00 BOW FLORA (M AL 3 → IB BC)"], [1795851000000, 1795858140000, "A", "28/11 07:30 CMA CGM YUKON (E BTP-3)"], [1795865400000, 1795869480000, "B", "28/11 11:30 GUO HAI LIAN 802 (S CTRLE)"], [1795921200000, 1795924980000, "A", "29/11 03:00 DIONE (E 38)"], [1795930200000, 1795934220000, "B", "29/11 05:30 MSC DIVINA (E 30)"], [1795980600000, 1795985340000, "A", "29/11 19:30 GREEK SEAS (E OUT-3)"], [1795995000000, 1796000460000, "B", "29/11 23:30 OCEAN RELAY (S 12-P)"], [1796034600000, 1796041620000, "A", "30/11 10:30 MANTA BEYOGLU (S AL 1)"], [1796047200000, 1796054700000, "B", "30/11 14:00 MSC DAMLA (E BTP-2)"], [1796094000000, 1796098080000, "A", "01/12 03:00 MORNING CONDUCTOR (E TEV)"]], [[1795764600000, 1795789800000, 420, "inicio", "", null], [1795795680000, 1795798800000, 52, "ciclo", "", 31], [1795803360000, 1795851000000, 794, "longo", "", null], [1795858140000, 1795865400000, 121, "ciclo", "", 117], [1795869480000, 1795921200000, 862, "longo", "", null], [1795924980000, 1795930200000, 87, "ciclo", "", 75], [1795934220000, 1795980600000, 773, "longo", "", null], [1795985340000, 1795995000000, 161, "ciclo", "", 148], [1796000460000, 1796034600000, 569, "longo", "", null], [1796041620000, 1796047200000, 93, "ciclo", "", 81], [1796054700000, 1796094000000, 655, "longo", "", null], [1796098080000, 1796101200000, 52, "ciclo", "", 44], [1796101200000, 1796110200000, 150, "fimserv", "", null]]], "b12": [[[1795768200000, 1795775700000, "", "27/11 08:30 MSC SOTIRIA III (E BTP-2)"], [1795824000000, 1795828380000, "", "28/11 00:00 EVER FAIR (S TC 3)"], [1795851000000, 1795858140000, "", "28/11 07:30 CMA CGM YUKON (E BTP-3)"], [1795881600000, 1795885680000, "", "28/11 16:00 HORIZON RAY (E TEV)"], [1795905000000, 1795911780000, "", "28/11 22:30 MSC SOTIRIA III (S BTP-2)"], [1795937400000, 1795944900000, "", "29/11 07:30 MAERSK CHACHAI (E BTP-2)"], [1795971600000, 1795974780000, "", "29/11 17:00 COSTA DIADEMA (S 32/33)"], [1796014800000, 1796019060000, "", "30/11 05:00 LOG-IN POLARIS (E TC 2)"], [1796025600000, 1796032380000, "", "30/11 08:00 MSC NATASHA XIII (S BTP-1)"], [1796059800000, 1796065320000, "", "30/11 17:30 SVEND (E CS 4)"], [1796079600000, 1796087700000, "", "30/11 23:00 AGRI BRIGHT (S TIP-2)"]], [[1795764600000, 1795768200000, 60, "inicio", "", null], [1795775700000, 1795824000000, 805, "longo", "", null], [1795828380000, 1795851000000, 377, "longo", "", null], [1795858140000, 1795881600000, 391, "longo", "", null], [1795885680000, 1795905000000, 322, "longo", "", null], [1795911780000, 1795937400000, 427, "longo", "", null], [1795944900000, 1795971600000, 445, "longo", "", null], [1795974780000, 1796014800000, 667, "longo", "", null], [1796019060000, 1796025600000, 109, "longo", "", null], [1796032380000, 1796059800000, 457, "longo", "", null], [1796065320000, 1796079600000, 238, "longo", "", null], [1796087700000, 1796110200000, 375, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "AY": {"p": "AY", "ini": "29/11 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 3, "corte": "01/12 09:00", "m12": [{"t": "29/11 12:30 BOW FLORA (M IB BC → DOW)", "f": "13:48", "fut": false, "ab": ""}, {"t": "29/11 20:30 MSC UNIFIC VI (S EMB-2)", "f": "22:03", "fut": false, "ab": ""}, {"t": "30/11 10:30 ALESSANDRO VOLTA (E AL 1)", "f": "12:41", "fut": false, "ab": ""}, {"t": "30/11 12:30 CMA CGM GEORGE SAN (S TC 3)", "f": "13:43", "fut": false, "ab": ""}, {"t": "30/11 19:00 MSC MUSICA (S 25)", "f": "20:08", "fut": false, "ab": ""}, {"t": "01/12 04:00 EVER FAITH (E TC 2)", "f": "05:11", "fut": false, "ab": ""}, {"t": "01/12 07:30 BEAST (S IB-OE)", "f": "09:03", "fut": false, "ab": ""}], "m2": [{"t": "29/11 14:00 MAERSK LINS (E BTP-3)", "f": "15:59", "fut": false, "ab": "A"}, {"t": "29/11 17:00 COSTA DIADEMA (S 32/33)", "f": "17:53", "fut": false, "ab": "B"}, {"t": "30/11 09:00 ARENDAL (S AL 4)", "f": "10:48", "fut": false, "ab": "A"}, {"t": "30/11 12:00 YM MODERATION (S TC 1.2)", "f": "13:08", "fut": false, "ab": "B"}, {"t": "30/11 19:00 BOW FLORA (S DOW)", "f": "20:08", "fut": false, "ab": "A"}, {"t": "30/11 23:00 AGRI BRIGHT (S TIP-2)", "f": "01:15", "fut": false, "ab": "B"}], "s12": {"n": 7, "maior": 747.0, "total": 2377.0, "mad": 60.0, "fechado": false, "maior_longo": 747.0, "total_longo": 2077.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 6, "maior": 907.0, "total": 2419.0, "mad": 75.0, "fechado": false, "maior_longo": 907.0, "total_longo": 1724.0, "total_ciclo": 305.0, "n_ciclo": 3}, "c2": {"med": 629.5, "n": 2, "lt5": 0}, "c12": {"med": 359.5, "n": 6, "lt5": 2}, "b0": 1795937400000, "b1": 1796196600000, "ag": 1796115600000, "dd": [1795937400000, 1796023800000], "hj": 1796110200000, "vi": 1795937400000, "vd": [1796023800000, 1796110200000], "b2": [[[1795960800000, 1795967940000, "A", "29/11 14:00 MAERSK LINS (E BTP-3)"], [1795971600000, 1795974780000, "B", "29/11 17:00 COSTA DIADEMA (S 32/33)"], [1796029200000, 1796035680000, "A", "30/11 09:00 ARENDAL (S AL 4)"], [1796040000000, 1796044080000, "B", "30/11 12:00 YM MODERATION (S TC 1.2)"], [1796065200000, 1796069280000, "A", "30/11 19:00 BOW FLORA (S DOW)"], [1796079600000, 1796087700000, "B", "30/11 23:00 AGRI BRIGHT (S TIP-2)"]], [[1795937400000, 1795960800000, 390, "inicio", "", null], [1795967940000, 1795971600000, 61, "ciclo", "", 55], [1795974780000, 1796029200000, 907, "longo", "", null], [1796035680000, 1796040000000, 72, "ciclo", "", 65], [1796044080000, 1796065200000, 352, "longo", "", null], [1796069280000, 1796079600000, 172, "ciclo", "", 142], [1796087700000, 1796115600000, 465, "andamento", "", null]]], "b12": [[[1795955400000, 1795960080000, "", "29/11 12:30 BOW FLORA (M IB BC → DOW)"], [1795984200000, 1795989780000, "", "29/11 20:30 MSC UNIFIC VI (S EMB-2)"], [1796034600000, 1796042460000, "", "30/11 10:30 ALESSANDRO VOLTA (E AL 1)"], [1796041800000, 1796046180000, "", "30/11 12:30 CMA CGM GEORGE SAN (S TC 3)"], [1796065200000, 1796069280000, "", "30/11 19:00 MSC MUSICA (S 25)"], [1796097600000, 1796101860000, "", "01/12 04:00 EVER FAITH (E TC 2)"], [1796110200000, 1796115600000, "", "01/12 07:30 BEAST (S IB-OE)"]], [[1795937400000, 1795955400000, 300, "inicio", "", null], [1795960080000, 1795984200000, 402, "longo", "", null], [1795989780000, 1796034600000, 747, "longo", "", null], [1796042460000, 1796041800000, -11, "longo", "", null], [1796046180000, 1796065200000, 317, "longo", "", null], [1796069280000, 1796097600000, 472, "longo", "", null], [1796101860000, 1796110200000, 139, "longo", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "CF": {"p": "CF", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "01/12 09:00 MAERSK LINS (S BTP-3)", "f": "10:48", "fut": false, "ab": ""}], "m2": [], "s12": {"n": 1, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[[1796115600000, 1796115600000, "", "01/12 09:00 MAERSK LINS (S BTP-3)"]], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "CM": {"p": "CM", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "CV": {"p": "CV", "ini": "30/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "30/11 11:00 IRINA (E TGG)", "f": "12:06", "fut": false, "ab": ""}, {"t": "30/11 18:00 FLAMINIA (S 20/21)", "f": "19:23", "fut": false, "ab": ""}, {"t": "01/12 01:00 LOG-IN POLARIS (S TC 2)", "f": "02:13", "fut": false, "ab": ""}], "m2": [{"t": "30/11 07:30 CASTILLO DE MACEDA (S AGEO)", "f": "09:08", "fut": false, "ab": "B"}, {"t": "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)", "f": "19:05", "fut": false, "ab": "A"}, {"t": "30/11 21:30 MAERSK FRANKFURT (E EMB-1)", "f": "23:14", "fut": false, "ab": "B"}], "s12": {"n": 3, "maior": 354.0, "total": 1218.0, "mad": 73.0, "fechado": true, "maior_longo": 354.0, "total_longo": 691.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 3, "maior": 496.0, "total": 1113.0, "mad": 0.0, "fechado": true, "maior_longo": 472.0, "total_longo": 472.0, "total_ciclo": 145.0, "n_ciclo": 1}, "c2": {"med": 472.0, "n": 1, "lt5": 0}, "c12": {"med": 345.5, "n": 2, "lt5": 0}, "b0": 1796023800000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1796023800000], "hj": null, "vi": 1796023800000, "vd": [1796110200000, 1796196600000], "b2": [[[1796023800000, 1796029680000, "B", "30/11 07:30 CASTILLO DE MACEDA (S AGEO)"], [1796058000000, 1796065500000, "A", "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)"], [1796074200000, 1796080440000, "B", "30/11 21:30 MAERSK FRANKFURT (E EMB-1)"]], [[1796029680000, 1796058000000, 472, "longo", "", null], [1796065500000, 1796074200000, 145, "ciclo", "", 133], [1796080440000, 1796110200000, 496, "fimserv", "", null]]], "b12": [[[1796036400000, 1796040360000, "", "30/11 11:00 IRINA (E TGG)"], [1796061600000, 1796066580000, "", "30/11 18:00 FLAMINIA (S 20/21)"], [1796086800000, 1796091180000, "", "01/12 01:00 LOG-IN POLARIS (S TC 2)"]], [[1796023800000, 1796036400000, 210, "inicio", "", null], [1796040360000, 1796061600000, 354, "longo", "", null], [1796066580000, 1796086800000, 337, "longo", "", null], [1796091180000, 1796110200000, 317, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "EV": {"p": "EV", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "GE": {"p": "GE", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "GL": {"p": "GL", "ini": "28/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 3, "corte": "01/12 09:00", "m12": [{"t": "28/11 15:00 MSC NATASHA XIII (E BTP-1)", "f": "17:05", "fut": false, "ab": ""}, {"t": "28/11 21:00 VITA UNITY (E 37.1)", "f": "22:04", "fut": false, "ab": ""}, {"t": "29/11 07:30 ORANGE SKY (E CTRLE)", "f": "08:34", "fut": false, "ab": ""}, {"t": "29/11 16:30 HORIZON RAY (S TEV)", "f": "17:38", "fut": false, "ab": ""}, {"t": "30/11 03:00 COSCO SHIPPING MEX (S TC 2)", "f": "04:13", "fut": false, "ab": ""}, {"t": "30/11 09:30 BETTYS LOVE (S TIP-3)", "f": "11:38", "fut": false, "ab": ""}, {"t": "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)", "f": "19:05", "fut": false, "ab": ""}, {"t": "30/11 23:00 LE HAVRE EXPRESS (S EMB-2)", "f": "00:33", "fut": false, "ab": ""}], "m2": [{"t": "28/11 20:30 MSC UNIFIC VI (E EMB-2)", "f": "22:09", "fut": false, "ab": "A"}, {"t": "28/11 22:30 ML SWALLOW (S 30)", "f": "23:38", "fut": false, "ab": "B"}, {"t": "29/11 14:00 NATHEA-M (E IB BC)", "f": "15:31", "fut": false, "ab": "A"}, {"t": "29/11 16:30 HORIZON RAY (S TEV)", "f": "17:38", "fut": false, "ab": "B"}, {"t": "30/11 08:00 MSC NATASHA XIII (S BTP-1)", "f": "09:53", "fut": false, "ab": "A"}, {"t": "30/11 11:00 IRINA (E TGG)", "f": "12:06", "fut": false, "ab": "B"}, {"t": "30/11 18:30 JAKARTA (S AL 2)", "f": "20:23", "fut": false, "ab": "A"}, {"t": "30/11 23:00 AGRI BRIGHT (S TIP-2)", "f": "01:15", "fut": false, "ab": "B"}], "s12": {"n": 8, "maior": 566.0, "total": 3580.0, "mad": 106.0, "fechado": true, "maior_longo": 566.0, "total_longo": 2713.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 8, "maior": 862.0, "total": 3567.0, "mad": 75.0, "fechado": true, "maior_longo": 862.0, "total_longo": 2108.0, "total_ciclo": 304.0, "n_ciclo": 4}, "c2": {"med": 862.0, "n": 3, "lt5": 0}, "c12": {"med": 322.0, "n": 7, "lt5": 2}, "b0": 1795851000000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1795851000000, 1795937400000, 1796023800000], "hj": null, "vi": 1795851000000, "vd": [1795937400000, 1796023800000], "b2": [[[1795897800000, 1795903740000, "A", "28/11 20:30 MSC UNIFIC VI (E EMB-2)"], [1795905000000, 1795909080000, "B", "28/11 22:30 ML SWALLOW (S 30)"], [1795960800000, 1795966260000, "A", "29/11 14:00 NATHEA-M (E IB BC)"], [1795969800000, 1795973880000, "B", "29/11 16:30 HORIZON RAY (S TEV)"], [1796025600000, 1796032380000, "A", "30/11 08:00 MSC NATASHA XIII (S BTP-1)"], [1796036400000, 1796040360000, "B", "30/11 11:00 IRINA (E TGG)"], [1796063400000, 1796070180000, "A", "30/11 18:30 JAKARTA (S AL 2)"], [1796079600000, 1796087700000, "B", "30/11 23:00 AGRI BRIGHT (S TIP-2)"]], [[1795851000000, 1795897800000, 780, "inicio", "", null], [1795903740000, 1795905000000, 21, "ciclo", "", 14], [1795909080000, 1795960800000, 862, "longo", "", null], [1795966260000, 1795969800000, 59, "ciclo", "", 51], [1795973880000, 1796025600000, 862, "longo", "", null], [1796032380000, 1796036400000, 67, "ciclo", "", 55], [1796040360000, 1796063400000, 384, "longo", "", null], [1796070180000, 1796079600000, 157, "ciclo", "", 127], [1796087700000, 1796110200000, 375, "fimserv", "", null]]], "b12": [[[1795878000000, 1795885500000, "", "28/11 15:00 MSC NATASHA XIII (E BTP-1)"], [1795899600000, 1795903440000, "", "28/11 21:00 VITA UNITY (E 37.1)"], [1795937400000, 1795941240000, "", "29/11 07:30 ORANGE SKY (E CTRLE)"], [1795969800000, 1795973880000, "", "29/11 16:30 HORIZON RAY (S TEV)"], [1796007600000, 1796011980000, "", "30/11 03:00 COSCO SHIPPING MEX (S TC 2)"], [1796031000000, 1796038680000, "", "30/11 09:30 BETTYS LOVE (S TIP-3)"], [1796058000000, 1796065500000, "", "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)"], [1796079600000, 1796085180000, "", "30/11 23:00 LE HAVRE EXPRESS (S EMB-2)"]], [[1795851000000, 1795878000000, 450, "inicio", "", null], [1795885500000, 1795899600000, 235, "longo", "", null], [1795903440000, 1795937400000, 566, "longo", "", null], [1795941240000, 1795969800000, 476, "longo", "", null], [1795973880000, 1796007600000, 562, "longo", "", null], [1796011980000, 1796031000000, 317, "longo", "", null], [1796038680000, 1796058000000, 322, "longo", "", null], [1796065500000, 1796079600000, 235, "longo", "", null], [1796085180000, 1796110200000, 417, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "GO": {"p": "GO", "ini": "28/11 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 4, "corte": "01/12 09:00", "m12": [{"t": "28/11 12:30 MAERSK LA PAZ (S BTP-1)", "f": "14:23", "fut": false, "ab": ""}, {"t": "28/11 20:30 MSC UNIFIC VI (E EMB-2)", "f": "22:09", "fut": false, "ab": ""}, {"t": "29/11 06:15 COSTA DIADEMA (E 32/33)", "f": "07:21", "fut": false, "ab": ""}, {"t": "29/11 14:00 MAERSK LINS (E BTP-3)", "f": "15:59", "fut": false, "ab": ""}, {"t": "29/11 23:30 OCEAN RELAY (S 12-P)", "f": "01:01", "fut": false, "ab": ""}, {"t": "30/11 09:00 ARENDAL (S AL 4)", "f": "10:48", "fut": false, "ab": ""}, {"t": "30/11 15:00 GSL NINGBO (E TC 3)", "f": "16:11", "fut": false, "ab": ""}, {"t": "30/11 21:30 MAERSK FRANKFURT (E EMB-1)", "f": "23:14", "fut": false, "ab": ""}], "m2": [{"t": "28/11 16:30 NORD HELSINKI (M 32 → 34)", "f": "17:31", "fut": false, "ab": "A"}, {"t": "28/11 18:00 SAN AUGUSTIN MAERS (S EMB-2)", "f": "19:33", "fut": false, "ab": "B"}, {"t": "29/11 08:30 YM MODERATION (S EMB-1)", "f": "10:08", "fut": false, "ab": "A"}, {"t": "29/11 11:30 CMA CGM YUKON (S BTP-3)", "f": "13:18", "fut": false, "ab": "B"}, {"t": "30/11 06:30 MSC MUSICA (E 25)", "f": "07:54", "fut": false, "ab": "A"}, {"t": "30/11 08:30 KARPATY (S TGG)", "f": "09:38", "fut": false, "ab": "B"}, {"t": "30/11 18:00 LOG-IN RESILIENTE (E TC 1.1)", "f": "19:07", "fut": false, "ab": "A"}, {"t": "30/11 21:30 ARENDAL (E AL 2)", "f": "23:37", "fut": false, "ab": "B"}], "s12": {"n": 8, "maior": 586.0, "total": 3639.0, "mad": 61.0, "fechado": false, "maior_longo": 586.0, "total_longo": 3339.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 8, "maior": 1032.0, "total": 3704.0, "mad": 0.0, "fechado": false, "maior_longo": 1032.0, "total_longo": 2874.0, "total_ciclo": 290.0, "n_ciclo": 4}, "c2": {"med": 777.0, "n": 3, "lt5": 0}, "c12": {"med": 399.0, "n": 7, "lt5": 1}, "b0": 1795851000000, "b1": 1796196600000, "ag": 1796115600000, "dd": [1795851000000, 1795937400000, 1796023800000], "hj": 1796110200000, "vi": 1795851000000, "vd": [1795937400000, 1796023800000], "b2": [[[1795883400000, 1795887060000, "A", "28/11 16:30 NORD HELSINKI (M 32 → 34)"], [1795888800000, 1795894380000, "B", "28/11 18:00 SAN AUGUSTIN MAERS (S EMB-2)"], [1795941000000, 1795946880000, "A", "29/11 08:30 YM MODERATION (S EMB-1)"], [1795951800000, 1795958280000, "B", "29/11 11:30 CMA CGM YUKON (S BTP-3)"], [1796020200000, 1796025240000, "A", "30/11 06:30 MSC MUSICA (E 25)"], [1796027400000, 1796031480000, "B", "30/11 08:30 KARPATY (S TGG)"], [1796061600000, 1796065620000, "A", "30/11 18:00 LOG-IN RESILIENTE (E TC 1.1)"], [1796074200000, 1796081820000, "B", "30/11 21:30 ARENDAL (E AL 2)"]], [[1795851000000, 1795883400000, 540, "inicio", "", null], [1795887060000, 1795888800000, 29, "ciclo", "", 15], [1795894380000, 1795941000000, 777, "longo", "", null], [1795946880000, 1795951800000, 82, "ciclo", "", 63], [1795958280000, 1796020200000, 1032, "longo", "", null], [1796025240000, 1796027400000, 36, "ciclo", "", 30], [1796031480000, 1796061600000, 502, "longo", "", null], [1796065620000, 1796074200000, 143, "ciclo", "", 131], [1796081820000, 1796115600000, 563, "andamento", "", null]]], "b12": [[[1795869000000, 1795875780000, "", "28/11 12:30 MAERSK LA PAZ (S BTP-1)"], [1795897800000, 1795903740000, "", "28/11 20:30 MSC UNIFIC VI (E EMB-2)"], [1795932900000, 1795936860000, "", "29/11 06:15 COSTA DIADEMA (E 32/33)"], [1795960800000, 1795967940000, "", "29/11 14:00 MAERSK LINS (E BTP-3)"], [1795995000000, 1796000460000, "", "29/11 23:30 OCEAN RELAY (S 12-P)"], [1796029200000, 1796035680000, "", "30/11 09:00 ARENDAL (S AL 4)"], [1796050800000, 1796055060000, "", "30/11 15:00 GSL NINGBO (E TC 3)"], [1796074200000, 1796080440000, "", "30/11 21:30 MAERSK FRANKFURT (E EMB-1)"]], [[1795851000000, 1795869000000, 300, "inicio", "", null], [1795875780000, 1795897800000, 367, "longo", "", null], [1795903740000, 1795932900000, 486, "longo", "", null], [1795936860000, 1795960800000, 399, "longo", "", null], [1795967940000, 1795995000000, 451, "longo", "", null], [1796000460000, 1796029200000, 479, "longo", "", null], [1796035680000, 1796050800000, 252, "longo", "", null], [1796055060000, 1796074200000, 319, "longo", "", null], [1796080440000, 1796115600000, 586, "andamento", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "HL": {"p": "HL", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [{"t": "01/12 07:30 BEAST (S IB-OE)", "f": "09:03", "fut": false, "ab": "B"}], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 1, "maior": 0, "total": 0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[[1796110200000, 1796115600000, "B", "01/12 07:30 BEAST (S IB-OE)"]], []], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "JL": {"p": "JL", "ini": "30/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "30/11 10:30 MANTA BEYOGLU (S AL 1)", "f": "12:27", "fut": false, "ab": ""}, {"t": "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)", "f": "19:05", "fut": false, "ab": ""}, {"t": "30/11 23:00 AGRI BRIGHT (S TIP-2)", "f": "01:15", "fut": false, "ab": ""}], "m2": [{"t": "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)", "f": "19:05", "fut": false, "ab": "A"}, {"t": "30/11 19:15 STENA CONTENDER (S AL 3)", "f": "20:58", "fut": false, "ab": "B"}], "s12": {"n": 3, "maior": 375.0, "total": 1063.0, "mad": 75.0, "fechado": true, "maior_longo": 273.0, "total_longo": 508.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 2, "maior": 632.0, "total": 1212.0, "mad": 0.0, "fechado": true, "maior_longo": 0, "total_longo": 0, "total_ciclo": 10.0, "n_ciclo": 1}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": 254.0, "n": 2, "lt5": 2}, "b0": 1796023800000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1796023800000], "hj": null, "vi": 1796023800000, "vd": [1796110200000, 1796196600000], "b2": [[[1796058000000, 1796065500000, "A", "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)"], [1796066100000, 1796072280000, "B", "30/11 19:15 STENA CONTENDER (S AL 3)"]], [[1796023800000, 1796058000000, 570, "inicio", "", null], [1796065500000, 1796066100000, 10, "ciclo", "", -11], [1796072280000, 1796110200000, 632, "fimserv", "", null]]], "b12": [[[1796034600000, 1796041620000, "", "30/11 10:30 MANTA BEYOGLU (S AL 1)"], [1796058000000, 1796065500000, "", "30/11 17:00 SAO PAULO EXPRESS (E BTP-1)"], [1796079600000, 1796087700000, "", "30/11 23:00 AGRI BRIGHT (S TIP-2)"]], [[1796023800000, 1796034600000, 180, "inicio", "", null], [1796041620000, 1796058000000, 273, "longo", "", null], [1796065500000, 1796079600000, 235, "longo", "", null], [1796087700000, 1796110200000, 375, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "LB": {"p": "LB", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "01/12 07:30 STENA PROSPEROUS (E IB-OE)", "f": "09:12", "fut": false, "ab": ""}], "m2": [{"t": "01/12 09:00 MAERSK LINS (S BTP-3)", "f": "10:48", "fut": false, "ab": "A"}], "s12": {"n": 1, "maior": 0, "total": 0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 1, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[[1796115600000, 1796115600000, "A", "01/12 09:00 MAERSK LINS (S BTP-3)"]], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[[1796110200000, 1796115600000, "", "01/12 07:30 STENA PROSPEROUS (E IB-OE)"]], []], "dias": ["2026-11-30", "2026-12-01"]}, "LE": {"p": "LE", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "LZ": {"p": "LZ", "ini": "29/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 2, "corte": "01/12 09:00", "m12": [{"t": "29/11 14:30 YM MODERATION (E TC 1.2)", "f": "15:37", "fut": false, "ab": ""}, {"t": "30/11 01:30 PRINCE JOY (E 31)", "f": "02:37", "fut": false, "ab": ""}, {"t": "30/11 09:00 FEDERAL CLYDE (S ULT)", "f": "11:13", "fut": false, "ab": ""}, {"t": "30/11 18:30 JAKARTA (S AL 2)", "f": "20:23", "fut": false, "ab": ""}, {"t": "30/11 21:30 ARENDAL (E AL 2)", "f": "23:37", "fut": false, "ab": ""}], "m2": [{"t": "29/11 12:30 BOW FLORA (M IB BC → DOW)", "f": "13:48", "fut": false, "ab": "A"}, {"t": "29/11 16:30 GUARDIAN LEADER (E TEV)", "f": "17:38", "fut": false, "ab": "B"}, {"t": "30/11 08:00 MSC NATASHA XIII (S BTP-1)", "f": "09:53", "fut": false, "ab": "A"}, {"t": "30/11 10:30 ECO COLONEL (E TIP-3)", "f": "13:00", "fut": false, "ab": "B"}, {"t": "30/11 18:15 SEBASTIAO CABOTO (S EMB-1)", "f": "19:53", "fut": false, "ab": "A"}, {"t": "01/12 00:00 GUARDIAN LEADER (S TEV)", "f": "01:08", "fut": false, "ab": "B"}], "s12": {"n": 5, "maior": 593.0, "total": 2373.0, "mad": 67.0, "fechado": true, "maior_longo": 593.0, "total_longo": 1480.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 6, "maior": 862.0, "total": 2305.0, "mad": 68.0, "fechado": true, "maior_longo": 862.0, "total_longo": 1177.0, "total_ciclo": 446.0, "n_ciclo": 3}, "c2": {"med": 588.5, "n": 2, "lt5": 0}, "c12": {"med": 410.0, "n": 4, "lt5": 1}, "b0": 1795937400000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1795937400000, 1796023800000], "hj": null, "vi": 1795937400000, "vd": [1796023800000, 1796110200000], "b2": [[[1795955400000, 1795960080000, "A", "29/11 12:30 BOW FLORA (M IB BC → DOW)"], [1795969800000, 1795973880000, "B", "29/11 16:30 GUARDIAN LEADER (E TEV)"], [1796025600000, 1796032380000, "A", "30/11 08:00 MSC NATASHA XIII (S BTP-1)"], [1796034600000, 1796043600000, "B", "30/11 10:30 ECO COLONEL (E TIP-3)"], [1796062500000, 1796068380000, "A", "30/11 18:15 SEBASTIAO CABOTO (S EMB-1)"], [1796083200000, 1796087280000, "B", "01/12 00:00 GUARDIAN LEADER (S TEV)"]], [[1795937400000, 1795955400000, 300, "inicio", "", null], [1795960080000, 1795969800000, 162, "ciclo", "", 150], [1795973880000, 1796025600000, 862, "longo", "", null], [1796032380000, 1796034600000, 37, "ciclo", "", 25], [1796043600000, 1796062500000, 315, "longo", "", null], [1796068380000, 1796083200000, 247, "ciclo", "", 239], [1796087280000, 1796110200000, 382, "fimserv", "", null]]], "b12": [[[1795962600000, 1795966620000, "", "29/11 14:30 YM MODERATION (E TC 1.2)"], [1796002200000, 1796006220000, "", "30/11 01:30 PRINCE JOY (E 31)"], [1796029200000, 1796037180000, "", "30/11 09:00 FEDERAL CLYDE (S ULT)"], [1796063400000, 1796070180000, "", "30/11 18:30 JAKARTA (S AL 2)"], [1796074200000, 1796081820000, "", "30/11 21:30 ARENDAL (E AL 2)"]], [[1795937400000, 1795962600000, 420, "inicio", "", null], [1795966620000, 1796002200000, 593, "longo", "", null], [1796006220000, 1796029200000, 383, "longo", "", null], [1796037180000, 1796063400000, 437, "longo", "", null], [1796070180000, 1796074200000, 67, "longo", "", null], [1796081820000, 1796110200000, 473, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "NI": {"p": "NI", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "ON": {"p": "ON", "ini": "29/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 2, "corte": "01/12 09:00", "m12": [{"t": "29/11 11:30 CMA CGM YUKON (S BTP-3)", "f": "13:18", "fut": false, "ab": ""}, {"t": "29/11 20:00 ML SWALLOW (E 30)", "f": "21:07", "fut": false, "ab": ""}, {"t": "30/11 08:30 KARPATY (S TGG)", "f": "09:38", "fut": false, "ab": ""}, {"t": "30/11 14:00 MSC DAMLA (E BTP-2)", "f": "16:05", "fut": false, "ab": ""}, {"t": "30/11 19:15 STENA CONTENDER (S AL 3)", "f": "20:58", "fut": false, "ab": ""}, {"t": "01/12 04:00 EVER FAITH (E TC 2)", "f": "05:11", "fut": false, "ab": ""}], "m2": [{"t": "29/11 20:45 LE HAVRE EXPRESS (E EMB-2)", "f": "22:24", "fut": false, "ab": "A"}, {"t": "30/11 01:30 PRINCE JOY (E 31)", "f": "02:37", "fut": false, "ab": "B"}, {"t": "30/11 15:00 GSL NINGBO (E TC 3)", "f": "16:11", "fut": false, "ab": "A"}, {"t": "30/11 17:30 SVEND (E CS 4)", "f": "19:02", "fut": false, "ab": "B"}, {"t": "01/12 04:00 EVER FAITH (E TC 2)", "f": "05:11", "fut": false, "ab": "A"}], "s12": {"n": 6, "maior": 683.0, "total": 2338.0, "mad": 60.0, "fechado": true, "maior_longo": 683.0, "total_longo": 1959.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 5, "maior": 795.0, "total": 2480.0, "mad": 127.0, "fechado": true, "maior_longo": 743.0, "total_longo": 1281.0, "total_ciclo": 265.0, "n_ciclo": 2}, "c2": {"med": 640.5, "n": 2, "lt5": 0}, "c12": {"med": 402.0, "n": 5, "lt5": 2}, "b0": 1795937400000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1795937400000, 1796023800000], "hj": null, "vi": 1795937400000, "vd": [1796023800000, 1796110200000], "b2": [[[1795985100000, 1795991040000, "A", "29/11 20:45 LE HAVRE EXPRESS (E EMB-2)"], [1796002200000, 1796006220000, "B", "30/11 01:30 PRINCE JOY (E 31)"], [1796050800000, 1796055060000, "A", "30/11 15:00 GSL NINGBO (E TC 3)"], [1796059800000, 1796065320000, "B", "30/11 17:30 SVEND (E CS 4)"], [1796097600000, 1796101860000, "A", "01/12 04:00 EVER FAITH (E TC 2)"]], [[1795937400000, 1795985100000, 795, "inicio", "", null], [1795991040000, 1796002200000, 186, "ciclo", "", 174], [1796006220000, 1796050800000, 743, "longo", "", null], [1796055060000, 1796059800000, 79, "ciclo", "", 67], [1796065320000, 1796097600000, 538, "longo", "", null], [1796101860000, 1796110200000, 139, "fimserv", "", null]]], "b12": [[[1795951800000, 1795958280000, "", "29/11 11:30 CMA CGM YUKON (S BTP-3)"], [1795982400000, 1795986420000, "", "29/11 20:00 ML SWALLOW (E 30)"], [1796027400000, 1796031480000, "", "30/11 08:30 KARPATY (S TGG)"], [1796047200000, 1796054700000, "", "30/11 14:00 MSC DAMLA (E BTP-2)"], [1796066100000, 1796072280000, "", "30/11 19:15 STENA CONTENDER (S AL 3)"], [1796097600000, 1796101860000, "", "01/12 04:00 EVER FAITH (E TC 2)"]], [[1795937400000, 1795951800000, 240, "inicio", "", null], [1795958280000, 1795982400000, 402, "longo", "", null], [1795986420000, 1796027400000, 683, "longo", "", null], [1796031480000, 1796047200000, 262, "longo", "", null], [1796054700000, 1796066100000, 190, "longo", "", null], [1796072280000, 1796097600000, 422, "longo", "", null], [1796101860000, 1796110200000, 139, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "PR": {"p": "PR", "ini": "27/11 07:30", "fim": "01/12 09:00", "fim2": "01/12 07:30", "nd": 4, "corte": "01/12 09:00", "m12": [{"t": "27/11 14:00 SEA PEARL (E TEAG)", "f": "15:04", "fut": false, "ab": ""}, {"t": "28/11 05:00 NAVIOS VERMILION (M TC 1.1 → TC 1.1)", "f": "06:07", "fut": false, "ab": ""}, {"t": "28/11 11:00 GRANDE GUINEA (E VAL)", "f": "12:41", "fut": false, "ab": ""}, {"t": "28/11 17:30 EKATERINA (S 23)", "f": "18:43", "fut": false, "ab": ""}, {"t": "29/11 03:00 DIONE (E 38)", "f": "04:03", "fut": false, "ab": ""}, {"t": "29/11 08:45 SEBASTIAO CABOTO (E EMB-1)", "f": "10:29", "fut": false, "ab": ""}, {"t": "29/11 17:30 MSC SEAVIEW (S OUT 2/3)", "f": "18:28", "fut": false, "ab": ""}, {"t": "30/11 05:00 SOTKA (E COS 4)", "f": "07:31", "fut": false, "ab": ""}, {"t": "30/11 10:30 ECO COLONEL (E TIP-3)", "f": "13:00", "fut": false, "ab": ""}, {"t": "30/11 18:00 LOG-IN RESILIENTE (E TC 1.1)", "f": "19:07", "fut": false, "ab": ""}, {"t": "01/12 00:00 GUARDIAN LEADER (S TEV)", "f": "01:08", "fut": false, "ab": ""}], "m2": [{"t": "28/11 00:30 CSPC RUBY (S VAL)", "f": "02:03", "fut": false, "ab": "A"}, {"t": "28/11 04:00 CASTILLO DE MACEDA (E AGEO)", "f": "05:47", "fut": false, "ab": "B"}, {"t": "28/11 16:30 EMERALD SHENGSI (S 37.1)", "f": "17:38", "fut": false, "ab": "A"}, {"t": "28/11 20:30 DRAWSKO (E 23)", "f": "21:45", "fut": false, "ab": "B"}, {"t": "29/11 08:45 SEBASTIAO CABOTO (E EMB-1)", "f": "10:29", "fut": false, "ab": "A"}, {"t": "29/11 11:30 CMA CGM YUKON (S BTP-3)", "f": "13:18", "fut": false, "ab": "B"}, {"t": "30/11 07:30 MAERSK CHACHAI (S BTP-2)", "f": "09:23", "fut": false, "ab": "A"}, {"t": "30/11 10:30 ALESSANDRO VOLTA (E AL 1)", "f": "12:41", "fut": false, "ab": "B"}, {"t": "30/11 18:00 FLAMINIA (S 20/21)", "f": "19:23", "fut": false, "ab": "A"}, {"t": "30/11 23:00 LE HAVRE EXPRESS (S EMB-2)", "f": "00:33", "fut": false, "ab": "B"}], "s12": {"n": 11, "maior": 836.0, "total": 4794.0, "mad": 131.0, "fechado": true, "maior_longo": 836.0, "total_longo": 4022.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 10, "maior": 1092.0, "total": 4785.0, "mad": 303.0, "fechado": true, "maior_longo": 1092.0, "total_longo": 2714.0, "total_ciclo": 634.0, "n_ciclo": 5}, "c2": {"med": 651.5, "n": 4, "lt5": 0}, "c12": {"med": 296.5, "n": 10, "lt5": 5}, "b0": 1795764600000, "b1": 1796110200000, "ag": 1796115600000, "dd": [1795764600000, 1795851000000, 1795937400000, 1796023800000], "hj": null, "vi": 1795764600000, "vd": [1795851000000, 1795937400000], "b2": [[[1795825800000, 1795831380000, "A", "28/11 00:30 CSPC RUBY (S VAL)"], [1795838400000, 1795844820000, "B", "28/11 04:00 CASTILLO DE MACEDA (E AGEO)"], [1795883400000, 1795887480000, "A", "28/11 16:30 EMERALD SHENGSI (S 37.1)"], [1795897800000, 1795902300000, "B", "28/11 20:30 DRAWSKO (E 23)"], [1795941900000, 1795948140000, "A", "29/11 08:45 SEBASTIAO CABOTO (E EMB-1)"], [1795951800000, 1795958280000, "B", "29/11 11:30 CMA CGM YUKON (S BTP-3)"], [1796023800000, 1796030580000, "A", "30/11 07:30 MAERSK CHACHAI (S BTP-2)"], [1796034600000, 1796042460000, "B", "30/11 10:30 ALESSANDRO VOLTA (E AL 1)"], [1796061600000, 1796066580000, "A", "30/11 18:00 FLAMINIA (S 20/21)"], [1796079600000, 1796085180000, "B", "30/11 23:00 LE HAVRE EXPRESS (S EMB-2)"]], [[1795764600000, 1795825800000, 1020, "inicio", "", null], [1795831380000, 1795838400000, 117, "ciclo", "", 105], [1795844820000, 1795883400000, 643, "longo", "", null], [1795887480000, 1795897800000, 172, "ciclo", "", 160], [1795902300000, 1795941900000, 660, "longo", "", null], [1795948140000, 1795951800000, 61, "ciclo", "", 42], [1795958280000, 1796023800000, 1092, "longo", "", null], [1796030580000, 1796034600000, 67, "ciclo", "", 55], [1796042460000, 1796061600000, 319, "longo", "", null], [1796066580000, 1796079600000, 217, "ciclo", "", 203], [1796085180000, 1796110200000, 417, "fimserv", "", null]]], "b12": [[[1795788000000, 1795791840000, "", "27/11 14:00 SEA PEARL (E TEAG)"], [1795842000000, 1795846020000, "", "28/11 05:00 NAVIOS VERMILION (M TC 1.1 → TC 1.1)"], [1795863600000, 1795869660000, "", "28/11 11:00 GRANDE GUINEA (E VAL)"], [1795887000000, 1795891380000, "", "28/11 17:30 EKATERINA (S 23)"], [1795921200000, 1795924980000, "", "29/11 03:00 DIONE (E 38)"], [1795941900000, 1795948140000, "", "29/11 08:45 SEBASTIAO CABOTO (E EMB-1)"], [1795973400000, 1795976880000, "", "29/11 17:30 MSC SEAVIEW (S OUT 2/3)"], [1796014800000, 1796023860000, "", "30/11 05:00 SOTKA (E COS 4)"], [1796034600000, 1796043600000, "", "30/11 10:30 ECO COLONEL (E TIP-3)"], [1796061600000, 1796065620000, "", "30/11 18:00 LOG-IN RESILIENTE (E TC 1.1)"], [1796083200000, 1796087280000, "", "01/12 00:00 GUARDIAN LEADER (S TEV)"]], [[1795764600000, 1795788000000, 390, "inicio", "", null], [1795791840000, 1795842000000, 836, "longo", "", null], [1795846020000, 1795863600000, 293, "longo", "", null], [1795869660000, 1795887000000, 289, "longo", "", null], [1795891380000, 1795921200000, 497, "longo", "", null], [1795924980000, 1795941900000, 282, "longo", "", null], [1795948140000, 1795973400000, 421, "longo", "", null], [1795976880000, 1796014800000, 632, "longo", "", null], [1796023860000, 1796034600000, 179, "longo", "", null], [1796043600000, 1796061600000, 300, "longo", "", null], [1796065620000, 1796083200000, 293, "longo", "", null], [1796087280000, 1796110200000, 382, "fimserv", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "RG": {"p": "RG", "ini": "30/11 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 2, "corte": "01/12 09:00", "m12": [{"t": "30/11 08:00 MSC NATASHA XIII (S BTP-1)", "f": "09:53", "fut": false, "ab": ""}, {"t": "30/11 14:00 NYK RUMINA (E TC 1.2)", "f": "15:07", "fut": false, "ab": ""}, {"t": "30/11 19:00 BOW FLORA (S DOW)", "f": "20:08", "fut": false, "ab": ""}, {"t": "01/12 03:00 JI XIAN FENG (E TIP-2)", "f": "05:37", "fut": false, "ab": ""}], "m2": [{"t": "30/11 11:00 LILA IZMIT (E AL 4)", "f": "13:01", "fut": false, "ab": "A"}, {"t": "30/11 15:00 GSL NINGBO (E TC 3)", "f": "16:11", "fut": false, "ab": "B"}, {"t": "01/12 03:00 JI XIAN FENG (E TIP-2)", "f": "05:37", "fut": false, "ab": "A"}, {"t": "01/12 07:30 STENA PROSPEROUS (E IB-OE)", "f": "09:12", "fut": false, "ab": "B"}], "s12": {"n": 4, "maior": 412.0, "total": 1125.0, "mad": 120.0, "fechado": false, "maior_longo": 412.0, "total_longo": 1095.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 4, "maior": 649.0, "total": 1091.0, "mad": 120.0, "fechado": false, "maior_longo": 649.0, "total_longo": 649.0, "total_ciclo": 232.0, "n_ciclo": 2}, "c2": {"med": 649.0, "n": 1, "lt5": 0}, "c12": {"med": 247.0, "n": 3, "lt5": 2}, "b0": 1796023800000, "b1": 1796196600000, "ag": 1796115600000, "dd": [1796023800000], "hj": 1796110200000, "vi": 1796023800000, "vd": [1796110200000, 1796196600000], "b2": [[[1796036400000, 1796043660000, "A", "30/11 11:00 LILA IZMIT (E AL 4)"], [1796050800000, 1796055060000, "B", "30/11 15:00 GSL NINGBO (E TC 3)"], [1796094000000, 1796103420000, "A", "01/12 03:00 JI XIAN FENG (E TIP-2)"], [1796110200000, 1796115600000, "B", "01/12 07:30 STENA PROSPEROUS (E IB-OE)"]], [[1796023800000, 1796036400000, 210, "inicio", "", null], [1796043660000, 1796050800000, 119, "ciclo", "", 107], [1796055060000, 1796094000000, 649, "longo", "", null], [1796103420000, 1796110200000, 113, "ciclo", "", 101]]], "b12": [[[1796025600000, 1796032380000, "", "30/11 08:00 MSC NATASHA XIII (S BTP-1)"], [1796047200000, 1796051220000, "", "30/11 14:00 NYK RUMINA (E TC 1.2)"], [1796065200000, 1796069280000, "", "30/11 19:00 BOW FLORA (S DOW)"], [1796094000000, 1796103420000, "", "01/12 03:00 JI XIAN FENG (E TIP-2)"]], [[1796023800000, 1796025600000, 30, "inicio", "", null], [1796032380000, 1796047200000, 247, "longo", "", null], [1796051220000, 1796065200000, 233, "longo", "", null], [1796069280000, 1796094000000, 412, "longo", "", null], [1796103420000, 1796115600000, 203, "andamento", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "SN": {"p": "SN", "ini": "30/11 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 2, "corte": "01/12 09:00", "m12": [{"t": "30/11 07:30 MAERSK CHACHAI (S BTP-2)", "f": "09:23", "fut": false, "ab": ""}, {"t": "30/11 12:00 YM MODERATION (S TC 1.2)", "f": "13:08", "fut": false, "ab": ""}, {"t": "30/11 15:00 GSL NINGBO (E TC 3)", "f": "16:11", "fut": false, "ab": ""}, {"t": "01/12 03:00 MORNING CONDUCTOR (E TEV)", "f": "04:08", "fut": false, "ab": ""}], "m2": [{"t": "30/11 09:30 BETTYS LOVE (S TIP-3)", "f": "11:38", "fut": false, "ab": "A"}, {"t": "30/11 14:00 NYK RUMINA (E TC 1.2)", "f": "15:07", "fut": false, "ab": "B"}, {"t": "01/12 01:30 NYK RUMINA (S TC 1.2)", "f": "02:38", "fut": false, "ab": "A"}, {"t": "01/12 04:00 EVER FAITH (E TC 2)", "f": "05:11", "fut": false, "ab": "B"}], "s12": {"n": 4, "maior": 649.0, "total": 1210.0, "mad": 68.0, "fechado": false, "maior_longo": 649.0, "total_longo": 1210.0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 4, "maior": 623.0, "total": 1196.0, "mad": 210.0, "fechado": false, "maior_longo": 623.0, "total_longo": 852.0, "total_ciclo": 224.0, "n_ciclo": 2}, "c2": {"med": 623.0, "n": 1, "lt5": 0}, "c12": {"med": 157.0, "n": 3, "lt5": 2}, "b0": 1796023800000, "b1": 1796196600000, "ag": 1796115600000, "dd": [1796023800000], "hj": 1796110200000, "vi": 1796023800000, "vd": [1796110200000, 1796196600000], "b2": [[[1796031000000, 1796038680000, "A", "30/11 09:30 BETTYS LOVE (S TIP-3)"], [1796047200000, 1796051220000, "B", "30/11 14:00 NYK RUMINA (E TC 1.2)"], [1796088600000, 1796092680000, "A", "01/12 01:30 NYK RUMINA (S TC 1.2)"], [1796097600000, 1796101860000, "B", "01/12 04:00 EVER FAITH (E TC 2)"]], [[1796023800000, 1796031000000, 120, "inicio", "", null], [1796038680000, 1796047200000, 142, "ciclo", "", 130], [1796051220000, 1796088600000, 623, "longo", "", null], [1796092680000, 1796097600000, 82, "ciclo", "", 70], [1796101860000, 1796115600000, 229, "andamento", "", null]]], "b12": [[[1796023800000, 1796030580000, "", "30/11 07:30 MAERSK CHACHAI (S BTP-2)"], [1796040000000, 1796044080000, "", "30/11 12:00 YM MODERATION (S TC 1.2)"], [1796050800000, 1796055060000, "", "30/11 15:00 GSL NINGBO (E TC 3)"], [1796094000000, 1796098080000, "", "01/12 03:00 MORNING CONDUCTOR (E TEV)"]], [[1796030580000, 1796040000000, 157, "longo", "", null], [1796044080000, 1796050800000, 112, "longo", "", null], [1796055060000, 1796094000000, 649, "longo", "", null], [1796098080000, 1796115600000, 292, "andamento", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}}, "i": {"AG|2026-11-23": "AG", "AG|2026-11-24": "AG", "AG|2026-11-25": "AG", "AG|2026-11-26": "AG", "AG|2026-11-27": "AG", "AG|2026-11-28": "AG", "AG|2026-11-29": "AG", "AG|2026-11-30": "AG", "AG|2026-12-01": "AG", "AG|2026-12-02": "AG", "AN|2026-11-23": "AN", "AN|2026-11-24": "AN", "AN|2026-11-25": "AN", "AN|2026-11-26": "AN", "AN|2026-11-27": "AN", "AN|2026-11-28": "AN", "AN|2026-11-29": "AN", "AN|2026-11-30": "AN", "AN|2026-12-01": "AN", "AN|2026-12-02": "AN", "AY|2026-11-23": "AY", "AY|2026-11-24": "AY", "AY|2026-11-25": "AY", "AY|2026-11-26": "AY", "AY|2026-11-27": "AY", "AY|2026-11-28": "AY", "AY|2026-11-29": "AY", "AY|2026-11-30": "AY", "AY|2026-12-01": "AY", "AY|2026-12-02": "AY", "CF|2026-11-23": "CF", "CF|2026-11-24": "CF", "CF|2026-11-25": "CF", "CF|2026-11-26": "CF", "CF|2026-11-27": "CF", "CF|2026-11-28": "CF", "CF|2026-11-29": "CF", "CF|2026-11-30": "CF", "CF|2026-12-01": "CF", "CF|2026-12-02": "CF", "CM|2026-11-23": "CM", "CM|2026-11-24": "CM", "CM|2026-11-25": "CM", "CM|2026-11-26": "CM", "CM|2026-11-27": "CM", "CM|2026-11-28": "CM", "CM|2026-11-29": "CM", "CM|2026-11-30": "CM", "CM|2026-12-01": "CM", "CM|2026-12-02": "CM", "CV|2026-11-23": "CV", "CV|2026-11-24": "CV", "CV|2026-11-25": "CV", "CV|2026-11-26": "CV", "CV|2026-11-27": "CV", "CV|2026-11-28": "CV", "CV|2026-11-29": "CV", "CV|2026-11-30": "CV", "CV|2026-12-01": "CV", "CV|2026-12-02": "CV", "EV|2026-11-23": "EV", "EV|2026-11-24": "EV", "EV|2026-11-25": "EV", "EV|2026-11-26": "EV", "EV|2026-11-27": "EV", "EV|2026-11-28": "EV", "EV|2026-11-29": "EV", "EV|2026-11-30": "EV", "EV|2026-12-01": "EV", "EV|2026-12-02": "EV", "GE|2026-11-23": "GE", "GE|2026-11-24": "GE", "GE|2026-11-25": "GE", "GE|2026-11-26": "GE", "GE|2026-11-27": "GE", "GE|2026-11-28": "GE", "GE|2026-11-29": "GE", "GE|2026-11-30": "GE", "GE|2026-12-01": "GE", "GE|2026-12-02": "GE", "GL|2026-11-23": "GL", "GL|2026-11-24": "GL", "GL|2026-11-25": "GL", "GL|2026-11-26": "GL", "GL|2026-11-27": "GL", "GL|2026-11-28": "GL", "GL|2026-11-29": "GL", "GL|2026-11-30": "GL", "GL|2026-12-01": "GL", "GL|2026-12-02": "GL", "GO|2026-11-23": "GO", "GO|2026-11-24": "GO", "GO|2026-11-25": "GO", "GO|2026-11-26": "GO", "GO|2026-11-27": "GO", "GO|2026-11-28": "GO", "GO|2026-11-29": "GO", "GO|2026-11-30": "GO", "GO|2026-12-01": "GO", "GO|2026-12-02": "GO", "HL|2026-11-23": "HL", "HL|2026-11-24": "HL", "HL|2026-11-25": "HL", "HL|2026-11-26": "HL", "HL|2026-11-27": "HL", "HL|2026-11-28": "HL", "HL|2026-11-29": "HL", "HL|2026-11-30": "HL", "HL|2026-12-01": "HL", "HL|2026-12-02": "HL", "JL|2026-11-23": "JL", "JL|2026-11-24": "JL", "JL|2026-11-25": "JL", "JL|2026-11-26": "JL", "JL|2026-11-27": "JL", "JL|2026-11-28": "JL", "JL|2026-11-29": "JL", "JL|2026-11-30": "JL", "JL|2026-12-01": "JL", "JL|2026-12-02": "JL", "LB|2026-11-23": "LB", "LB|2026-11-24": "LB", "LB|2026-11-25": "LB", "LB|2026-11-26": "LB", "LB|2026-11-27": "LB", "LB|2026-11-28": "LB", "LB|2026-11-29": "LB", "LB|2026-11-30": "LB", "LB|2026-12-01": "LB", "LB|2026-12-02": "LB", "LE|2026-11-23": "LE", "LE|2026-11-24": "LE", "LE|2026-11-25": "LE", "LE|2026-11-26": "LE", "LE|2026-11-27": "LE", "LE|2026-11-28": "LE", "LE|2026-11-29": "LE", "LE|2026-11-30": "LE", "LE|2026-12-01": "LE", "LE|2026-12-02": "LE", "LZ|2026-11-23": "LZ", "LZ|2026-11-24": "LZ", "LZ|2026-11-25": "LZ", "LZ|2026-11-26": "LZ", "LZ|2026-11-27": "LZ", "LZ|2026-11-28": "LZ", "LZ|2026-11-29": "LZ", "LZ|2026-11-30": "LZ", "LZ|2026-12-01": "LZ", "LZ|2026-12-02": "LZ", "NI|2026-11-23": "NI", "NI|2026-11-24": "NI", "NI|2026-11-25": "NI", "NI|2026-11-26": "NI", "NI|2026-11-27": "NI", "NI|2026-11-28": "NI", "NI|2026-11-29": "NI", "NI|2026-11-30": "NI", "NI|2026-12-01": "NI", "NI|2026-12-02": "NI", "ON|2026-11-23": "ON", "ON|2026-11-24": "ON", "ON|2026-11-25": "ON", "ON|2026-11-26": "ON", "ON|2026-11-27": "ON", "ON|2026-11-28": "ON", "ON|2026-11-29": "ON", "ON|2026-11-30": "ON", "ON|2026-12-01": "ON", "ON|2026-12-02": "ON", "PR|2026-11-23": "PR", "PR|2026-11-24": "PR", "PR|2026-11-25": "PR", "PR|2026-11-26": "PR", "PR|2026-11-27": "PR", "PR|2026-11-28": "PR", "PR|2026-11-29": "PR", "PR|2026-11-30": "PR", "PR|2026-12-01": "PR", "PR|2026-12-02": "PR", "RG|2026-11-23": "RG", "RG|2026-11-24": "RG", "RG|2026-11-25": "RG", "RG|2026-11-26": "RG", "RG|2026-11-27": "RG", "RG|2026-11-28": "RG", "RG|2026-11-29": "RG", "RG|2026-11-30": "RG", "RG|2026-12-01": "RG", "RG|2026-12-02": "RG", "SN|2026-11-23": "SN", "SN|2026-11-24": "SN", "SN|2026-11-25": "SN", "SN|2026-11-26": "SN", "SN|2026-11-27": "SN", "SN|2026-11-28": "SN", "SN|2026-11-29": "SN", "SN|2026-11-30": "SN", "SN|2026-12-01": "SN", "SN|2026-12-02": "SN"}, "dia": {"2026-11-30": {"e2d": {"med": 569.0, "n": 17, "lt5": 0}, "e12": {"med": 307.0, "n": 36, "lt5": 47}}, "2026-12-01": {"e12": {"med": 139.0, "n": 1, "lt5": 100}}}, "nm": {"2026-11-12": 41, "2026-11-13": 39, "2026-11-14": 41, "2026-11-15": 42, "2026-11-16": 33, "2026-11-17": 34, "2026-11-18": 47, "2026-11-19": 39, "2026-11-20": 46, "2026-11-21": 45, "2026-11-22": 35, "2026-11-23": 33, "2026-11-24": 33, "2026-11-25": 35, "2026-11-26": 38, "2026-11-27": 26, "2026-11-28": 34, "2026-11-29": 29, "2026-11-30": 41, "2026-12-01": 39, "2026-12-02": 1}, "nma": {"2026-12-01": 2}};
+var REL = {"d": {"AY": {"p": "AY", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "01/12 07:30 BEAST (S IB-OE)", "f": "09:03", "fut": false, "ab": ""}], "m2": [], "s12": {"n": 1, "maior": 0, "total": 0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[[1796110200000, 1796115600000, "", "01/12 07:30 BEAST (S IB-OE)"]], []], "dias": ["2026-11-30", "2026-12-01"]}, "CF": {"p": "CF", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "01/12 09:00 MAERSK LINS (S BTP-3)", "f": "10:48", "fut": false, "ab": ""}], "m2": [{"t": "01/12 07:30 BEAST (S IB-OE)", "f": "09:03", "fut": false, "ab": "A"}], "s12": {"n": 1, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 1, "maior": 0, "total": 0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[[1796110200000, 1796115600000, "A", "01/12 07:30 BEAST (S IB-OE)"]], []], "b12": [[[1796115600000, 1796115600000, "", "01/12 09:00 MAERSK LINS (S BTP-3)"]], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "CM": {"p": "CM", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "EV": {"p": "EV", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [{"t": "01/12 09:00 MAERSK LINS (S BTP-3)", "f": "10:48", "fut": false, "ab": "A"}], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 1, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[[1796115600000, 1796115600000, "A", "01/12 09:00 MAERSK LINS (S BTP-3)"]], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "GE": {"p": "GE", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "GO": {"p": "GO", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "HL": {"p": "HL", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "LB": {"p": "LB", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [{"t": "01/12 07:30 STENA PROSPEROUS (E IB-OE)", "f": "09:12", "fut": false, "ab": ""}], "m2": [{"t": "01/12 07:30 STENA PROSPEROUS (E IB-OE)", "f": "09:12", "fut": false, "ab": "A"}], "s12": {"n": 1, "maior": 0, "total": 0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 1, "maior": 0, "total": 0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[[1796110200000, 1796115600000, "A", "01/12 07:30 STENA PROSPEROUS (E IB-OE)"]], []], "b12": [[[1796110200000, 1796115600000, "", "01/12 07:30 STENA PROSPEROUS (E IB-OE)"]], []], "dias": ["2026-11-30", "2026-12-01"]}, "LE": {"p": "LE", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "NI": {"p": "NI", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "RG": {"p": "RG", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}, "SN": {"p": "SN", "ini": "01/12 07:30", "fim": "01/12 09:00", "fim2": "02/12 07:30", "nd": 1, "corte": "01/12 09:00", "m12": [], "m2": [], "s12": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "s2": {"n": 0, "maior": 90.0, "total": 90.0, "mad": 0.0, "fechado": false, "maior_longo": 0, "total_longo": 0, "total_ciclo": 0, "n_ciclo": 0}, "c2": {"med": null, "n": 0, "lt5": 0}, "c12": {"med": null, "n": 0, "lt5": 0}, "b0": 1796110200000, "b1": 1796196600000, "ag": 1796115600000, "dd": [], "hj": 1796110200000, "vi": 1796110200000, "vd": [1796196600000, 1796283000000], "b2": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "b12": [[], [[1796110200000, 1796115600000, 90, "inicio", "", null]]], "dias": ["2026-11-30", "2026-12-01"]}}, "i": {"AY|2026-11-23": "AY", "AY|2026-11-24": "AY", "AY|2026-11-25": "AY", "AY|2026-11-26": "AY", "AY|2026-11-27": "AY", "AY|2026-11-28": "AY", "AY|2026-11-29": "AY", "AY|2026-11-30": "AY", "AY|2026-12-01": "AY", "AY|2026-12-02": "AY", "CF|2026-11-23": "CF", "CF|2026-11-24": "CF", "CF|2026-11-25": "CF", "CF|2026-11-26": "CF", "CF|2026-11-27": "CF", "CF|2026-11-28": "CF", "CF|2026-11-29": "CF", "CF|2026-11-30": "CF", "CF|2026-12-01": "CF", "CF|2026-12-02": "CF", "CM|2026-11-23": "CM", "CM|2026-11-24": "CM", "CM|2026-11-25": "CM", "CM|2026-11-26": "CM", "CM|2026-11-27": "CM", "CM|2026-11-28": "CM", "CM|2026-11-29": "CM", "CM|2026-11-30": "CM", "CM|2026-12-01": "CM", "CM|2026-12-02": "CM", "EV|2026-11-23": "EV", "EV|2026-11-24": "EV", "EV|2026-11-25": "EV", "EV|2026-11-26": "EV", "EV|2026-11-27": "EV", "EV|2026-11-28": "EV", "EV|2026-11-29": "EV", "EV|2026-11-30": "EV", "EV|2026-12-01": "EV", "EV|2026-12-02": "EV", "GE|2026-11-23": "GE", "GE|2026-11-24": "GE", "GE|2026-11-25": "GE", "GE|2026-11-26": "GE", "GE|2026-11-27": "GE", "GE|2026-11-28": "GE", "GE|2026-11-29": "GE", "GE|2026-11-30": "GE", "GE|2026-12-01": "GE", "GE|2026-12-02": "GE", "GO|2026-11-23": "GO", "GO|2026-11-24": "GO", "GO|2026-11-25": "GO", "GO|2026-11-26": "GO", "GO|2026-11-27": "GO", "GO|2026-11-28": "GO", "GO|2026-11-29": "GO", "GO|2026-11-30": "GO", "GO|2026-12-01": "GO", "GO|2026-12-02": "GO", "HL|2026-11-23": "HL", "HL|2026-11-24": "HL", "HL|2026-11-25": "HL", "HL|2026-11-26": "HL", "HL|2026-11-27": "HL", "HL|2026-11-28": "HL", "HL|2026-11-29": "HL", "HL|2026-11-30": "HL", "HL|2026-12-01": "HL", "HL|2026-12-02": "HL", "LB|2026-11-23": "LB", "LB|2026-11-24": "LB", "LB|2026-11-25": "LB", "LB|2026-11-26": "LB", "LB|2026-11-27": "LB", "LB|2026-11-28": "LB", "LB|2026-11-29": "LB", "LB|2026-11-30": "LB", "LB|2026-12-01": "LB", "LB|2026-12-02": "LB", "LE|2026-11-23": "LE", "LE|2026-11-24": "LE", "LE|2026-11-25": "LE", "LE|2026-11-26": "LE", "LE|2026-11-27": "LE", "LE|2026-11-28": "LE", "LE|2026-11-29": "LE", "LE|2026-11-30": "LE", "LE|2026-12-01": "LE", "LE|2026-12-02": "LE", "NI|2026-11-23": "NI", "NI|2026-11-24": "NI", "NI|2026-11-25": "NI", "NI|2026-11-26": "NI", "NI|2026-11-27": "NI", "NI|2026-11-28": "NI", "NI|2026-11-29": "NI", "NI|2026-11-30": "NI", "NI|2026-12-01": "NI", "NI|2026-12-02": "NI", "RG|2026-11-23": "RG", "RG|2026-11-24": "RG", "RG|2026-11-25": "RG", "RG|2026-11-26": "RG", "RG|2026-11-27": "RG", "RG|2026-11-28": "RG", "RG|2026-11-29": "RG", "RG|2026-11-30": "RG", "RG|2026-12-01": "RG", "RG|2026-12-02": "RG", "SN|2026-11-23": "SN", "SN|2026-11-24": "SN", "SN|2026-11-25": "SN", "SN|2026-11-26": "SN", "SN|2026-11-27": "SN", "SN|2026-11-28": "SN", "SN|2026-11-29": "SN", "SN|2026-11-30": "SN", "SN|2026-12-01": "SN", "SN|2026-12-02": "SN"}, "dia": {}, "nm": {"2026-12-01": 39, "2026-12-02": 1}, "nma": {"2026-12-01": 2}};
 function _h(m){m=Math.round(m);var s=m<0?'-':'';m=Math.abs(m);return s+Math.floor(m/60)+'h'+String(m%60).padStart(2,'0');}
 function _lista(L){if(!L.length)return '<tr><td>nenhuma</td></tr>';return L.map(function(x){return '<tr class="'+(x.fut?'fut':'')+'"><td>'+(x.ab?'<b>'+x.ab+'</b> ':'')+x.t+'</td><td>'+x.f+'</td></tr>';}).join('');}
 function _gaps(G){if(!G.length)return '<tr><td colspan=2>—</td></tr>';var nm={longo:['tl','descanso longo'],ciclo:['tc','dentro do ciclo'],emendado:['te','emendado'],andamento:['ta','em andamento'],inicio:['ti','antes da 1ª'],canc:['ti','após cancelada'],fimserv:['tf','fim do serviço']};return G.map(function(g){var t=g[3],z=nm[t],tg=z?'<span class="tg '+z[0]+'">'+z[1]+'</span> ':'';var fora=(t!=='longo'&&t!=='');return '<tr'+(fora?' class="cic"':'')+'><td>'+tg+g[0]+' → '+g[1]+'</td><td>'+(t==='emendado'?'—':_h(g[2]))+'</td></tr>';}).join('');}
@@ -1281,7 +641,7 @@ document.addEventListener('click',function(e){var t=e.target.closest('.relx');if
           <th style="padding:8px;border-bottom:1px solid #ccc">Pos. média após B</th>
         </tr></thead>
         <tbody>
-          <tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">1</td><td style="white-space:nowrap;padding:4px 8px">01/01/2026 → 08/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">2</td><td style="white-space:nowrap;padding:4px 8px">08/01/2026 → 15/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">3</td><td style="white-space:nowrap;padding:4px 8px">15/01/2026 → 22/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">4</td><td style="white-space:nowrap;padding:4px 8px">22/01/2026 → 29/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">5</td><td style="white-space:nowrap;padding:4px 8px">29/01/2026 → 05/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">6</td><td style="white-space:nowrap;padding:4px 8px">05/02/2026 → 12/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">7</td><td style="white-space:nowrap;padding:4px 8px">12/02/2026 → 19/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">8</td><td style="white-space:nowrap;padding:4px 8px">19/02/2026 → 26/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">9</td><td style="white-space:nowrap;padding:4px 8px">26/02/2026 → 05/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">10</td><td style="white-space:nowrap;padding:4px 8px">05/03/2026 → 12/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">11</td><td style="white-space:nowrap;padding:4px 8px">12/03/2026 → 19/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">12</td><td style="white-space:nowrap;padding:4px 8px">19/03/2026 → 26/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">13</td><td style="white-space:nowrap;padding:4px 8px">26/03/2026 → 02/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">14</td><td style="white-space:nowrap;padding:4px 8px">02/04/2026 → 09/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">15</td><td style="white-space:nowrap;padding:4px 8px">09/04/2026 → 16/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">16</td><td style="white-space:nowrap;padding:4px 8px">16/04/2026 → 23/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">17</td><td style="white-space:nowrap;padding:4px 8px">23/04/2026 → 30/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">18</td><td style="white-space:nowrap;padding:4px 8px">30/04/2026 → 07/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">19</td><td style="white-space:nowrap;padding:4px 8px">07/05/2026 → 14/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">20</td><td style="white-space:nowrap;padding:4px 8px">14/05/2026 → 21/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">21</td><td style="white-space:nowrap;padding:4px 8px">21/05/2026 → 28/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">22</td><td style="white-space:nowrap;padding:4px 8px">28/05/2026 → 04/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">23</td><td style="white-space:nowrap;padding:4px 8px">04/06/2026 → 11/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">24</td><td style="white-space:nowrap;padding:4px 8px">11/06/2026 → 18/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">25</td><td style="white-space:nowrap;padding:4px 8px">18/06/2026 → 25/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">26</td><td style="white-space:nowrap;padding:4px 8px">25/06/2026 → 02/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">27</td><td style="white-space:nowrap;padding:4px 8px">02/07/2026 → 09/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">28</td><td style="white-space:nowrap;padding:4px 8px">09/07/2026 → 16/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">29</td><td style="white-space:nowrap;padding:4px 8px">16/07/2026 → 23/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">30</td><td style="white-space:nowrap;padding:4px 8px">23/07/2026 → 30/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">31</td><td style="white-space:nowrap;padding:4px 8px">30/07/2026 → 06/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">32</td><td style="white-space:nowrap;padding:4px 8px">06/08/2026 → 13/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">33</td><td style="white-space:nowrap;padding:4px 8px">13/08/2026 → 20/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">34</td><td style="white-space:nowrap;padding:4px 8px">20/08/2026 → 27/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">35</td><td style="white-space:nowrap;padding:4px 8px">27/08/2026 → 03/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">36</td><td style="white-space:nowrap;padding:4px 8px">03/09/2026 → 10/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">37</td><td style="white-space:nowrap;padding:4px 8px">10/09/2026 → 17/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">38</td><td style="white-space:nowrap;padding:4px 8px">17/09/2026 → 24/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">39</td><td style="white-space:nowrap;padding:4px 8px">24/09/2026 → 01/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">40</td><td style="white-space:nowrap;padding:4px 8px">01/10/2026 → 08/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">41</td><td style="white-space:nowrap;padding:4px 8px">08/10/2026 → 15/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">42</td><td style="white-space:nowrap;padding:4px 8px">15/10/2026 → 22/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">43</td><td style="white-space:nowrap;padding:4px 8px">22/10/2026 → 29/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">44</td><td style="white-space:nowrap;padding:4px 8px">29/10/2026 → 05/11/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">45</td><td style="white-space:nowrap;padding:4px 8px">05/11/2026 → 12/11/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">46</td><td style="white-space:nowrap;padding:4px 8px">12/11/2026 → 19/11/2026</td><td style="text-align:center;padding:4px 8px">277 (39.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h34</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.2</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">47</td><td style="white-space:nowrap;padding:4px 8px">19/11/2026 → 26/11/2026</td><td style="text-align:center;padding:4px 8px">266 (38.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h57</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.3</td></tr><tr style="background:#fff8dc"><td style="text-align:center;font-weight:600;padding:4px 8px">48 <span style="color:#aaa;font-weight:400">(parcial)</span></td><td style="white-space:nowrap;padding:4px 8px">26/11/2026 → 03/12/2026</td><td style="text-align:center;padding:4px 8px">170 (33.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">12h04</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">49</td><td style="white-space:nowrap;padding:4px 8px">03/12/2026 → 10/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">50</td><td style="white-space:nowrap;padding:4px 8px">10/12/2026 → 17/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">51</td><td style="white-space:nowrap;padding:4px 8px">17/12/2026 → 24/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">52</td><td style="white-space:nowrap;padding:4px 8px">24/12/2026 → 31/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr>
+          <tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">1</td><td style="white-space:nowrap;padding:4px 8px">01/01/2026 → 08/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">2</td><td style="white-space:nowrap;padding:4px 8px">08/01/2026 → 15/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">3</td><td style="white-space:nowrap;padding:4px 8px">15/01/2026 → 22/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">4</td><td style="white-space:nowrap;padding:4px 8px">22/01/2026 → 29/01/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">5</td><td style="white-space:nowrap;padding:4px 8px">29/01/2026 → 05/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">6</td><td style="white-space:nowrap;padding:4px 8px">05/02/2026 → 12/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">7</td><td style="white-space:nowrap;padding:4px 8px">12/02/2026 → 19/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">8</td><td style="white-space:nowrap;padding:4px 8px">19/02/2026 → 26/02/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">9</td><td style="white-space:nowrap;padding:4px 8px">26/02/2026 → 05/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">10</td><td style="white-space:nowrap;padding:4px 8px">05/03/2026 → 12/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">11</td><td style="white-space:nowrap;padding:4px 8px">12/03/2026 → 19/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">12</td><td style="white-space:nowrap;padding:4px 8px">19/03/2026 → 26/03/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">13</td><td style="white-space:nowrap;padding:4px 8px">26/03/2026 → 02/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">14</td><td style="white-space:nowrap;padding:4px 8px">02/04/2026 → 09/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">15</td><td style="white-space:nowrap;padding:4px 8px">09/04/2026 → 16/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">16</td><td style="white-space:nowrap;padding:4px 8px">16/04/2026 → 23/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">17</td><td style="white-space:nowrap;padding:4px 8px">23/04/2026 → 30/04/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">18</td><td style="white-space:nowrap;padding:4px 8px">30/04/2026 → 07/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">19</td><td style="white-space:nowrap;padding:4px 8px">07/05/2026 → 14/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">20</td><td style="white-space:nowrap;padding:4px 8px">14/05/2026 → 21/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">21</td><td style="white-space:nowrap;padding:4px 8px">21/05/2026 → 28/05/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">22</td><td style="white-space:nowrap;padding:4px 8px">28/05/2026 → 04/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">23</td><td style="white-space:nowrap;padding:4px 8px">04/06/2026 → 11/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">24</td><td style="white-space:nowrap;padding:4px 8px">11/06/2026 → 18/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">25</td><td style="white-space:nowrap;padding:4px 8px">18/06/2026 → 25/06/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">26</td><td style="white-space:nowrap;padding:4px 8px">25/06/2026 → 02/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">27</td><td style="white-space:nowrap;padding:4px 8px">02/07/2026 → 09/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">28</td><td style="white-space:nowrap;padding:4px 8px">09/07/2026 → 16/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">29</td><td style="white-space:nowrap;padding:4px 8px">16/07/2026 → 23/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">30</td><td style="white-space:nowrap;padding:4px 8px">23/07/2026 → 30/07/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">31</td><td style="white-space:nowrap;padding:4px 8px">30/07/2026 → 06/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">32</td><td style="white-space:nowrap;padding:4px 8px">06/08/2026 → 13/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">33</td><td style="white-space:nowrap;padding:4px 8px">13/08/2026 → 20/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">34</td><td style="white-space:nowrap;padding:4px 8px">20/08/2026 → 27/08/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">35</td><td style="white-space:nowrap;padding:4px 8px">27/08/2026 → 03/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">36</td><td style="white-space:nowrap;padding:4px 8px">03/09/2026 → 10/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">37</td><td style="white-space:nowrap;padding:4px 8px">10/09/2026 → 17/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">38</td><td style="white-space:nowrap;padding:4px 8px">17/09/2026 → 24/09/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">39</td><td style="white-space:nowrap;padding:4px 8px">24/09/2026 → 01/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">40</td><td style="white-space:nowrap;padding:4px 8px">01/10/2026 → 08/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">41</td><td style="white-space:nowrap;padding:4px 8px">08/10/2026 → 15/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">42</td><td style="white-space:nowrap;padding:4px 8px">15/10/2026 → 22/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">43</td><td style="white-space:nowrap;padding:4px 8px">22/10/2026 → 29/10/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">44</td><td style="white-space:nowrap;padding:4px 8px">29/10/2026 → 05/11/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">45</td><td style="white-space:nowrap;padding:4px 8px">05/11/2026 → 12/11/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">46</td><td style="white-space:nowrap;padding:4px 8px">12/11/2026 → 19/11/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">47</td><td style="white-space:nowrap;padding:4px 8px">19/11/2026 → 26/11/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">48</td><td style="white-space:nowrap;padding:4px 8px">26/11/2026 → 03/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">49</td><td style="white-space:nowrap;padding:4px 8px">03/12/2026 → 10/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">50</td><td style="white-space:nowrap;padding:4px 8px">10/12/2026 → 17/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">51</td><td style="white-space:nowrap;padding:4px 8px">17/12/2026 → 24/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">52</td><td style="white-space:nowrap;padding:4px 8px">24/12/2026 → 31/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr>
         </tbody>
       </table>
     </div>
