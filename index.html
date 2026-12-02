@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>07:37</b> (02/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 07:36</span><br>
+    <span style="font-size:15px">Atualizado às <b>07:46</b> (02/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 07:41</span><br>
     Ontem: <b>47</b> manobras | Hoje: <b>3</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>0</b> | Descanso médio efetivo (Δt, 7 dias): <b>10h55</b> | Posições médias após B: <b>19.3</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-02T07:37:00-03:00');
+  const gen = new Date('2026-12-02T07:46:52-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -768,7 +768,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="dt">01/12 19:30</td>
           <td class="ep relx" data-p="CF" data-d="2026-12-01">CF</td>
           <td class="calado">7,10</td>
-          <td class="brd">BE</td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="CF" data-d="2026-12-01">B</td>
           <td class="cal">3h10</td>
           <td class="esc esc-col">RG &gt; HL &gt; EV &gt; GO &gt; MM &gt; GE &gt; AY &gt; LB &gt; SN &gt; LG &gt; CV &gt; CF</td>
@@ -778,7 +778,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="dt">01/12 19:30</td>
           <td class="ep relx" data-p="RG" data-d="2026-12-01">RG/HL</td>
           <td class="calado">11,80</td>
-          <td class="brd">BE</td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="RG" data-d="2026-12-01">B/B</td>
           <td class="cal">RG 2h10 / HL 1h10</td>
           <td class="esc esc-col">HL &gt; EV &gt; GO &gt; MM &gt; GE &gt; AY &gt; LB &gt; SN &gt; LG &gt; CV &gt; CF &gt; RG</td>
