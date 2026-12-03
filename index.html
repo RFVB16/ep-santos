@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>08:56</b> (03/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 08:56</span><br>
+    <span style="font-size:15px">Atualizado às <b>09:06</b> (03/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 09:01</span><br>
     Ontem: <b>37</b> manobras | Hoje: <b>5</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>1</b> | Descanso médio efetivo (Δt, 7 dias): <b>10h34</b> | Posições médias após B: <b>19.3</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-03T08:56:53-03:00');
+  const gen = new Date('2026-12-03T09:06:52-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -868,7 +868,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="dt">02/12 21:00</td>
           <td class="ep relx" data-p="HL" data-d="2026-12-02">HL</td>
           <td class="calado">6,97</td>
-          <td class="brd">BE</td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="HL" data-d="2026-12-02">B</td>
           <td class="cal">55min</td>
           <td class="esc esc-col">CM &gt; EV &gt; GO &gt; MM &gt; GE &gt; BZ &gt; SN &gt; LE &gt; CF &gt; RG &gt; NI &gt; HL</td>
@@ -878,7 +878,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="dt">02/12 21:00</td>
           <td class="ep relx" data-p="CM" data-d="2026-12-02">CM</td>
           <td class="calado">11,95</td>
-          <td class="brd">BE</td>
+          <td class="brd"></td>
           <td class="ab-a relx" data-p="CM" data-d="2026-12-02">A</td>
           <td class="cal"><b class="dl-a">8h54</b></td>
           <td class="esc esc-col">CM(n/a) &gt; EV &gt; GO &gt; MM &gt; GE &gt; BZ &gt; SN &gt; LE &gt; CF &gt; RG &gt; NI &gt; HL</td>
@@ -1016,112 +1016,112 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="vessel">MSC MIGSAN <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">S BTP-2</td>
           <td class="dt">03/12 10:00</td>
-          <td class="ep relx" data-p="LE" data-d="2026-12-03">LE/NI</td>
+          <td class="ep">JA/SI</td>
           <td class="calado">10,20</td>
-          <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="LE" data-d="2026-12-03">A/A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">JA(1) &gt; LE(n/a) &gt; NI &gt; FO &gt; SI(5) &gt; HL &gt; CV &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA</td>
-        </tr><tr style="background:#a5a5a5;color:#fff">
-          <td class="vessel">MAERSK VENEZIA</td>
-          <td class="berco">S BTP-1</td>
-          <td class="dt">03/12 10:30</td>
-          <td class="ep">JA</td>
-          <td class="calado">8,90</td>
           <td class="brd">BE</td>
           <td class="ab-a"></td>
           <td class="cal"></td>
-          <td class="esc esc-col">LE(12:45) &gt; NI(12:45) &gt; FO &gt; SI(4) &gt; HL &gt; CV &gt; GE &gt; BZ &gt; ON &gt; JA(10) &gt; SF &gt; BA</td>
+          <td class="esc esc-col">LE &gt; NI &gt; FO &gt; HL &gt; CV &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; JA(11) &gt; SI(17)</td>
+        </tr><tr style="background:#ffffff;color:#000">
+          <td class="vessel">MAERSK VENEZIA</td>
+          <td class="berco">S BTP-1</td>
+          <td class="dt">03/12 10:30</td>
+          <td class="ep relx" data-p="LE" data-d="2026-12-03">LE</td>
+          <td class="calado">8,90</td>
+          <td class="brd">BE</td>
+          <td class="ab-a relx" data-p="LE" data-d="2026-12-03">A</td>
+          <td class="cal"></td>
+          <td class="esc esc-col">LE(n/a) &gt; NI &gt; FO &gt; HL &gt; CV &gt; GE &gt; BZ &gt; ON &gt; SF &gt; JA(10) &gt; BA &gt; SI(16)</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK FREEPORT</td>
           <td class="berco">S EMB-1</td>
           <td class="dt">03/12 11:00</td>
-          <td class="ep relx" data-p="FO" data-d="2026-12-03">FO</td>
+          <td class="ep relx" data-p="NI" data-d="2026-12-03">NI</td>
           <td class="calado">9,30</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="FO" data-d="2026-12-03">A</td>
+          <td class="ab-a relx" data-p="NI" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LE(12:30) &gt; NI(12:30) &gt; SI(3) &gt; FO(n/a) &gt; HL &gt; CV &gt; GE &gt; BZ &gt; JA(9) &gt; ON &gt; SF &gt; BA</td>
+          <td class="esc esc-col">LE(13:00) &gt; NI(n/a) &gt; FO &gt; HL &gt; CV &gt; GE &gt; BZ &gt; ON &gt; JA(9) &gt; SF &gt; BA &gt; SI(15)</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">LILA IZMIT</td>
           <td class="berco">S AL 4</td>
           <td class="dt">03/12 11:00</td>
-          <td class="ep relx" data-p="HL" data-d="2026-12-03">HL</td>
+          <td class="ep relx" data-p="FO" data-d="2026-12-03">FO</td>
           <td class="calado">9,70</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="HL" data-d="2026-12-03">A</td>
+          <td class="ab-a relx" data-p="FO" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LE(12:45) &gt; SI(2) &gt; NI(12:45) &gt; FO(13:30) &gt; HL(n/a) &gt; CV &gt; GE &gt; JA(8) &gt; BZ &gt; ON &gt; SF &gt; BA</td>
+          <td class="esc esc-col">LE(13:15) &gt; NI(13:30) &gt; FO(n/a) &gt; HL &gt; CV &gt; GE &gt; BZ &gt; JA(8) &gt; ON &gt; SF &gt; BA &gt; SI(14)</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">ARENDAL</td>
           <td class="berco">S AL 2</td>
           <td class="dt">03/12 12:00</td>
-          <td class="ep relx" data-p="CV" data-d="2026-12-03">CV</td>
+          <td class="ep relx" data-p="HL" data-d="2026-12-03">HL</td>
           <td class="calado"></td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="CV" data-d="2026-12-03">A</td>
+          <td class="ab-a relx" data-p="HL" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">SI(1) &gt; LE(12:45) &gt; NI(12:45) &gt; FO(13:30) &gt; HL(13:30) &gt; CV(n/a) &gt; JA(7) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA</td>
-        </tr><tr style="background:#a5a5a5;color:#fff">
+          <td class="esc esc-col">LE(13:15) &gt; NI(13:30) &gt; FO(13:30) &gt; HL(n/a) &gt; CV &gt; GE &gt; JA(7) &gt; BZ &gt; ON &gt; SF &gt; BA &gt; SI(13)</td>
+        </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">KATANA GALAXY</td>
           <td class="berco">E IB BC</td>
           <td class="dt">03/12 12:30</td>
-          <td class="ep">SI</td>
+          <td class="ep relx" data-p="CV" data-d="2026-12-03">CV</td>
           <td class="calado">9,90</td>
           <td class="brd"></td>
-          <td class="ab-a"></td>
+          <td class="ab-a relx" data-p="CV" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">LE &gt; NI &gt; FO(13:15) &gt; HL(13:30) &gt; CV(14:30) &gt; JA(6) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; SI(12)</td>
+          <td class="esc esc-col">LE(13:00) &gt; NI(13:15) &gt; FO(13:30) &gt; HL(14:30) &gt; CV(n/a) &gt; JA(6) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; SI(12)</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">NC BRISA</td>
           <td class="berco">E EMB-1</td>
           <td class="dt">03/12 12:30</td>
-          <td class="ep relx" data-p="LE" data-d="2026-12-03">LE</td>
+          <td class="ep relx" data-p="GE" data-d="2026-12-03">GE</td>
           <td class="calado">9,60</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="LE" data-d="2026-12-03">B</td>
+          <td class="ab-a relx" data-p="GE" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">NI &gt; FO(13:15) &gt; HL(13:30) &gt; CV(14:30) &gt; JA(5) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; SI(11) &gt; LE</td>
+          <td class="esc esc-col">LE(13:00) &gt; NI(13:15) &gt; FO(13:30) &gt; HL(14:30) &gt; JA(5) &gt; CV(15:00) &gt; GE(n/a) &gt; BZ &gt; ON &gt; SF &gt; SI(11) &gt; BA</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">ECO COLONEL</td>
           <td class="berco">E 16/17</td>
           <td class="dt">03/12 12:30</td>
-          <td class="ep relx" data-p="NI" data-d="2026-12-03">NI</td>
+          <td class="ep relx" data-p="BZ" data-d="2026-12-03">BZ</td>
           <td class="calado">11,14</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="NI" data-d="2026-12-03">B</td>
+          <td class="ab-a relx" data-p="BZ" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FO(13:15) &gt; HL(13:30) &gt; CV(14:30) &gt; JA(4) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; SI(10) &gt; LE &gt; NI</td>
+          <td class="esc esc-col">LE(13:00) &gt; NI(13:15) &gt; FO(13:30) &gt; JA(4) &gt; HL(14:30) &gt; CV(15:00) &gt; GE(15:15) &gt; BZ(n/a) &gt; ON &gt; SI(10) &gt; SF &gt; BA</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SOUTHERN SHARK</td>
           <td class="berco">E AL 3</td>
           <td class="dt">03/12 12:30</td>
-          <td class="ep relx" data-p="GE" data-d="2026-12-03">GE</td>
+          <td class="ep relx" data-p="ON" data-d="2026-12-03">ON</td>
           <td class="calado">8,70</td>
           <td class="brd"></td>
-          <td class="ab-a relx" data-p="GE" data-d="2026-12-03">A</td>
+          <td class="ab-a relx" data-p="ON" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FO(13:15) &gt; HL(13:30) &gt; JA(3) &gt; CV(14:30) &gt; GE(n/a) &gt; BZ &gt; ON &gt; SF &gt; SI(9) &gt; BA &gt; LE &gt; NI</td>
+          <td class="esc esc-col">LE(13:00) &gt; NI(13:15) &gt; JA(3) &gt; FO(13:30) &gt; HL(14:30) &gt; CV(15:00) &gt; GE(15:15) &gt; BZ(15:00) &gt; SI(9) &gt; ON(n/a) &gt; SF &gt; BA</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK GANGES</td>
           <td class="berco">E BTP-3</td>
           <td class="dt">03/12 12:30</td>
-          <td class="ep relx" data-p="BZ" data-d="2026-12-03">BZ</td>
+          <td class="ep relx" data-p="SF" data-d="2026-12-03">SF</td>
           <td class="calado">10,65</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="BZ" data-d="2026-12-03">A</td>
+          <td class="ab-a relx" data-p="SF" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FO(13:15) &gt; JA(2) &gt; HL(13:30) &gt; CV(14:30) &gt; GE(15:30) &gt; BZ(n/a) &gt; ON &gt; SI(8) &gt; SF &gt; BA &gt; LE &gt; NI</td>
+          <td class="esc esc-col">LE(13:00) &gt; JA(2) &gt; NI(13:15) &gt; FO(13:30) &gt; HL(14:30) &gt; CV(15:00) &gt; GE(15:15) &gt; SI(8) &gt; BZ(15:00) &gt; ON(15:30) &gt; SF(n/a) &gt; BA</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MSC AJACCIO <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E BTP-2</td>
-          <td class="dt">03/12 12:30</td>
-          <td class="ep relx" data-p="ON" data-d="2026-12-03">ON/SF</td>
+          <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 13:00 (provavelmente o horário ainda não foi atualizado)">03/12 12:30<br><span class="invi">⚠ livre 13:00</span></td>
+          <td class="ep relx" data-p="BA" data-d="2026-12-03">BA/LE</td>
           <td class="calado">11,40</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="ON" data-d="2026-12-03">A/A</td>
+          <td class="ab-b relx" data-p="BA" data-d="2026-12-03">A/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">JA(1) &gt; FO(13:15) &gt; HL(13:30) &gt; CV(14:30) &gt; GE(15:30) &gt; SI(6) &gt; BZ(15:30) &gt; ON(n/a) &gt; SF &gt; BA &gt; LE &gt; NI</td>
+          <td class="esc esc-col">JA(1) &gt; LE(n/a) &gt; NI(13:15) &gt; FO(13:30) &gt; HL(14:30) &gt; SI(6) &gt; CV(15:00) &gt; GE(15:15) &gt; BZ(15:00) &gt; ON(15:30) &gt; SF(15:30) &gt; BA(n/a)</td>
         </tr><tr style="background:#a5a5a5;color:#fff">
           <td class="vessel">MOYRA</td>
           <td class="berco">S DOW</td>
@@ -1131,47 +1131,47 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-a"></td>
           <td class="cal"></td>
-          <td class="esc esc-col">FO &gt; HL &gt; CV(14:15) &gt; GE(14:45) &gt; SI(5) &gt; BZ(14:45) &gt; ON(15:00) &gt; SF(15:00) &gt; BA &gt; LE &gt; JA(11) &gt; NI</td>
+          <td class="esc esc-col">NI &gt; FO &gt; HL(14:15) &gt; CV(14:30) &gt; SI(5) &gt; GE(14:30) &gt; BZ(14:30) &gt; ON(14:45) &gt; SF(14:45) &gt; BA(15:00) &gt; JA(11) &gt; LE</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">DIADEMA</td>
           <td class="berco">E DOW</td>
           <td class="dt">03/12 14:30</td>
-          <td class="ep relx" data-p="FO" data-d="2026-12-03">FO</td>
+          <td class="ep relx" data-p="NI" data-d="2026-12-03">NI</td>
           <td class="calado">8,50</td>
           <td class="brd"></td>
-          <td class="ab-b relx" data-p="FO" data-d="2026-12-03">B</td>
+          <td class="ab-b relx" data-p="NI" data-d="2026-12-03">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">HL &gt; CV &gt; GE(15:30) &gt; SI(4) &gt; BZ(15:30) &gt; ON(15:30) &gt; SF(15:30) &gt; BA &gt; LE &gt; JA(10) &gt; NI &gt; FO</td>
+          <td class="esc esc-col">FO &gt; HL &gt; CV(15:00) &gt; SI(4) &gt; GE(15:15) &gt; BZ(15:00) &gt; ON(15:30) &gt; SF(15:30) &gt; BA(15:30) &gt; JA(10) &gt; LE &gt; NI</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SILVER ESTHER</td>
           <td class="berco">S AGEO</td>
           <td class="dt">03/12 18:00</td>
-          <td class="ep relx" data-p="HL" data-d="2026-12-03">HL</td>
+          <td class="ep relx" data-p="FO" data-d="2026-12-03">FO</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="HL" data-d="2026-12-03">B</td>
+          <td class="ab-b relx" data-p="FO" data-d="2026-12-03">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CV &gt; GE &gt; SI(3) &gt; BZ &gt; ON &gt; SF &gt; BA &gt; LE &gt; JA(9) &gt; NI &gt; FO &gt; HL</td>
+          <td class="esc esc-col">HL &gt; CV &gt; SI(3) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; JA(9) &gt; LE &gt; NI &gt; FO</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">JI XIAN FENG</td>
           <td class="berco">S TIP-2</td>
           <td class="dt">03/12 18:00</td>
-          <td class="ep relx" data-p="CV" data-d="2026-12-03">CV</td>
+          <td class="ep relx" data-p="HL" data-d="2026-12-03">HL</td>
           <td class="calado">13,20</td>
           <td class="brd">BB</td>
-          <td class="ab-b relx" data-p="CV" data-d="2026-12-03">B</td>
+          <td class="ab-b relx" data-p="HL" data-d="2026-12-03">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GE &gt; SI(2) &gt; BZ &gt; ON &gt; SF &gt; BA &gt; LE &gt; JA(8) &gt; NI &gt; FO &gt; HL &gt; CV</td>
+          <td class="esc esc-col">CV &gt; SI(2) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; JA(8) &gt; LE &gt; NI &gt; FO &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">LOG-IN PANTANAL</td>
           <td class="berco">S TC 1.1</td>
           <td class="dt">03/12 19:00</td>
-          <td class="ep relx" data-p="GE" data-d="2026-12-03">GE</td>
+          <td class="ep relx" data-p="CV" data-d="2026-12-03">CV</td>
           <td class="calado">9,00</td>
           <td class="brd">BB</td>
-          <td class="ab-b relx" data-p="GE" data-d="2026-12-03">B</td>
+          <td class="ab-b relx" data-p="CV" data-d="2026-12-03">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">SI(1) &gt; BZ &gt; ON &gt; SF &gt; BA &gt; LE &gt; JA(7) &gt; NI &gt; FO &gt; HL &gt; CV &gt; GE</td>
+          <td class="esc esc-col">SI(1) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; JA(7) &gt; LE &gt; NI &gt; FO &gt; HL &gt; CV</td>
         </tr><tr style="background:#a5a5a5;color:#fff">
           <td class="vessel">MICHIGAN HIGHWAY</td>
           <td class="berco">S TEV</td>
@@ -1181,37 +1181,37 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-a"></td>
           <td class="cal"></td>
-          <td class="esc esc-col">BZ &gt; ON &gt; SF &gt; BA &gt; LE &gt; JA(6) &gt; NI &gt; FO &gt; HL &gt; CV &gt; GE &gt; SI(12)</td>
+          <td class="esc esc-col">GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; JA(6) &gt; LE &gt; NI &gt; FO &gt; HL &gt; CV &gt; SI(12)</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">CMA CGM VERACRUZ</td>
           <td class="berco">S TC 1.2</td>
           <td class="dt">03/12 21:00</td>
-          <td class="ep relx" data-p="BZ" data-d="2026-12-03">BZ</td>
+          <td class="ep relx" data-p="GE" data-d="2026-12-03">GE</td>
           <td class="calado">11,00</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="BZ" data-d="2026-12-03">B</td>
+          <td class="ab-b relx" data-p="GE" data-d="2026-12-03">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">ON &gt; SF &gt; BA &gt; LE &gt; JA(5) &gt; NI &gt; FO &gt; HL &gt; CV &gt; GE &gt; SI(11) &gt; BZ</td>
+          <td class="esc esc-col">BZ &gt; ON &gt; SF &gt; BA &gt; JA(5) &gt; LE &gt; NI &gt; FO &gt; HL &gt; CV &gt; SI(11) &gt; GE</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SAN FRANCISCA <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">S EMB-2</td>
           <td class="dt">04/12 00:00</td>
-          <td class="ep relx" data-p="ON" data-d="2026-12-03">ON/SF</td>
+          <td class="ep relx" data-p="BZ" data-d="2026-12-03">BZ/ON</td>
           <td class="calado">11,00</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="ON" data-d="2026-12-03">B/B</td>
+          <td class="ab-b relx" data-p="BZ" data-d="2026-12-03">B/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">SF &gt; BA &gt; JA(3) &gt; LE &gt; NI &gt; FO &gt; HL &gt; CV &gt; SI(9) &gt; GE &gt; BZ &gt; ON</td>
+          <td class="esc esc-col">ON &gt; SF &gt; JA(3) &gt; BA &gt; LE &gt; NI &gt; FO &gt; HL &gt; SI(9) &gt; CV &gt; GE &gt; BZ</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SAN NICOLAS MAERSK <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E EMB-2</td>
           <td class="dt">04/12 00:30</td>
-          <td class="ep relx" data-p="BA" data-d="2026-12-03">BA/LE</td>
+          <td class="ep relx" data-p="SF" data-d="2026-12-03">SF/BA</td>
           <td class="calado">12,45</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="BA" data-d="2026-12-03">A/A</td>
+          <td class="ab-b relx" data-p="SF" data-d="2026-12-03">B/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">JA(1) &gt; BA(n/a) &gt; LE &gt; NI &gt; FO &gt; HL &gt; SI(7) &gt; CV &gt; GE &gt; BZ &gt; ON &gt; SF</td>
+          <td class="esc esc-col">JA(1) &gt; BA &gt; LE &gt; NI &gt; FO &gt; HL &gt; SI(7) &gt; CV &gt; GE &gt; BZ &gt; ON &gt; SF</td>
         </tr><tr style="background:#a5a5a5;color:#fff">
           <td class="vessel">GREEN RIO GRANDE</td>
           <td class="berco">S 35.2</td>
@@ -1221,27 +1221,27 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-a"></td>
           <td class="cal"></td>
-          <td class="esc esc-col">BA(02:30) &gt; LE(02:30) &gt; NI &gt; FO &gt; HL &gt; SI(6) &gt; CV &gt; GE &gt; BZ &gt; ON &gt; SF &gt; JA(12)</td>
+          <td class="esc esc-col">LE &gt; NI &gt; FO &gt; HL &gt; CV &gt; SI(6) &gt; GE &gt; BZ &gt; ON &gt; SF &gt; BA &gt; JA(12)</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GREEN GUANGZHOU</td>
           <td class="berco">E 35.2</td>
           <td class="dt">04/12 01:30</td>
-          <td class="ep relx" data-p="NI" data-d="2026-12-03">NI</td>
+          <td class="ep relx" data-p="LE" data-d="2026-12-03">LE</td>
           <td class="calado">10,80</td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="NI" data-d="2026-12-03">A</td>
+          <td class="ab-a relx" data-p="LE" data-d="2026-12-03">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">BA(03:00) &gt; LE(03:00) &gt; NI(n/a) &gt; FO &gt; SI(5) &gt; HL &gt; CV &gt; GE &gt; BZ &gt; ON &gt; JA(11) &gt; SF</td>
+          <td class="esc esc-col">LE(n/a) &gt; NI &gt; FO &gt; HL &gt; SI(5) &gt; CV &gt; GE &gt; BZ &gt; ON &gt; SF &gt; JA(11) &gt; BA</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">CMA CGM PUCCINI</td>
           <td class="berco">S TC 3</td>
           <td class="dt">04/12 12:00</td>
-          <td class="ep relx" data-p="BA" data-d="2026-12-04">BA</td>
+          <td class="ep relx" data-p="HR" data-d="2026-12-04">HR</td>
           <td class="calado">14,50</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="BA" data-d="2026-12-04">B</td>
+          <td class="ab-a relx" data-p="HR" data-d="2026-12-04">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">HR &gt; EV &gt; HL &gt; SI(4) &gt; LC &gt; GE &gt; LT &gt; RG &gt; ON &gt; JA(10) &gt; SN &gt; BA</td>
+          <td class="esc esc-col">HR(n/a) &gt; EV &gt; HL &gt; SI(4) &gt; LC &gt; GE &gt; LT &gt; RG &gt; ON &gt; JA(10) &gt; SN &gt; BA</td>
         </tr></tbody>
       </table>
     </div>
