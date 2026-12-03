@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>13:06</b> (03/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 13:04</span><br>
+    <span style="font-size:15px">Atualizado às <b>13:16</b> (03/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 13:15</span><br>
     Ontem: <b>37</b> manobras | Hoje: <b>15</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>2</b> | Descanso médio efetivo (Δt, 7 dias): <b>10h34</b> | Posições médias após B: <b>19.3</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-03T13:06:56-03:00');
+  const gen = new Date('2026-12-03T13:16:47-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -1062,7 +1062,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ab-a relx" data-p="LB" data-d="2026-12-03">A/A</td>
           <td class="cal"><b class="dl-a">HL 14h34</b></td>
           <td class="esc esc-col">NI(13:15) &gt; LB(n/a) &gt; HL &gt; CV &gt; GE &gt; JA(6) &gt; BZ &gt; ON &gt; SF &gt; BA &gt; LE &gt; SI(12)</td>
-        </tr><tr style="background:#b7b7ff;color:#000">
+        </tr><tr style="background:#33ccff;color:#000">
           <td class="vessel">KATANA GALAXY</td>
           <td class="berco">E IB BC</td>
           <td class="dt">03/12 13:30</td>
@@ -1072,7 +1072,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ab-b relx" data-p="NI" data-d="2026-12-03">B</td>
           <td class="cal">40min</td>
           <td class="esc esc-col">LB(16:00) &gt; HL(16:00) &gt; CV &gt; GE &gt; JA(5) &gt; BZ &gt; ON &gt; SF &gt; BA &gt; LE &gt; SI(11) &gt; NI</td>
-        </tr><tr style="background:#b7b7ff;color:#000">
+        </tr><tr style="background:#33ccff;color:#000">
           <td class="vessel">NC BRISA</td>
           <td class="berco">E EMB-1</td>
           <td class="dt">03/12 13:30</td>
@@ -1185,7 +1185,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">GREEN RAUMA</td>
           <td class="berco">S CS 4</td>
-          <td class="dt">03/12 18:00</td>
+          <td class="dt">03/12 18:30</td>
           <td class="ep relx" data-p="ON" data-d="2026-12-03">ON</td>
           <td class="calado">7,80</td>
           <td class="brd">BE</td>
@@ -1242,23 +1242,23 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ab-b relx" data-p="SF" data-d="2026-12-03">B</td>
           <td class="cal"></td>
           <td class="esc esc-col">BA(22:45) &gt; LE(22:45) &gt; NI(23:00) &gt; LB &gt; SI(5) &gt; HL &gt; CV &gt; GE &gt; BZ &gt; ON &gt; JA(11) &gt; SF</td>
-        </tr><tr style="background:#ffffff;color:#000">
+        </tr><tr style="background:#ffffff;color:#000000">
           <td class="vessel">SAN FRANCISCA <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">S EMB-2</td>
           <td class="dt">04/12 00:00</td>
           <td class="ep relx" data-p="BA" data-d="2026-12-03">BA/LE</td>
-          <td class="calado">11,00</td>
-          <td class="brd">BE</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="BA" data-d="2026-12-03">B/B</td>
           <td class="cal"></td>
           <td class="esc esc-col">LE &gt; NI &gt; SI(3) &gt; LB &gt; HL &gt; CV &gt; GE &gt; BZ &gt; JA(9) &gt; ON &gt; SF &gt; BA</td>
-        </tr><tr style="background:#ffffff;color:#000">
+        </tr><tr style="background:#ffffff;color:#000000">
           <td class="vessel">SAN NICOLAS MAERSK <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E EMB-2</td>
           <td class="dt">04/12 00:30</td>
           <td class="ep relx" data-p="NI" data-d="2026-12-03">NI/LB</td>
-          <td class="calado">12,45</td>
-          <td class="brd">BE</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="NI" data-d="2026-12-03">B/A</td>
           <td class="cal"></td>
           <td class="esc esc-col">SI(1) &gt; LB &gt; HL &gt; CV &gt; GE &gt; BZ &gt; JA(7) &gt; ON &gt; SF &gt; BA &gt; LE &gt; NI</td>
