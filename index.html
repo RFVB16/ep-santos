@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>06:16</b> (03/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 06:14</span><br>
+    <span style="font-size:15px">Atualizado às <b>06:26</b> (03/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 06:24</span><br>
     Ontem: <b>47</b> manobras | Hoje: <b>37</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>4</b> | Descanso médio efetivo (Δt, 7 dias): <b>10h36</b> | Posições médias após B: <b>19.4</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-03T06:16:51-03:00');
+  const gen = new Date('2026-12-03T06:26:48-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -196,12 +196,12 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
       </div>
     </div>
     <div class="panel side disp">
-      <div class="panel-title" title="Ordem da escalação após a última manobra confirmada (03/12 07:30), considerando quem estará livre na hora prevista da próxima manobra não confirmada (08:00)">Disponíveis · 08:00 (S/M)</div>
-      <div class="side-scroll"><table><tbody><tr class=""><td class="pos">1</td><td class="prat">GE</td><td class="st"></td></tr><tr class=""><td class="pos">2</td><td class="prat">BZ</td><td class="st"><span class="so" title="Livre para a próxima manobra; para entrada só a partir de 08:30">entrada só 08:30</span></td></tr><tr class=""><td class="pos">3</td><td class="prat">SF</td><td class="st"></td></tr><tr class=""><td class="pos">4</td><td class="prat">BA</td><td class="st"></td></tr><tr class=""><td class="pos">5</td><td class="prat">LC</td><td class="st"></td></tr><tr class="esp"><td class="pos">6</td><td class="prat">JA</td><td class="st"><span class="badge esp">6</span></td></tr><tr class=""><td class="pos">7</td><td class="prat">LE</td><td class="st"></td></tr><tr class=""><td class="pos">8</td><td class="prat">NI</td><td class="st"></td></tr><tr class=""><td class="pos">9</td><td class="prat">FO</td><td class="st"></td></tr><tr class=""><td class="pos">10</td><td class="prat">HL</td><td class="st"></td></tr><tr class=""><td class="pos">11</td><td class="prat">CV</td><td class="st"></td></tr><tr class="esp"><td class="pos">12</td><td class="prat">SI</td><td class="st"><span class="badge esp">12</span></td></tr></tbody></table></div>
+      <div class="panel-title" title="Ordem da escalação após a última manobra confirmada (03/12 06:30), considerando quem estará livre na hora prevista da próxima manobra não confirmada (07:30)">Disponíveis · 07:30 (E)</div>
+      <div class="side-scroll"><table><tbody><tr class=""><td class="pos">1</td><td class="prat">GE</td><td class="st"></td></tr><tr class=""><td class="pos">2</td><td class="prat">SN</td><td class="st"></td></tr><tr class=""><td class="pos">3</td><td class="prat">LE</td><td class="st"></td></tr><tr class=""><td class="pos">4</td><td class="prat">CF</td><td class="st"></td></tr><tr class=""><td class="pos">5</td><td class="prat">NI</td><td class="st"></td></tr><tr class=""><td class="pos">6</td><td class="prat">RG</td><td class="st"></td></tr><tr class=""><td class="pos">7</td><td class="prat">HL</td><td class="st"></td></tr><tr class=""><td class="pos">8</td><td class="prat">CM</td><td class="st"></td></tr><tr class=""><td class="pos">9</td><td class="prat">EV</td><td class="st"></td></tr><tr class=""><td class="pos">10</td><td class="prat">GO</td><td class="st"></td></tr><tr class=""><td class="pos">11</td><td class="prat">MM</td><td class="st"></td></tr></tbody></table></div>
     </div>
     <div class="panel side indisp">
       <div class="panel-title" title="Hora em que cada um fica livre para uma entrada (E, margem 45 min, lancha até FB) e para uma saída/mudança (S, margem 25 min, lancha até o berço da próxima saída)">Indisponíveis · livre p/ E / S</div>
-      <div class="side-scroll"><table><tbody><tr><td colspan="2" class="vazio">— nenhum —</td></tr></tbody></table></div>
+      <div class="side-scroll"><table><tbody><tr><td class="prat">BZ</td><td class="st"><span class="tE">E 08:30</span><br><span class="tS">S 08:00</span></td></tr></tbody></table></div>
     </div>
   </div>
   <div class="panel proj">
@@ -1477,8 +1477,8 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="berco">S TIP-2</td>
           <td class="dt">03/12 10:00</td>
           <td class="ep">JA</td>
-          <td class="calado">13,20</td>
-          <td class="brd">BB</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-a"></td>
           <td class="cal"></td>
           <td class="esc esc-col">LC(11:30) &gt; NI(11:45) &gt; FO(11:45) &gt; HL(11:45) &gt; CV(11:45) &gt; SI(6) &gt; GE(11:45) &gt; BZ(11:45) &gt; SF(11:45) &gt; BA(11:45) &gt; LE &gt; JA(12)</td>
