@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>06:47</b> (07/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 06:43</span><br>
+    <span style="font-size:15px">Atualizado às <b>06:57</b> (07/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 06:53</span><br>
     Ontem: <b>43</b> manobras | Hoje: <b>39</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>4</b> | Descanso médio efetivo (Δt, 7 dias): <b>9h13</b> | Posições médias após B: <b>18.7</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-07T06:47:02-03:00');
+  const gen = new Date('2026-12-07T06:57:07-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -1222,7 +1222,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ab-a relx" data-p="HL" data-d="2026-12-06">A</td>
           <td class="cal"><b class="dl-a">5h49</b></td>
           <td class="esc esc-col">HR &gt; ML &gt; HL(n/a) &gt; MM &gt; BZ &gt; RD &gt; TK &gt; AG &gt; GL &gt; GM &gt; FS &gt; BA</td>
-        </tr><tr style="background:#33ccff;color:#000">
+        </tr><tr style="background:#ff4a4a;color:#fff">
           <td class="vessel">SANDPIPER</td>
           <td class="berco">S AL 4</td>
           <td class="dt">07/12 05:00</td>
@@ -1313,95 +1313,85 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="cal"></td>
           <td class="esc esc-col">MM(11:30) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(n/a) &gt; AR &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
-          <td class="vessel">AGAMEMNON II</td>
-          <td class="berco">S 12-A</td>
-          <td class="dt">07/12 10:30</td>
-          <td class="ep relx" data-p="AR" data-d="2026-12-07">AR</td>
-          <td class="calado">13,44</td>
-          <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="AR" data-d="2026-12-07">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">MM(11:15) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(12:45) &gt; AR(n/a) &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
-        </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">JPS ELLI</td>
           <td class="berco">S 20/21</td>
           <td class="dt">07/12 10:30</td>
-          <td class="ep relx" data-p="TK" data-d="2026-12-07">TK</td>
+          <td class="ep relx" data-p="AR" data-d="2026-12-07">AR</td>
           <td class="calado">11,58</td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="TK" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="AR" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(11:30) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(n/a) &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(11:30) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(12:45) &gt; AR(n/a) &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">BLC SECOND</td>
           <td class="berco">S TIP-3</td>
           <td class="dt">07/12 10:30</td>
-          <td class="ep relx" data-p="GE" data-d="2026-12-07">GE</td>
+          <td class="ep relx" data-p="TK" data-d="2026-12-07">TK</td>
           <td class="calado">10,55</td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="GE" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="TK" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(11:30) &gt; GO(11:45) &gt; BZ(11:45) &gt; RD(13:00) &gt; AR(13:00) &gt; TK(12:45) &gt; GE(n/a) &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
-        </tr><tr style="background:#ffffff;color:#000">
-          <td class="vessel">ANNA-MARIA</td>
-          <td class="berco">E 20/21</td>
-          <td class="dt">07/12 11:00</td>
-          <td class="ep relx" data-p="FS" data-d="2026-12-07">FS</td>
-          <td class="calado">6,40</td>
-          <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="FS" data-d="2026-12-07">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">MM(12:00) &gt; GO(12:30) &gt; BZ(12:00) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(12:30) &gt; GE(13:15) &gt; FS(n/a) &gt; ED &gt; HR &gt; HL &gt; CF</td>
-        </tr><tr style="background:#ffffff;color:#000">
-          <td class="vessel">NEW SUCCESS</td>
-          <td class="berco">E 12-A</td>
-          <td class="dt">07/12 11:00</td>
-          <td class="ep relx" data-p="ED" data-d="2026-12-07">ED</td>
-          <td class="calado">7,10</td>
-          <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="ED" data-d="2026-12-07">A</td>
-          <td class="cal"></td>
-          <td class="esc esc-col">MM(12:00) &gt; GO(12:30) &gt; BZ(12:00) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(12:30) &gt; GE(13:15) &gt; FS(13:15) &gt; ED(n/a) &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(11:30) &gt; GO(11:45) &gt; BZ(11:45) &gt; RD(13:00) &gt; AR(12:45) &gt; TK(n/a) &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">JAZAN</td>
           <td class="berco">S EMB-1</td>
           <td class="dt">07/12 11:00</td>
-          <td class="ep relx" data-p="HR" data-d="2026-12-07">HR</td>
+          <td class="ep relx" data-p="GE" data-d="2026-12-07">GE</td>
           <td class="calado">10,20</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="HR" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="GE" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(11:15) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(12:30) &gt; GE(13:15) &gt; FS(12:45) &gt; ED(12:45) &gt; HR(n/a) &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(11:15) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(13:15) &gt; GE(n/a) &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK CHACHAI</td>
           <td class="berco">S BTP-2</td>
           <td class="dt">07/12 11:00</td>
-          <td class="ep relx" data-p="HL" data-d="2026-12-07">HL</td>
+          <td class="ep relx" data-p="FS" data-d="2026-12-07">FS</td>
           <td class="calado">13,90</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="HL" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="FS" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(11:30) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(12:45) &gt; AR(12:45) &gt; TK(12:45) &gt; GE(13:30) &gt; FS(12:45) &gt; ED(12:45) &gt; HR(13:30) &gt; HL(n/a) &gt; CF</td>
+          <td class="esc esc-col">MM(11:30) &gt; GO(11:45) &gt; BZ(11:30) &gt; RD(12:45) &gt; AR(12:45) &gt; TK(13:30) &gt; GE(13:30) &gt; FS(n/a) &gt; ED &gt; HR &gt; HL &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
-          <td class="vessel">PEDRO ALVARES CABRAL</td>
-          <td class="berco">E EMB-1</td>
-          <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 12:00 (provavelmente o horário ainda não foi atualizado)">07/12 11:30<br><span class="invi">⚠ livre 12:00</span></td>
+          <td class="vessel">AGAMEMNON II</td>
+          <td class="berco">S 12-A</td>
+          <td class="dt">07/12 12:00</td>
           <td class="ep relx" data-p="MM" data-d="2026-12-07">MM</td>
-          <td class="calado">9,35</td>
+          <td class="calado">13,44</td>
           <td class="brd">BE</td>
           <td class="ab-b relx" data-p="MM" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GO(12:30) &gt; BZ(12:00) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(12:30) &gt; GE(13:15) &gt; FS(13:15) &gt; ED(13:30) &gt; HR(13:15) &gt; HL(13:30) &gt; CF &gt; MM</td>
+          <td class="esc esc-col">GO &gt; BZ &gt; RD(12:45) &gt; AR(12:30) &gt; TK(13:15) &gt; GE(13:15) &gt; FS(13:30) &gt; ED &gt; HR &gt; HL &gt; CF &gt; MM</td>
+        </tr><tr style="background:#ffffff;color:#000">
+          <td class="vessel">ANNA-MARIA</td>
+          <td class="berco">E 20/21</td>
+          <td class="dt">07/12 12:00</td>
+          <td class="ep relx" data-p="BZ" data-d="2026-12-07">BZ</td>
+          <td class="calado">6,40</td>
+          <td class="brd">BE</td>
+          <td class="ab-b relx" data-p="BZ" data-d="2026-12-07">B</td>
+          <td class="cal"></td>
+          <td class="esc esc-col">GO(12:30) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(13:15) &gt; GE(13:15) &gt; FS(13:30) &gt; ED &gt; HR &gt; HL &gt; CF &gt; MM &gt; BZ</td>
+        </tr><tr style="background:#ffffff;color:#000">
+          <td class="vessel">PEDRO ALVARES CABRAL</td>
+          <td class="berco">E EMB-1</td>
+          <td class="dt">07/12 12:00</td>
+          <td class="ep relx" data-p="ED" data-d="2026-12-07">ED</td>
+          <td class="calado">9,35</td>
+          <td class="brd">BE</td>
+          <td class="ab-a relx" data-p="ED" data-d="2026-12-07">A</td>
+          <td class="cal"></td>
+          <td class="esc esc-col">GO(12:30) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(13:15) &gt; GE(13:15) &gt; FS(13:30) &gt; ED(n/a) &gt; HR &gt; HL &gt; CF &gt; MM &gt; BZ</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">LILIAN TRADER</td>
           <td class="berco">E 16/17</td>
           <td class="dt">07/12 12:00</td>
-          <td class="ep relx" data-p="BZ" data-d="2026-12-07">BZ</td>
+          <td class="ep relx" data-p="HR" data-d="2026-12-07">HR</td>
           <td class="calado">10,63</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="BZ" data-d="2026-12-07">B</td>
+          <td class="ab-a relx" data-p="HR" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GO(12:30) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(12:30) &gt; GE(13:15) &gt; FS(13:15) &gt; ED(13:30) &gt; HR(13:15) &gt; HL(13:30) &gt; CF &gt; MM &gt; BZ</td>
+          <td class="esc esc-col">GO(12:30) &gt; RD(12:45) &gt; AR(12:30) &gt; TK(13:15) &gt; GE(13:15) &gt; FS(13:30) &gt; ED(14:45) &gt; HR(n/a) &gt; HL &gt; CF &gt; MM &gt; BZ</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">ARBORELLA</td>
           <td class="berco">S EMB-3</td>
@@ -1411,37 +1401,47 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-b relx" data-p="GO" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">RD(12:45) &gt; AR(12:30) &gt; TK(12:30) &gt; GE(13:15) &gt; FS(12:45) &gt; ED(12:45) &gt; HR(13:15) &gt; HL(13:30) &gt; CF &gt; MM &gt; BZ &gt; GO</td>
+          <td class="esc esc-col">RD(12:45) &gt; AR(12:30) &gt; TK(13:15) &gt; GE(13:15) &gt; FS(13:30) &gt; ED(14:00) &gt; HR(14:00) &gt; HL &gt; CF &gt; MM &gt; BZ &gt; GO</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MSC MAGNUM VII</td>
           <td class="berco">S BTP-1</td>
           <td class="dt">07/12 12:00</td>
-          <td class="ep relx" data-p="CF" data-d="2026-12-07">CF</td>
+          <td class="ep relx" data-p="HL" data-d="2026-12-07">HL</td>
           <td class="calado">10,10</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="CF" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="HL" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">RD(12:45) &gt; AR(12:45) &gt; TK(12:45) &gt; GE(13:30) &gt; FS(12:45) &gt; ED(13:00) &gt; HR(13:30) &gt; HL(13:45) &gt; CF(n/a) &gt; MM &gt; BZ &gt; GO</td>
+          <td class="esc esc-col">RD(12:45) &gt; AR(12:45) &gt; TK(13:30) &gt; GE(13:30) &gt; FS(13:45) &gt; ED(14:00) &gt; HR(14:00) &gt; HL(n/a) &gt; CF &gt; MM &gt; BZ &gt; GO</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SANTA CATARINA EXPRESS <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E BTP-2</td>
           <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 12:30 (provavelmente o horário ainda não foi atualizado)">07/12 12:00<br><span class="invi">⚠ livre 12:30</span></td>
-          <td class="ep relx" data-p="AR" data-d="2026-12-07">AR/TK</td>
+          <td class="ep relx" data-p="CF" data-d="2026-12-07">CF/AR</td>
           <td class="calado">14,50</td>
           <td class="brd">BB</td>
-          <td class="ab-b relx" data-p="AR" data-d="2026-12-07">B/B</td>
+          <td class="ab-b relx" data-p="CF" data-d="2026-12-07">A/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">RD(12:45) &gt; TK(n/a) &gt; GE(13:15) &gt; FS(13:15) &gt; ED(13:30) &gt; HR(13:15) &gt; HL(13:30) &gt; CF(14:30) &gt; MM &gt; BZ &gt; GO &gt; AR</td>
+          <td class="esc esc-col">RD(12:45) &gt; AR(n/a) &gt; TK(13:15) &gt; GE(13:15) &gt; FS(13:30) &gt; ED(14:45) &gt; HR(14:30) &gt; HL(14:30) &gt; CF(n/a) &gt; MM &gt; BZ &gt; GO</td>
+        </tr><tr style="background:#ffffff;color:#000">
+          <td class="vessel">NEW SUCCESS</td>
+          <td class="berco">E 12-A</td>
+          <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 12:45 (provavelmente o horário ainda não foi atualizado)">07/12 12:30<br><span class="invi">⚠ livre 12:45</span></td>
+          <td class="ep relx" data-p="RD" data-d="2026-12-07">RD</td>
+          <td class="calado">7,10</td>
+          <td class="brd">BE</td>
+          <td class="ab-b relx" data-p="RD" data-d="2026-12-07">B</td>
+          <td class="cal"></td>
+          <td class="esc esc-col">TK(13:15) &gt; GE(13:15) &gt; FS(13:30) &gt; ED(14:45) &gt; HR(14:30) &gt; HL(14:30) &gt; CF(15:00) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MSC CASSANDRE <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E BTP-1</td>
           <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 13:15 (provavelmente o horário ainda não foi atualizado)">07/12 12:30<br><span class="invi">⚠ livre 13:15</span></td>
-          <td class="ep relx" data-p="RD" data-d="2026-12-07">RD/GE</td>
+          <td class="ep relx" data-p="TK" data-d="2026-12-07">TK/GE</td>
           <td class="calado">12,00</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="RD" data-d="2026-12-07">B/B</td>
+          <td class="ab-b relx" data-p="TK" data-d="2026-12-07">B/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GE(n/a) &gt; FS(13:15) &gt; ED(13:30) &gt; HR(13:15) &gt; HL(13:30) &gt; CF(14:30) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD</td>
+          <td class="esc esc-col">GE(n/a) &gt; FS(13:30) &gt; ED(14:45) &gt; HR(14:30) &gt; HL(14:30) &gt; CF(15:00) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD &gt; TK</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SASEBO ECO</td>
           <td class="berco">S 39</td>
@@ -1451,7 +1451,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-b relx" data-p="FS" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">ED &gt; HR &gt; HL &gt; CF(14:15) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS</td>
+          <td class="esc esc-col">ED &gt; HR &gt; HL(14:15) &gt; CF(14:30) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">ABRACADABRA</td>
           <td class="berco">S 35.1</td>
@@ -1461,7 +1461,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-b relx" data-p="ED" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">HR &gt; HL &gt; CF(14:30) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED</td>
+          <td class="esc esc-col">HR &gt; HL(14:30) &gt; CF(14:30) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">BOCHEM NEW ORLEANS</td>
           <td class="berco">S IB SP</td>
@@ -1471,47 +1471,47 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-b relx" data-p="HR" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">HL &gt; CF(14:30) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR</td>
+          <td class="esc esc-col">HL(14:30) &gt; CF(14:15) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SILVER ESTHER</td>
           <td class="berco">S AGEO</td>
           <td class="dt">07/12 14:00</td>
-          <td class="ep relx" data-p="HL" data-d="2026-12-07">HL</td>
+          <td class="ep relx" data-p="BZ" data-d="2026-12-07">BZ</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="HL" data-d="2026-12-07">B</td>
+          <td class="ab-a relx" data-p="BZ" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CF(14:30) &gt; MM &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL</td>
+          <td class="esc esc-col">HL(14:30) &gt; CF(14:15) &gt; MM &gt; BZ(n/a) &gt; GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SPARROWHAWK</td>
           <td class="berco">S IB-OE</td>
-          <td class="dt">07/12 14:00</td>
-          <td class="ep relx" data-p="MM" data-d="2026-12-07">MM</td>
+          <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 14:15 (provavelmente o horário ainda não foi atualizado)">07/12 14:00<br><span class="invi">⚠ livre 14:15</span></td>
+          <td class="ep relx" data-p="CF" data-d="2026-12-07">CF</td>
           <td class="calado"></td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="MM" data-d="2026-12-07">A</td>
+          <td class="ab-b relx" data-p="CF" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">CF(14:30) &gt; MM(n/a) &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL</td>
+          <td class="esc esc-col">HL(14:30) &gt; MM &gt; BZ(16:15) &gt; GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SIFNOS</td>
           <td class="berco">E 39</td>
           <td class="dt">07/12 14:30</td>
-          <td class="ep relx" data-p="CF" data-d="2026-12-07">CF</td>
+          <td class="ep relx" data-p="HL" data-d="2026-12-07">HL</td>
           <td class="calado">7,34</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="CF" data-d="2026-12-07">B</td>
+          <td class="ab-b relx" data-p="HL" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(16:15) &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM &gt; BZ(16:15) &gt; GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">KLARA</td>
           <td class="berco">E IB?</td>
           <td class="dt">07/12 14:30</td>
-          <td class="ep relx" data-p="BZ" data-d="2026-12-07">BZ</td>
+          <td class="ep relx" data-p="MM" data-d="2026-12-07">MM</td>
           <td class="calado">10,90</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="BZ" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="MM" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(16:15) &gt; BZ(n/a) &gt; GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(n/a) &gt; BZ(16:15) &gt; GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SOUTHERN SHARK</td>
           <td class="berco">E IB?</td>
@@ -1521,7 +1521,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd"></td>
           <td class="ab-a relx" data-p="GO" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(16:15) &gt; BZ(16:30) &gt; GO(n/a) &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(16:30) &gt; BZ(16:15) &gt; GO(n/a) &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SOUTHERN XANTIS</td>
           <td class="berco">E IB?</td>
@@ -1531,27 +1531,27 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd"></td>
           <td class="ab-a relx" data-p="AR" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(16:15) &gt; BZ(16:30) &gt; GO(16:30) &gt; AR(n/a) &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(16:30) &gt; BZ(16:15) &gt; GO(16:30) &gt; AR(n/a) &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">OSHIMA JAPAN</td>
           <td class="berco">E 35.1</td>
           <td class="dt" title="Horário previsto inviável: o prático escalado só fica livre às 15:00 (provavelmente o horário ainda não foi atualizado)">07/12 14:30<br><span class="invi">⚠ livre 15:00</span></td>
-          <td class="ep relx" data-p="TK" data-d="2026-12-07">TK</td>
+          <td class="ep relx" data-p="RD" data-d="2026-12-07">RD</td>
           <td class="calado">7,65</td>
           <td class="brd">BB</td>
-          <td class="ab-a relx" data-p="TK" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="RD" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(16:15) &gt; BZ(16:30) &gt; GO(16:30) &gt; AR(16:30) &gt; TK(n/a) &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(16:30) &gt; BZ(16:15) &gt; GO(16:30) &gt; AR(16:30) &gt; RD(n/a) &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">LOG-IN ENDURANCE</td>
           <td class="berco">S TC 1.2</td>
           <td class="dt">07/12 15:00</td>
-          <td class="ep relx" data-p="RD" data-d="2026-12-07">RD</td>
+          <td class="ep relx" data-p="TK" data-d="2026-12-07">TK</td>
           <td class="calado">9,90</td>
           <td class="brd">BE</td>
-          <td class="ab-a relx" data-p="RD" data-d="2026-12-07">A</td>
+          <td class="ab-a relx" data-p="TK" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(16:00) &gt; BZ(16:00) &gt; GO(16:00) &gt; AR(16:00) &gt; TK(16:00) &gt; RD(n/a) &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(16:00) &gt; BZ(16:15) &gt; GO(16:00) &gt; AR(16:00) &gt; RD(16:00) &gt; TK(n/a) &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">XIN WEI HAI</td>
           <td class="berco">E TC 1.2</td>
@@ -1561,7 +1561,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-a relx" data-p="GE" data-d="2026-12-07">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">MM(16:15) &gt; BZ(16:30) &gt; GO(16:30) &gt; AR(16:30) &gt; TK(16:30) &gt; RD(16:45) &gt; GE(n/a) &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF</td>
+          <td class="esc esc-col">MM(16:30) &gt; BZ(16:15) &gt; GO(16:30) &gt; AR(16:30) &gt; RD(16:30) &gt; TK(16:45) &gt; GE(n/a) &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">YM NAVIGATOR</td>
           <td class="berco">S TGG</td>
@@ -1571,7 +1571,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-b relx" data-p="MM" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">BZ &gt; GO &gt; AR &gt; TK &gt; RD(16:45) &gt; GE(17:00) &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF &gt; MM</td>
+          <td class="esc esc-col">BZ(16:15) &gt; GO &gt; AR &gt; RD &gt; TK(16:45) &gt; GE(17:00) &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL &gt; MM</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">STAR LIVORNO</td>
           <td class="berco">S EMB-4</td>
@@ -1581,7 +1581,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-b relx" data-p="BZ" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GO &gt; AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF &gt; MM &gt; BZ</td>
+          <td class="esc esc-col">GO &gt; AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL &gt; MM &gt; BZ</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK LOTA</td>
           <td class="berco">S TC 3</td>
@@ -1591,27 +1591,27 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-b relx" data-p="GO" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">AR &gt; TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF &gt; MM &gt; BZ &gt; GO</td>
+          <td class="esc esc-col">AR &gt; RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL &gt; MM &gt; BZ &gt; GO</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">CMA CGM LISA MARIE <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E TC 3</td>
           <td class="dt">07/12 23:30</td>
-          <td class="ep relx" data-p="AR" data-d="2026-12-07">AR/TK</td>
+          <td class="ep relx" data-p="AR" data-d="2026-12-07">AR/RD</td>
           <td class="calado">14,50</td>
           <td class="brd">BE</td>
           <td class="ab-b relx" data-p="AR" data-d="2026-12-07">B/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">TK &gt; RD &gt; GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF &gt; MM &gt; BZ &gt; GO &gt; AR</td>
+          <td class="esc esc-col">RD &gt; TK &gt; GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL &gt; MM &gt; BZ &gt; GO &gt; AR</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK LETICIA</td>
           <td class="berco">S BTP-3</td>
           <td class="dt">08/12 00:00</td>
-          <td class="ep relx" data-p="RD" data-d="2026-12-07">RD</td>
+          <td class="ep relx" data-p="TK" data-d="2026-12-07">TK</td>
           <td class="calado">14,40</td>
           <td class="brd">BE</td>
-          <td class="ab-b relx" data-p="RD" data-d="2026-12-07">B</td>
+          <td class="ab-b relx" data-p="TK" data-d="2026-12-07">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">GE &gt; FS &gt; ED &gt; HR &gt; HL &gt; CF &gt; MM &gt; BZ &gt; GO &gt; AR &gt; TK &gt; RD</td>
+          <td class="esc esc-col">GE &gt; FS &gt; ED &gt; HR &gt; CF &gt; HL &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD &gt; TK</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">PRINCE JOY</td>
           <td class="berco">S 31</td>
@@ -1621,7 +1621,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-b relx" data-p="GE" data-d="2026-12-08">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS &gt; ED &gt; HR &gt; SB &gt; HL &gt; LG &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD &gt; GE</td>
+          <td class="esc esc-col">FS &gt; ED &gt; HR &gt; LG &gt; SB &gt; HL &gt; MM &gt; BZ &gt; GO &gt; AR &gt; RD &gt; GE</td>
         </tr></tbody>
       </table>
     </div>
@@ -1701,7 +1701,7 @@ document.addEventListener('click',function(e){var t=e.target.closest('.relx');if
           <th style="padding:8px;border-bottom:1px solid #ccc">Pos. média após B</th>
         </tr></thead>
         <tbody>
-          <tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">1</td><td style="white-space:nowrap;padding:4px 8px">01/01/2026 → 08/01/2026</td><td style="text-align:center;padding:4px 8px">242 (34.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h38</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">2</td><td style="white-space:nowrap;padding:4px 8px">08/01/2026 → 15/01/2026</td><td style="text-align:center;padding:4px 8px">249 (35.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">20.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">3</td><td style="white-space:nowrap;padding:4px 8px">15/01/2026 → 22/01/2026</td><td style="text-align:center;padding:4px 8px">226 (32.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h18</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">4</td><td style="white-space:nowrap;padding:4px 8px">22/01/2026 → 29/01/2026</td><td style="text-align:center;padding:4px 8px">275 (39.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h34</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">5</td><td style="white-space:nowrap;padding:4px 8px">29/01/2026 → 05/02/2026</td><td style="text-align:center;padding:4px 8px">270 (38.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h55</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">6</td><td style="white-space:nowrap;padding:4px 8px">05/02/2026 → 12/02/2026</td><td style="text-align:center;padding:4px 8px">252 (36.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h41</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.2</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">7</td><td style="white-space:nowrap;padding:4px 8px">12/02/2026 → 19/02/2026</td><td style="text-align:center;padding:4px 8px">268 (38.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h14</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.2</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">8</td><td style="white-space:nowrap;padding:4px 8px">19/02/2026 → 26/02/2026</td><td style="text-align:center;padding:4px 8px">285 (40.7/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h22</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">9</td><td style="white-space:nowrap;padding:4px 8px">26/02/2026 → 05/03/2026</td><td style="text-align:center;padding:4px 8px">282 (40.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h24</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">10</td><td style="white-space:nowrap;padding:4px 8px">05/03/2026 → 12/03/2026</td><td style="text-align:center;padding:4px 8px">249 (35.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h56</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">11</td><td style="white-space:nowrap;padding:4px 8px">12/03/2026 → 19/03/2026</td><td style="text-align:center;padding:4px 8px">314 (44.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">7h58</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.5</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">12</td><td style="white-space:nowrap;padding:4px 8px">19/03/2026 → 26/03/2026</td><td style="text-align:center;padding:4px 8px">298 (42.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h15</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">13</td><td style="white-space:nowrap;padding:4px 8px">26/03/2026 → 02/04/2026</td><td style="text-align:center;padding:4px 8px">297 (42.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">14</td><td style="white-space:nowrap;padding:4px 8px">02/04/2026 → 09/04/2026</td><td style="text-align:center;padding:4px 8px">275 (39.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h14</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">15</td><td style="white-space:nowrap;padding:4px 8px">09/04/2026 → 16/04/2026</td><td style="text-align:center;padding:4px 8px">253 (36.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">16</td><td style="white-space:nowrap;padding:4px 8px">16/04/2026 → 23/04/2026</td><td style="text-align:center;padding:4px 8px">282 (40.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h23</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.9</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">17</td><td style="white-space:nowrap;padding:4px 8px">23/04/2026 → 30/04/2026</td><td style="text-align:center;padding:4px 8px">287 (41.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h09</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.4</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">18</td><td style="white-space:nowrap;padding:4px 8px">30/04/2026 → 07/05/2026</td><td style="text-align:center;padding:4px 8px">259 (37.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h36</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">19</td><td style="white-space:nowrap;padding:4px 8px">07/05/2026 → 14/05/2026</td><td style="text-align:center;padding:4px 8px">257 (36.7/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h43</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">20</td><td style="white-space:nowrap;padding:4px 8px">14/05/2026 → 21/05/2026</td><td style="text-align:center;padding:4px 8px">267 (38.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h39</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">21</td><td style="white-space:nowrap;padding:4px 8px">21/05/2026 → 28/05/2026</td><td style="text-align:center;padding:4px 8px">259 (37.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">22</td><td style="white-space:nowrap;padding:4px 8px">28/05/2026 → 04/06/2026</td><td style="text-align:center;padding:4px 8px">276 (39.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h55</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">23</td><td style="white-space:nowrap;padding:4px 8px">04/06/2026 → 11/06/2026</td><td style="text-align:center;padding:4px 8px">295 (42.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h52</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">24</td><td style="white-space:nowrap;padding:4px 8px">11/06/2026 → 18/06/2026</td><td style="text-align:center;padding:4px 8px">276 (39.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h38</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.9</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">25</td><td style="white-space:nowrap;padding:4px 8px">18/06/2026 → 25/06/2026</td><td style="text-align:center;padding:4px 8px">269 (38.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h38</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">26</td><td style="white-space:nowrap;padding:4px 8px">25/06/2026 → 02/07/2026</td><td style="text-align:center;padding:4px 8px">287 (41.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h57</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">27</td><td style="white-space:nowrap;padding:4px 8px">02/07/2026 → 09/07/2026</td><td style="text-align:center;padding:4px 8px">231 (33.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h53</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.4</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">28</td><td style="white-space:nowrap;padding:4px 8px">09/07/2026 → 16/07/2026</td><td style="text-align:center;padding:4px 8px">305 (43.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h08</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">29</td><td style="white-space:nowrap;padding:4px 8px">16/07/2026 → 23/07/2026</td><td style="text-align:center;padding:4px 8px">295 (42.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">30</td><td style="white-space:nowrap;padding:4px 8px">23/07/2026 → 30/07/2026</td><td style="text-align:center;padding:4px 8px">266 (38.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h21</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">31</td><td style="white-space:nowrap;padding:4px 8px">30/07/2026 → 06/08/2026</td><td style="text-align:center;padding:4px 8px">267 (38.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h30</td><td style="text-align:center;font-weight:600;padding:4px 8px">20.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">32</td><td style="white-space:nowrap;padding:4px 8px">06/08/2026 → 13/08/2026</td><td style="text-align:center;padding:4px 8px">214 (30.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">12h25</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">33</td><td style="white-space:nowrap;padding:4px 8px">13/08/2026 → 20/08/2026</td><td style="text-align:center;padding:4px 8px">279 (39.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h08</td><td style="text-align:center;font-weight:600;padding:4px 8px">17.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">34</td><td style="white-space:nowrap;padding:4px 8px">20/08/2026 → 27/08/2026</td><td style="text-align:center;padding:4px 8px">245 (35.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h44</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">35</td><td style="white-space:nowrap;padding:4px 8px">27/08/2026 → 03/09/2026</td><td style="text-align:center;padding:4px 8px">280 (40.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h54</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.4</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">36</td><td style="white-space:nowrap;padding:4px 8px">03/09/2026 → 10/09/2026</td><td style="text-align:center;padding:4px 8px">260 (37.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h22</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.5</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">37</td><td style="white-space:nowrap;padding:4px 8px">10/09/2026 → 17/09/2026</td><td style="text-align:center;padding:4px 8px">255 (36.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h09</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">38</td><td style="white-space:nowrap;padding:4px 8px">17/09/2026 → 24/09/2026</td><td style="text-align:center;padding:4px 8px">272 (38.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h13</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.5</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">39</td><td style="white-space:nowrap;padding:4px 8px">24/09/2026 → 01/10/2026</td><td style="text-align:center;padding:4px 8px">307 (43.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h11</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">40</td><td style="white-space:nowrap;padding:4px 8px">01/10/2026 → 08/10/2026</td><td style="text-align:center;padding:4px 8px">246 (35.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h48</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.9</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">41</td><td style="white-space:nowrap;padding:4px 8px">08/10/2026 → 15/10/2026</td><td style="text-align:center;padding:4px 8px">281 (40.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h28</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">42</td><td style="white-space:nowrap;padding:4px 8px">15/10/2026 → 22/10/2026</td><td style="text-align:center;padding:4px 8px">260 (37.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h03</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">43</td><td style="white-space:nowrap;padding:4px 8px">22/10/2026 → 29/10/2026</td><td style="text-align:center;padding:4px 8px">261 (37.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h33</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.2</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">44</td><td style="white-space:nowrap;padding:4px 8px">29/10/2026 → 05/11/2026</td><td style="text-align:center;padding:4px 8px">269 (38.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">45</td><td style="white-space:nowrap;padding:4px 8px">05/11/2026 → 12/11/2026</td><td style="text-align:center;padding:4px 8px">266 (38.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">46</td><td style="white-space:nowrap;padding:4px 8px">12/11/2026 → 19/11/2026</td><td style="text-align:center;padding:4px 8px">277 (39.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">47</td><td style="white-space:nowrap;padding:4px 8px">19/11/2026 → 26/11/2026</td><td style="text-align:center;padding:4px 8px">266 (38.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h02</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">48</td><td style="white-space:nowrap;padding:4px 8px">26/11/2026 → 03/12/2026</td><td style="text-align:center;padding:4px 8px">252 (36.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h28</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.8</td></tr><tr style="background:#fff8dc"><td style="text-align:center;font-weight:600;padding:4px 8px">49 <span style="color:#aaa;font-weight:400">(parcial)</span></td><td style="white-space:nowrap;padding:4px 8px">03/12/2026 → 10/12/2026</td><td style="text-align:center;padding:4px 8px">162 (40.8/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h07</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.0</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">50</td><td style="white-space:nowrap;padding:4px 8px">10/12/2026 → 17/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">51</td><td style="white-space:nowrap;padding:4px 8px">17/12/2026 → 24/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">52</td><td style="white-space:nowrap;padding:4px 8px">24/12/2026 → 31/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr>
+          <tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">1</td><td style="white-space:nowrap;padding:4px 8px">01/01/2026 → 08/01/2026</td><td style="text-align:center;padding:4px 8px">242 (34.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h38</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">2</td><td style="white-space:nowrap;padding:4px 8px">08/01/2026 → 15/01/2026</td><td style="text-align:center;padding:4px 8px">249 (35.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">20.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">3</td><td style="white-space:nowrap;padding:4px 8px">15/01/2026 → 22/01/2026</td><td style="text-align:center;padding:4px 8px">226 (32.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h18</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">4</td><td style="white-space:nowrap;padding:4px 8px">22/01/2026 → 29/01/2026</td><td style="text-align:center;padding:4px 8px">275 (39.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h34</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">5</td><td style="white-space:nowrap;padding:4px 8px">29/01/2026 → 05/02/2026</td><td style="text-align:center;padding:4px 8px">270 (38.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h55</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">6</td><td style="white-space:nowrap;padding:4px 8px">05/02/2026 → 12/02/2026</td><td style="text-align:center;padding:4px 8px">252 (36.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h41</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.2</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">7</td><td style="white-space:nowrap;padding:4px 8px">12/02/2026 → 19/02/2026</td><td style="text-align:center;padding:4px 8px">268 (38.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h14</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.2</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">8</td><td style="white-space:nowrap;padding:4px 8px">19/02/2026 → 26/02/2026</td><td style="text-align:center;padding:4px 8px">285 (40.7/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h22</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">9</td><td style="white-space:nowrap;padding:4px 8px">26/02/2026 → 05/03/2026</td><td style="text-align:center;padding:4px 8px">282 (40.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h24</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">10</td><td style="white-space:nowrap;padding:4px 8px">05/03/2026 → 12/03/2026</td><td style="text-align:center;padding:4px 8px">249 (35.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h56</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">11</td><td style="white-space:nowrap;padding:4px 8px">12/03/2026 → 19/03/2026</td><td style="text-align:center;padding:4px 8px">314 (44.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">7h58</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.5</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">12</td><td style="white-space:nowrap;padding:4px 8px">19/03/2026 → 26/03/2026</td><td style="text-align:center;padding:4px 8px">298 (42.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h15</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">13</td><td style="white-space:nowrap;padding:4px 8px">26/03/2026 → 02/04/2026</td><td style="text-align:center;padding:4px 8px">297 (42.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">14</td><td style="white-space:nowrap;padding:4px 8px">02/04/2026 → 09/04/2026</td><td style="text-align:center;padding:4px 8px">275 (39.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h14</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">15</td><td style="white-space:nowrap;padding:4px 8px">09/04/2026 → 16/04/2026</td><td style="text-align:center;padding:4px 8px">253 (36.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">16</td><td style="white-space:nowrap;padding:4px 8px">16/04/2026 → 23/04/2026</td><td style="text-align:center;padding:4px 8px">282 (40.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h23</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.9</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">17</td><td style="white-space:nowrap;padding:4px 8px">23/04/2026 → 30/04/2026</td><td style="text-align:center;padding:4px 8px">287 (41.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h09</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.4</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">18</td><td style="white-space:nowrap;padding:4px 8px">30/04/2026 → 07/05/2026</td><td style="text-align:center;padding:4px 8px">259 (37.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h36</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">19</td><td style="white-space:nowrap;padding:4px 8px">07/05/2026 → 14/05/2026</td><td style="text-align:center;padding:4px 8px">257 (36.7/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h43</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">20</td><td style="white-space:nowrap;padding:4px 8px">14/05/2026 → 21/05/2026</td><td style="text-align:center;padding:4px 8px">267 (38.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h39</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">21</td><td style="white-space:nowrap;padding:4px 8px">21/05/2026 → 28/05/2026</td><td style="text-align:center;padding:4px 8px">259 (37.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">22</td><td style="white-space:nowrap;padding:4px 8px">28/05/2026 → 04/06/2026</td><td style="text-align:center;padding:4px 8px">276 (39.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h55</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">23</td><td style="white-space:nowrap;padding:4px 8px">04/06/2026 → 11/06/2026</td><td style="text-align:center;padding:4px 8px">295 (42.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h52</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">24</td><td style="white-space:nowrap;padding:4px 8px">11/06/2026 → 18/06/2026</td><td style="text-align:center;padding:4px 8px">276 (39.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h38</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.9</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">25</td><td style="white-space:nowrap;padding:4px 8px">18/06/2026 → 25/06/2026</td><td style="text-align:center;padding:4px 8px">269 (38.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h38</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">26</td><td style="white-space:nowrap;padding:4px 8px">25/06/2026 → 02/07/2026</td><td style="text-align:center;padding:4px 8px">287 (41.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h57</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">27</td><td style="white-space:nowrap;padding:4px 8px">02/07/2026 → 09/07/2026</td><td style="text-align:center;padding:4px 8px">231 (33.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h53</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.4</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">28</td><td style="white-space:nowrap;padding:4px 8px">09/07/2026 → 16/07/2026</td><td style="text-align:center;padding:4px 8px">305 (43.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h08</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">29</td><td style="white-space:nowrap;padding:4px 8px">16/07/2026 → 23/07/2026</td><td style="text-align:center;padding:4px 8px">295 (42.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">30</td><td style="white-space:nowrap;padding:4px 8px">23/07/2026 → 30/07/2026</td><td style="text-align:center;padding:4px 8px">266 (38.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h21</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.3</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">31</td><td style="white-space:nowrap;padding:4px 8px">30/07/2026 → 06/08/2026</td><td style="text-align:center;padding:4px 8px">267 (38.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h30</td><td style="text-align:center;font-weight:600;padding:4px 8px">20.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">32</td><td style="white-space:nowrap;padding:4px 8px">06/08/2026 → 13/08/2026</td><td style="text-align:center;padding:4px 8px">214 (30.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">12h25</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">33</td><td style="white-space:nowrap;padding:4px 8px">13/08/2026 → 20/08/2026</td><td style="text-align:center;padding:4px 8px">279 (39.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h08</td><td style="text-align:center;font-weight:600;padding:4px 8px">17.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">34</td><td style="white-space:nowrap;padding:4px 8px">20/08/2026 → 27/08/2026</td><td style="text-align:center;padding:4px 8px">245 (35.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h44</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">35</td><td style="white-space:nowrap;padding:4px 8px">27/08/2026 → 03/09/2026</td><td style="text-align:center;padding:4px 8px">280 (40.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h54</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.4</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">36</td><td style="white-space:nowrap;padding:4px 8px">03/09/2026 → 10/09/2026</td><td style="text-align:center;padding:4px 8px">260 (37.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h22</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.5</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">37</td><td style="white-space:nowrap;padding:4px 8px">10/09/2026 → 17/09/2026</td><td style="text-align:center;padding:4px 8px">255 (36.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h09</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">38</td><td style="white-space:nowrap;padding:4px 8px">17/09/2026 → 24/09/2026</td><td style="text-align:center;padding:4px 8px">272 (38.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h13</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.5</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">39</td><td style="white-space:nowrap;padding:4px 8px">24/09/2026 → 01/10/2026</td><td style="text-align:center;padding:4px 8px">307 (43.9/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">8h11</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.8</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">40</td><td style="white-space:nowrap;padding:4px 8px">01/10/2026 → 08/10/2026</td><td style="text-align:center;padding:4px 8px">246 (35.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h48</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.9</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">41</td><td style="white-space:nowrap;padding:4px 8px">08/10/2026 → 15/10/2026</td><td style="text-align:center;padding:4px 8px">281 (40.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h28</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">42</td><td style="white-space:nowrap;padding:4px 8px">15/10/2026 → 22/10/2026</td><td style="text-align:center;padding:4px 8px">260 (37.1/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h03</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">43</td><td style="white-space:nowrap;padding:4px 8px">22/10/2026 → 29/10/2026</td><td style="text-align:center;padding:4px 8px">261 (37.3/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h33</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.2</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">44</td><td style="white-space:nowrap;padding:4px 8px">29/10/2026 → 05/11/2026</td><td style="text-align:center;padding:4px 8px">269 (38.4/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h49</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.6</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">45</td><td style="white-space:nowrap;padding:4px 8px">05/11/2026 → 12/11/2026</td><td style="text-align:center;padding:4px 8px">266 (38.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.1</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">46</td><td style="white-space:nowrap;padding:4px 8px">12/11/2026 → 19/11/2026</td><td style="text-align:center;padding:4px 8px">277 (39.6/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h17</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.7</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">47</td><td style="white-space:nowrap;padding:4px 8px">19/11/2026 → 26/11/2026</td><td style="text-align:center;padding:4px 8px">266 (38.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">10h02</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.0</td></tr><tr style=""><td style="text-align:center;font-weight:600;padding:4px 8px">48</td><td style="white-space:nowrap;padding:4px 8px">26/11/2026 → 03/12/2026</td><td style="text-align:center;padding:4px 8px">252 (36.0/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">11h28</td><td style="text-align:center;font-weight:600;padding:4px 8px">19.8</td></tr><tr style="background:#fff8dc"><td style="text-align:center;font-weight:600;padding:4px 8px">49 <span style="color:#aaa;font-weight:400">(parcial)</span></td><td style="white-space:nowrap;padding:4px 8px">03/12/2026 → 10/12/2026</td><td style="text-align:center;padding:4px 8px">162 (40.7/dia)</td><td style="text-align:center;font-weight:600;padding:4px 8px">9h07</td><td style="text-align:center;font-weight:600;padding:4px 8px">18.0</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">50</td><td style="white-space:nowrap;padding:4px 8px">10/12/2026 → 17/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">51</td><td style="white-space:nowrap;padding:4px 8px">17/12/2026 → 24/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr><tr style="color:#bbb"><td style="text-align:center;font-weight:600;padding:4px 8px">52</td><td style="white-space:nowrap;padding:4px 8px">24/12/2026 → 31/12/2026</td><td style="text-align:center;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td><td style="text-align:center;font-weight:600;padding:4px 8px">—</td></tr>
         </tbody>
       </table>
     </div>
