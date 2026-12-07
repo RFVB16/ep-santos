@@ -141,14 +141,14 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>11:27</b> (07/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 11:23</span><br>
+    <span style="font-size:15px">Atualizado às <b>11:36</b> (07/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 11:33</span><br>
     Ontem: <b>39</b> manobras | Hoje: <b>15</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>1</b> | Descanso médio efetivo (Δt, 7 dias): <b>8h33</b> | Posições médias após B: <b>19.1</b>
   </div>
 </div>
 
-<div style="background:#c0392b;color:#fff;padding:10px 16px;font-weight:700;font-size:15px">⚠ ERRO NA ESCALA — conferir antes de usar o painel<ul style="margin:6px 0 0 18px;font-weight:400"><li>AVISO: a escala mudou às 08:33 de 07/12; sequência refeita desde 07/12 07:30 — 07/12: vaga 11 ED→GU</li><li>AVISO: a escala mudou às 08:43 de 07/12; sequência refeita desde 07/12 07:30 — 07/12: vaga 11 GU→ED</li><li>AVISO: a escala mudou às 10:23 de 07/12; sequência refeita desde 07/12 07:30 — 07/12: vaga 2 TK→GL</li></ul></div>
+<div style="background:#c0392b;color:#fff;padding:10px 16px;font-weight:700;font-size:15px">⚠ ERRO NA ESCALA — conferir antes de usar o painel<ul style="margin:6px 0 0 18px;font-weight:400"><li>AVISO: a escala mudou às 08:43 de 07/12; sequência refeita desde 07/12 07:30 — 07/12: vaga 11 GU→ED</li><li>AVISO: a escala mudou às 10:23 de 07/12; sequência refeita desde 07/12 07:30 — 07/12: vaga 2 TK→GL</li></ul></div>
 <div class="stats">
   <span style="margin-left:auto;opacity:.7">Dados atualizados a cada 10 min · próxima verificação em <span id="countdown">5:00</span></span>
 </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-07T11:27:05-03:00');
+  const gen = new Date('2026-12-07T11:36:58-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -808,7 +808,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="dt">06/12 23:30</td>
           <td class="ep relx" data-p="GL" data-d="2026-12-06">GL</td>
           <td class="calado">7,70</td>
-          <td class="brd">BB</td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="GL" data-d="2026-12-06">B</td>
           <td class="cal">30min</td>
           <td class="esc esc-col">GM(02:00) &gt; FS &gt; BA &gt; HR &gt; ML &gt; HL &gt; MM &gt; BZ &gt; RD &gt; TK &gt; AG &gt; GL</td>
@@ -818,7 +818,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="dt">06/12 23:30</td>
           <td class="ep relx" data-p="FS" data-d="2026-12-06">FS</td>
           <td class="calado">14,27</td>
-          <td class="brd">BB</td>
+          <td class="brd"></td>
           <td class="ab-a relx" data-p="FS" data-d="2026-12-06">A</td>
           <td class="cal"><b class="dl-a">7h22</b></td>
           <td class="esc esc-col">GM(02:00) &gt; FS(n/a) &gt; BA &gt; HR &gt; ML &gt; HL &gt; MM &gt; BZ &gt; RD &gt; TK &gt; AG &gt; GL</td>
