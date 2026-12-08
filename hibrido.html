@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>07:40</b> (08/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 07:38</span><br>
+    <span style="font-size:15px">Atualizado às <b>07:50</b> (08/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 07:48</span><br>
     Ontem: <b>44</b> manobras | Hoje: <b>8</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>2</b> | Descanso médio efetivo (Δt, 7 dias): <b>8h01</b> | Posições médias após B: <b>17.8</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-08T07:40:22-03:00');
+  const gen = new Date('2026-12-08T07:50:22-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -1038,18 +1038,18 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="berco">S CS 1</td>
           <td class="dt">08/12 09:00</td>
           <td class="ep">AR</td>
-          <td class="calado">7,20</td>
-          <td class="brd">BB</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-a"></td>
           <td class="cal"></td>
           <td class="esc esc-col">LG(10:00) &gt; GO(09:45) &gt; HR(3) &gt; RD(09:45) &gt; MM(10:15) &gt; SB(10:45) &gt; HL(10:30) &gt; BZ(11:00) &gt; FS &gt; GE &gt; ED &gt; AR(12)</td>
-        </tr><tr style="background:#ffffff;color:#000">
+        </tr><tr style="background:#ffffff;color:#000000">
           <td class="vessel">SASEBO ECO</td>
           <td class="berco">S 39</td>
           <td class="dt">08/12 09:30</td>
           <td class="ep relx" data-p="GO" data-d="2026-12-08">GO</td>
-          <td class="calado">12,33</td>
-          <td class="brd">BE</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="GO" data-d="2026-12-08">B</td>
           <td class="cal"></td>
           <td class="esc esc-col">LG(10:15) &gt; HR(2) &gt; RD &gt; MM(10:00) &gt; SB(10:30) &gt; HL(10:30) &gt; BZ(10:45) &gt; FS &gt; GE &gt; ED &gt; AR(11) &gt; GO</td>
@@ -1073,23 +1073,23 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ab-a"></td>
           <td class="cal"></td>
           <td class="esc esc-col">LG(11:00) &gt; RD(10:15) &gt; MM(10:30) &gt; SB(11:00) &gt; HL(11:00) &gt; BZ(11:00) &gt; FS(11:30) &gt; GE &gt; AR(9) &gt; ED &gt; GO &gt; HR(12)</td>
-        </tr><tr style="background:#ffffff;color:#000">
+        </tr><tr style="background:#ffffff;color:#000000">
           <td class="vessel">NAMURA QUEEN</td>
           <td class="berco">S OUT-3</td>
           <td class="dt">08/12 09:30</td>
           <td class="ep relx" data-p="RD" data-d="2026-12-08">RD</td>
-          <td class="calado">13,30</td>
-          <td class="brd">BE</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="RD" data-d="2026-12-08">B</td>
           <td class="cal"></td>
           <td class="esc esc-col">LG(10:15) &gt; MM(10:00) &gt; SB(10:30) &gt; HL(10:30) &gt; BZ(11:00) &gt; FS(11:00) &gt; GE &gt; AR(8) &gt; ED &gt; GO &gt; HR(11) &gt; RD</td>
-        </tr><tr style="background:#ffffff;color:#000">
+        </tr><tr style="background:#ffffff;color:#000000">
           <td class="vessel">SIFNOS</td>
           <td class="berco">E 39</td>
           <td class="dt">08/12 10:00</td>
           <td class="ep relx" data-p="GE" data-d="2026-12-08">GE</td>
-          <td class="calado">7,34</td>
-          <td class="brd">BE</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-a relx" data-p="GE" data-d="2026-12-08">A</td>
           <td class="cal"></td>
           <td class="esc esc-col">LG(11:00) &gt; MM(10:30) &gt; SB(11:00) &gt; HL(11:00) &gt; BZ(11:00) &gt; FS(11:30) &gt; AR(7) &gt; GE(n/a) &gt; ED &gt; HR(10) &gt; GO &gt; RD</td>
@@ -1103,13 +1103,13 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ab-b relx" data-p="LG" data-d="2026-12-08">B</td>
           <td class="cal"></td>
           <td class="esc esc-col">MM &gt; SB &gt; HL &gt; BZ(11:00) &gt; FS(11:00) &gt; AR(6) &gt; GE(11:30) &gt; ED &gt; HR(9) &gt; GO &gt; RD &gt; LG</td>
-        </tr><tr style="background:#ffffff;color:#000">
+        </tr><tr style="background:#ffffff;color:#000000">
           <td class="vessel">MSC CASSANDRE <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">S BTP-2</td>
           <td class="dt">08/12 10:30</td>
           <td class="ep relx" data-p="MM" data-d="2026-12-08">MM/HL</td>
-          <td class="calado">14,10</td>
-          <td class="brd">BE</td>
+          <td class="calado"></td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="MM" data-d="2026-12-08">B/B</td>
           <td class="cal"></td>
           <td class="esc esc-col">SB(10:45) &gt; HL &gt; BZ(11:15) &gt; AR(4) &gt; FS(11:00) &gt; GE(11:45) &gt; HR(7) &gt; ED &gt; GO &gt; RD &gt; LG &gt; MM</td>
