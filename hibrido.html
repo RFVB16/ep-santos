@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>18:00</b> (08/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 17:57</span><br>
+    <span style="font-size:15px">Atualizado às <b>18:10</b> (08/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 18:07</span><br>
     Ontem: <b>44</b> manobras | Hoje: <b>26</b> manobras | Média do ano: <b>38.4</b>/dia<br>
     Navios 2 práticos (hoje): <b>4</b> | Descanso médio efetivo (Δt, 7 dias): <b>8h05</b> | Posições médias após B: <b>18.0</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-08T18:00:23-03:00');
+  const gen = new Date('2026-12-08T18:10:10-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -1373,13 +1373,13 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="ab-b relx" data-p="GE" data-d="2026-12-08">B</td>
           <td class="cal"></td>
           <td class="esc esc-col">GE &gt; ED(08:00) &gt; LG &gt; GO &gt; RD &gt; MM &gt; SB &gt; HL &gt; AR(9) &gt; BZ &gt; FS &gt; HR(12)</td>
-        </tr><tr style="background:#ffffff;color:#000">
+        </tr><tr style="background:#ffffff;color:#000000">
           <td class="vessel">ANNA-MARIA</td>
           <td class="berco">S 20/21</td>
           <td class="dt">09/12 09:30</td>
           <td class="ep relx" data-p="ED" data-d="2026-12-09">ED</td>
           <td class="calado"></td>
-          <td class="brd">BE</td>
+          <td class="brd"></td>
           <td class="ab-b relx" data-p="ED" data-d="2026-12-09">B</td>
           <td class="cal"></td>
           <td class="esc esc-col">LG &gt; GO &gt; BR(3) &gt; MM &gt; AG(5) &gt; TK(6) &gt; PA(7) &gt; LZ &gt; AR(9) &gt; BZ &gt; FS &gt; ED</td>
