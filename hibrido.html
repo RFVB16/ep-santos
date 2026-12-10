@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>18:51</b> (10/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 18:43</span><br>
+    <span style="font-size:15px">Atualizado às <b>19:01</b> (10/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 18:53</span><br>
     Ontem: <b>42</b> manobras | Hoje: <b>27</b> manobras | Média do ano: <b>38.5</b>/dia<br>
     Navios 2 práticos (hoje): <b>3</b> | Descanso médio efetivo (Δt, 7 dias): <b>8h22</b> | Posições médias após B: <b>17.7</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-10T18:51:23-03:00');
+  const gen = new Date('2026-12-10T19:01:29-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -1179,7 +1179,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="dt">10/12 19:30</td>
           <td class="ep relx" data-p="MM" data-d="2026-12-10">MM</td>
           <td class="calado">9,60</td>
-          <td class="brd"></td>
+          <td class="brd">BE</td>
           <td class="ab-b relx" data-p="MM" data-d="2026-12-10">B</td>
           <td class="cal">2h58</td>
           <td class="esc esc-col">BZ &gt; HL &gt; LC &gt; LZ &gt; PA(5) &gt; LG &gt; AR(7) &gt; FS &gt; RD &gt; ED &gt; GO(11) &gt; MM</td>
