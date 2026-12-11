@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>00:47</b> (11/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 00:43</span><br>
+    <span style="font-size:15px">Atualizado às <b>00:57</b> (11/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 00:53</span><br>
     Ontem: <b>42</b> manobras | Hoje: <b>34</b> manobras | Média do ano: <b>38.5</b>/dia<br>
     Navios 2 práticos (hoje): <b>3</b> | Descanso médio efetivo (Δt, 7 dias): <b>9h07</b> | Posições médias após B: <b>19.4</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-11T00:47:44-03:00');
+  const gen = new Date('2026-12-11T00:57:46-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -1285,7 +1285,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">LOG-IN PANTANAL</td>
           <td class="berco">S TC 1.1</td>
-          <td class="dt">11/12 02:00</td>
+          <td class="dt">11/12 02:30</td>
           <td class="ep relx" data-p="GO" data-d="2026-12-10">GO</td>
           <td class="calado">8,30</td>
           <td class="brd">BE</td>
@@ -1301,7 +1301,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-a relx" data-p="HL" data-d="2026-12-10">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(03:45) &gt; HL(n/a) &gt; LG &gt; PA &gt; ED &gt; AR &gt; MM &gt; LC</td>
+          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(04:15) &gt; HL(n/a) &gt; LG &gt; PA &gt; ED &gt; AR &gt; MM &gt; LC</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MAERSK KATALIN</td>
           <td class="berco">S AL 2</td>
@@ -1311,7 +1311,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-a relx" data-p="LG" data-d="2026-12-10">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS(03:15) &gt; RD(04:00) &gt; LZ(03:45) &gt; BZ(04:00) &gt; GO(04:00) &gt; HL(05:00) &gt; LG(n/a) &gt; PA &gt; ED &gt; AR &gt; MM &gt; LC</td>
+          <td class="esc esc-col">FS(03:15) &gt; RD(04:00) &gt; LZ(03:45) &gt; BZ(04:00) &gt; GO(04:30) &gt; HL(05:00) &gt; LG(n/a) &gt; PA &gt; ED &gt; AR &gt; MM &gt; LC</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SAKIZAYA BRAVE</td>
           <td class="berco">E CTRLE</td>
@@ -1321,7 +1321,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-a relx" data-p="PA" data-d="2026-12-10">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(03:45) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(n/a) &gt; ED &gt; AR &gt; MM &gt; LC</td>
+          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(04:15) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(n/a) &gt; ED &gt; AR &gt; MM &gt; LC</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">AS SABINE</td>
           <td class="berco">E TC 1.1</td>
@@ -1331,7 +1331,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-a relx" data-p="ED" data-d="2026-12-10">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(03:45) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(n/a) &gt; AR &gt; MM &gt; LC</td>
+          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(04:15) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(n/a) &gt; AR &gt; MM &gt; LC</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">BLC SECOND</td>
           <td class="berco">E 16/17</td>
@@ -1341,7 +1341,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-a relx" data-p="AR" data-d="2026-12-10">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(03:45) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(n/a) &gt; MM &gt; LC</td>
+          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(04:15) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(n/a) &gt; MM &gt; LC</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SHINE AMBER</td>
           <td class="berco">E 19</td>
@@ -1351,7 +1351,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-a relx" data-p="MM" data-d="2026-12-10">A</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(03:45) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(05:30) &gt; MM(n/a) &gt; LC</td>
+          <td class="esc esc-col">FS(03:15) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(04:15) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(05:30) &gt; MM(n/a) &gt; LC</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">MSC ALBANY <span class="p2">(2 PRÁTICOS)</span></td>
           <td class="berco">E BTP-3</td>
@@ -1361,7 +1361,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BE</td>
           <td class="ab-b relx" data-p="LC" data-d="2026-12-10">A/B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">FS(n/a) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(03:45) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(05:30) &gt; MM(05:30) &gt; LC(n/a)</td>
+          <td class="esc esc-col">FS(n/a) &gt; RD(03:45) &gt; LZ(03:30) &gt; BZ(03:45) &gt; GO(04:15) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(05:30) &gt; MM(05:30) &gt; LC(n/a)</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">PALLADA</td>
           <td class="berco">E TIP-3</td>
@@ -1371,7 +1371,7 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="brd">BB</td>
           <td class="ab-b relx" data-p="LZ" data-d="2026-12-10">B</td>
           <td class="cal"></td>
-          <td class="esc esc-col">RD(03:45) &gt; BZ(03:45) &gt; GO(03:45) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(05:30) &gt; MM(05:30) &gt; LC(06:00) &gt; FS &gt; LZ</td>
+          <td class="esc esc-col">RD(03:45) &gt; BZ(03:45) &gt; GO(04:15) &gt; HL(05:00) &gt; LG(05:00) &gt; PA(05:00) &gt; ED(05:00) &gt; AR(05:30) &gt; MM(05:30) &gt; LC(06:00) &gt; FS &gt; LZ</td>
         </tr><tr style="background:#ffffff;color:#000">
           <td class="vessel">SDM SHENYANG</td>
           <td class="berco">S 37.1</td>
