@@ -141,8 +141,8 @@ body { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; background: 
 <div class="header">
   <h1>⚓ E2D — Escala 2 e Desce | Porto de Santos</h1>
   <div class="meta">
-    <span style="font-size:15px">Atualizado às <b>23:21</b> (10/12) · <b id="idade"></b></span>
-    <span style="opacity:.8"> · pauta do SPPilots lida às 23:13</span><br>
+    <span style="font-size:15px">Atualizado às <b>23:31</b> (10/12) · <b id="idade"></b></span>
+    <span style="opacity:.8"> · pauta do SPPilots lida às 23:23</span><br>
     Ontem: <b>42</b> manobras | Hoje: <b>33</b> manobras | Média do ano: <b>38.5</b>/dia<br>
     Navios 2 práticos (hoje): <b>3</b> | Descanso médio efetivo (Δt, 7 dias): <b>8h24</b> | Posições médias após B: <b>17.8</b>
   </div>
@@ -160,7 +160,7 @@ try{localStorage.setItem('e2d_esc',h?'0':'1')}catch(e){}}
 document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('e2d_esc')==='1')togEsc()}catch(e){}});
 // Idade dos dados: "há X min"; fica vermelho se passar de 30 min (computador desligado / sessão caiu)
 (function(){
-  const gen = new Date('2026-12-10T23:21:54-03:00');
+  const gen = new Date('2026-12-10T23:31:18-03:00');
   const el = document.getElementById('idade');
   function upd() {
     const min = Math.max(0, Math.round((Date.now() - gen.getTime()) / 60000));
@@ -1394,11 +1394,11 @@ document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getI
           <td class="cal"></td>
           <td class="esc esc-col">LG &gt; GO(2) &gt; FS &gt; RD(05:00) &gt; ED(05:00) &gt; MM(05:30) &gt; BZ(05:30) &gt; AR(8) &gt; HL(06:00) &gt; LC(06:30) &gt; LZ &gt; PA</td>
         </tr><tr style="background:#ffffff;color:#000">
-          <td class="vessel">BUENA VISTA</td>
+          <td class="vessel">BUENAVISTA</td>
           <td class="berco">E 25</td>
           <td class="dt">11/12 06:00</td>
           <td class="ep relx" data-p="LG" data-d="2026-12-10">LG</td>
-          <td class="calado"></td>
+          <td class="calado">8,00</td>
           <td class="brd">BE</td>
           <td class="ab-b relx" data-p="LG" data-d="2026-12-10">B</td>
           <td class="cal"></td>
