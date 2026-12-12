@@ -87,7 +87,7 @@ td:first-child { white-space: nowrap; }
   <div class="so-print" id="cab"></div>
   <div class="cards">
     <div class="card"><div class="l">Manobras</div><div class="cmp"><span><i>E2D</i><b id="cM">–</b></span><span><i>E12</i><b id="eM">–</b></span></div></div>
-    <div class="card"><div class="l">Dias de serviço (escala)</div><div class="cmp"><span><i>&nbsp;</i><b id="dS" style="color:#1B4F72">–</b></span><span style="display:none"><b id="cD"></b><b id="eD"></b></span></div></div>
+    <div class="card"><div class="l">Dias de serviço (escala)</div><div class="cmp"><span><i>total</i><b id="dS" style="color:#1B4F72">–</b></span><span><i>isolados</i><b id="dI" style="color:#1B4F72">–</b></span><span style="display:none"><b id="cD"></b><b id="eD"></b></span></div></div>
     <div class="card"><div class="l">Noites trabalhadas (manobras 00h–07h)</div><div class="cmp"><span><i>E2D</i><b id="cN">–</b></span><span><i>E12</i><b id="eN">–</b></span></div></div>
     <div class="card" style="display:none"><div class="l">Ainda por fazer</div><div class="cmp"><span><i>E2D</i><b id="cF">–</b></span><span><i>E12</i><b id="eF">–</b></span></div></div>
     <div class="card"><div class="l">Descanso longo (mediana)</div><div class="cmp"><span><i>E2D</i><b id="cR">–</b></span><span><i>E12</i><b id="eR">–</b></span></div></div>
@@ -104,7 +104,7 @@ td:first-child { white-space: nowrap; }
   </div>
   <p class="nota">E12 real: manobras feitas segundo o SPPilots, mais as da pauta atual que já têm prático escalado. Dia de serviço: das 07:30 às 07:29 do dia seguinte. Noites trabalhadas: dias de serviço com alguma manobra entre 00h e 07h; entre parênteses, o total de manobras nesse horário (um ciclo A→B na mesma noite conta 1 noite e 2 manobras).
   Cores: <b style="color:#c0392b">vermelho = E2D</b>, <b>preto = E12 real</b>. Fundo amarelo no descanso: abaixo de 5 h.
-  Período: só dias de serviço já encerrados (até 07:29 do último dia completo); o serviço em andamento e as manobras futuras não entram.
+  Dias isolados: dias de serviço sem serviço no dia anterior nem no seguinte (pela escala). Período: só dias de serviço já encerrados (até 07:29 do último dia completo); o serviço em andamento e as manobras futuras não entram.
   Descanso longo (critério do relatório do painel): do fim de uma manobra (início + tempo de tabela + lancha até a Atalaia) até o início da seguinte, dentro do período escolhido e sem folga no meio. Na E2D conta só o descanso depois da B (o intervalo entre A e B fica de fora); na E12, todos os intervalos. Manobras ainda por fazer não entram.
   "E12": manobra de tarja preta, que segue a vez da E12. "Livre às": horário em que a E2D considera o prático disponível de novo, depois daquela manobra.</p>
 </div>
@@ -155,14 +155,18 @@ function render() {
   const amb = MD === 'AMB', so12 = MD === 'E12';
   $('th').innerHTML = '<tr><th>Hora</th>' + (amb ? '<th>Escala</th>' : '') + '<th>Navio</th><th class="col-de">De → Para</th>' + (so12 ? '' : '<th class="st">A/B</th><th class="col-lv">Livre às</th>') + '<th title="Descanso longo antes desta manobra (critério do relatório)"><span class="lg">Descanso antes</span><span class="sm">Desc.</span></th></tr>';
   const nc = 4 + (amb ? 1 : 0) + (so12 ? 0 : 2);
-  if (!p) { $('avisoNP').style.display = 'none'; $('tb').innerHTML = '<tr><td colspan="' + nc + '" class="vazio">Escolha um bigrama e o período.</td></tr>'; ['cM','cD','cN','cF','cR','cB','eM','eD','eN','eF','eR','eB','dS'].forEach(i => $(i).textContent = '–'); $('tit').textContent = 'Escolha um bigrama'; return; }
+  if (!p) { $('avisoNP').style.display = 'none'; $('tb').innerHTML = '<tr><td colspan="' + nc + '" class="vazio">Escolha um bigrama e o período.</td></tr>'; ['cM','cD','cN','cF','cR','cB','eM','eD','eN','eF','eR','eB','dS','dI'].forEach(i => $(i).textContent = '–'); $('tit').textContent = 'Escolha um bigrama'; return; }
   const sel = arr => arr.filter(x => x.p === p && dia(x.t) >= a && dia(x.t) <= b);
   const L2 = sel(D.m), L12 = sel(D.e12);
   const conta = (L, ids) => { $(ids[0]).textContent = L.length; $(ids[1]).textContent = new Set(L.map(x => dia(x.t))).size;
     const mad = L.filter(x => +x.t.slice(11, 13) < 7); $(ids[2]).textContent = new Set(mad.map(x => dia(x.t))).size + ' (' + mad.length + ')'; $(ids[3]).textContent = L.filter(x => x.fut).length; };
   conta(L2, ['cM','cD','cN','cF']); conta(L12, ['eM','eD','eN','eF']);
   // 12/12/2026: dia de serviço é o mesmo nas duas escalas — vem da escala do prático (dias fechados dentro do período)
-  { const fc = D.corte ? dia(D.corte) : '9999'; $('dS').textContent = [...(SERV[p] || [])].filter(d => d >= a && d <= b && d < fc).length; }
+  { const fc = D.corte ? dia(D.corte) : '9999', sv = SERV[p] || new Set(), ds = [...sv].filter(d => d >= a && d <= b && d < fc);
+    const viz = (d, k) => { const q = new Date(d + 'T12:00:00Z'); q.setUTCDate(q.getUTCDate() + k); return q.toISOString().slice(0, 10); };
+    $('dS').textContent = ds.length;
+    // 12/12/2026: dia isolado = dia de serviço sem serviço no dia anterior nem no seguinte (pela escala)
+    $('dI').textContent = ds.filter(d => !sv.has(viz(d, -1)) && !sv.has(viz(d, 1))).length; }
   D.m.concat(D.e12).forEach(x => x.dl = null);
   const r2 = descansos(L2.filter(x => !x.fut && !x.tj), true, p), r12 = descansos(L12.filter(x => !x.fut), false, p);
   $('cR').textContent = hm(med(r2)); $('eR').textContent = hm(med(r12));
