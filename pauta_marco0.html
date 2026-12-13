@@ -209,5 +209,107 @@ $('tb').addEventListener('click', ev => { const tr = ev.target.closest('tr.m'); 
 $('bImp').addEventListener('click', () => window.print());
 render();
 </script>
+<!-- 13/12/2026: calendário próprio para De/Até. O do Android, ao tocar no mês, abre a lista de anos;
+     este abre a grade dos 12 meses. Os campos seguem com o valor aaaa-mm-dd e disparam "change" como antes. -->
+<style>
+#calFundo { position: fixed; inset: 0; background: rgba(0,0,0,.35); display: none; align-items: center; justify-content: center; z-index: 999; }
+#calFundo.on { display: flex; }
+#cal { background: #fff; border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,.25); width: 300px; max-width: 92vw; padding: 12px; font-family: "Segoe UI", Arial, sans-serif; user-select: none; }
+#cal .cab { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+#cal .cab button { font: inherit; border: 0; background: none; cursor: pointer; color: #1B4F72; border-radius: 8px; }
+#cal .tit { font-size: 16px; font-weight: 700; padding: 6px 10px; }
+#cal button.tit:after { content: " ▾"; font-size: 12px; }
+#cal .set { font-size: 22px; width: 40px; height: 36px; }
+#cal .cab button:disabled { color: #ccc; cursor: default; }
+#cal .g { display: grid; gap: 2px; }
+#cal .g7 { grid-template-columns: repeat(7, 1fr); }
+#cal .g3 { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+#cal .sem { text-align: center; font-size: 11px; color: #888; padding: 4px 0; }
+#cal .g button { font: inherit; font-size: 14px; border: 0; background: none; cursor: pointer; border-radius: 50%; aspect-ratio: 1; color: #1a1a1a; }
+#cal .g3 button { aspect-ratio: auto; border-radius: 18px; padding: 12px 0; font-size: 15px; }
+#cal .g button:disabled { color: #ccc; cursor: default; }
+#cal .g button.hoje { box-shadow: inset 0 0 0 1px #2E86C1; }
+#cal .g button.sel { background: #2E86C1; color: #fff; }
+#cal .rod { display: flex; justify-content: flex-end; margin-top: 8px; }
+#cal .rod button { font: inherit; border: 0; background: none; color: #2E86C1; font-weight: 600; padding: 8px 12px; cursor: pointer; }
+@media print { #calFundo { display: none !important; } }
+</style>
+<div id="calFundo"><div id="cal"></div></div>
+<script>
+(function () {
+  const MES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+  const fundo = document.getElementById('calFundo'), cal = document.getElementById('cal');
+  const iso = (a, m, d) => a + '-' + String(m + 1).padStart(2, '0') + '-' + String(d).padStart(2, '0');
+  let campo = null, ano = 0, mes = 0, modo = 'dias';
+
+  function abrir(inp) {
+    campo = inp;
+    const v = inp.value || inp.max || new Date().toISOString().slice(0, 10);
+    ano = +v.slice(0, 4); mes = +v.slice(5, 7) - 1; modo = 'dias';
+    desenhar(); fundo.classList.add('on');
+  }
+  function fechar() { fundo.classList.remove('on'); campo = null; }
+  function escolher(v) {
+    campo.value = v; const c = campo; fechar();
+    c.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+
+  function desenhar() {
+    const min = campo.min || '0000-00-00', max = campo.max || '9999-99-99';
+    const mMin = min.slice(0, 7), mMax = max.slice(0, 7), mm = a => a + '-' + String(mes + 1).padStart(2, '0');
+    let h = '<div class="cab">';
+    if (modo === 'dias') {
+      const ant = mes === 0 ? (ano - 1) + '-12' : ano + '-' + String(mes).padStart(2, '0');
+      const prox = mes === 11 ? (ano + 1) + '-01' : ano + '-' + String(mes + 2).padStart(2, '0');
+      h += '<button class="set" data-a="ma"' + (ant < mMin ? ' disabled' : '') + '>‹</button>'
+         + '<button class="tit" data-a="meses">' + MES[mes] + ' de ' + ano + '</button>'
+         + '<button class="set" data-a="mp"' + (prox > mMax ? ' disabled' : '') + '>›</button></div>'
+         + '<div class="g g7">' + ['D','S','T','Q','Q','S','S'].map(s => '<div class="sem">' + s + '</div>').join('');
+      const pri = new Date(ano, mes, 1).getDay(), n = new Date(ano, mes + 1, 0).getDate();
+      const hoje = new Date(), hISO = iso(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
+      for (let i = 0; i < pri; i++) h += '<div></div>';
+      for (let d = 1; d <= n; d++) {
+        const v = iso(ano, mes, d), cls = (v === campo.value ? 'sel ' : '') + (v === hISO ? 'hoje' : '');
+        h += '<button data-d="' + v + '" class="' + cls + '"' + (v < min || v > max ? ' disabled' : '') + '>' + d + '</button>';
+      }
+      h += '</div>';
+    } else {
+      h += '<button class="set" data-a="aa"' + ((ano - 1) + '-12' < mMin ? ' disabled' : '') + '>‹</button>'
+         + '<span class="tit" style="font-weight:700">' + ano + '</span>'
+         + '<button class="set" data-a="ap"' + ((ano + 1) + '-01' > mMax ? ' disabled' : '') + '>›</button></div><div class="g g3">';
+      for (let m = 0; m < 12; m++) {
+        const k = ano + '-' + String(m + 1).padStart(2, '0');
+        h += '<button data-m="' + m + '" class="' + (m === mes ? 'sel' : '') + '"' + (k < mMin || k > mMax ? ' disabled' : '') + '>' + MES[m].slice(0, 3) + '</button>';
+      }
+      h += '</div>';
+    }
+    h += '<div class="rod"><button data-a="fechar">Cancelar</button></div>';
+    cal.innerHTML = h;
+  }
+
+  cal.addEventListener('click', ev => {
+    const b = ev.target.closest('button'); if (!b || b.disabled) return;
+    const a = b.dataset.a;
+    if (b.dataset.d) return escolher(b.dataset.d);
+    if (b.dataset.m) { mes = +b.dataset.m; modo = 'dias'; }
+    else if (a === 'meses') modo = 'meses';
+    else if (a === 'ma') { if (--mes < 0) { mes = 11; ano--; } }
+    else if (a === 'mp') { if (++mes > 11) { mes = 0; ano++; } }
+    else if (a === 'aa') ano--;
+    else if (a === 'ap') ano++;
+    else if (a === 'fechar') return fechar();
+    desenhar();
+  });
+  fundo.addEventListener('click', ev => { if (ev.target === fundo) fechar(); });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && campo) fechar(); });
+
+  ['fI', 'fF'].forEach(id => {
+    const inp = document.getElementById(id); if (!inp) return;
+    inp.readOnly = true;            // impede o calendário nativo
+    inp.addEventListener('click', ev => { ev.preventDefault(); inp.blur(); abrir(inp); });
+    inp.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); abrir(inp); } });
+  });
+})();
+</script>
 </body>
 </html>
